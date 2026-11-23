@@ -20,6 +20,15 @@ The [complete November snapshot](data/chrome-158.0.8127.36-macos-arm64.json)
 preserves all three lists. For the changes since July, see
 [renamed and retired pages](#removed-renamed-and-easily-misunderstood-pages).
 
+## Browse previous Chrome releases
+
+The [Chrome Stable release archive](docs/README.md) covers every desktop
+milestone from Chrome 158 back to Chrome 1. Each release page includes its
+URL inventory, a comparison with the preceding release where evidence is
+comparable, and the desktop builds found in Google's release records. Browse
+the [URL history](docs/urls/README.md) by address, or follow
+[major menu changes](docs/menu-history.md) across releases.
+
 ## Start with Chrome's own list
 
 Your browser builds its own list from the platform, profile, policies, and

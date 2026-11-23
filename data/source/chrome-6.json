@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "version": "6.0.472.53",
+  "sourceRef": "refs/tags/6.0.472.53",
+  "correspondence": "release",
+  "groups": {
+    "aboutPaths": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 122,
+      "symbol": "kAllAboutPaths",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "about:appcache-internals",
+          "symbol": "kAppCacheInternalsPath"
+        },
+        {
+          "url": "about:view-http-cache",
+          "symbol": "kCachePath"
+        },
+        {
+          "url": "about:credits",
+          "symbol": "kCreditsPath"
+        },
+        {
+          "url": "about:dns",
+          "symbol": "kDnsPath"
+        },
+        {
+          "url": "about:histograms",
+          "symbol": "kHistogramsPath"
+        },
+        {
+          "url": "about:memory",
+          "symbol": "kMemoryPath"
+        },
+        {
+          "url": "about:net-internals",
+          "symbol": "kNetInternalsPath"
+        },
+        {
+          "url": "about:plugins",
+          "symbol": "kPluginsPath"
+        },
+        {
+          "url": "about:stats",
+          "symbol": "kStatsPath"
+        },
+        {
+          "url": "about:sync",
+          "symbol": "kSyncPath"
+        },
+        {
+          "url": "about:tasks",
+          "symbol": "kTasksPath"
+        },
+        {
+          "url": "about:tcmalloc",
+          "symbol": "kTcmallocPath"
+        },
+        {
+          "url": "about:terms",
+          "symbol": "kTermsPath"
+        },
+        {
+          "url": "about:version",
+          "symbol": "kVersionPath"
+        },
+        {
+          "url": "about:linux-proxy-config",
+          "symbol": "kLinuxProxyConfigPath",
+          "condition": "defined(OS_LINUX)"
+        },
+        {
+          "url": "about:sandbox",
+          "symbol": "kSandboxPath",
+          "condition": "defined(OS_LINUX)"
+        },
+        {
+          "url": "about:network",
+          "symbol": "kNetworkPath",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "about:os-credits",
+          "symbol": "kOSCreditsPath",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "about:register",
+          "symbol": "kRegisterProductPath",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "about:system",
+          "symbol": "kSysPath",
+          "condition": "defined(OS_CHROMEOS)"
+        }
+      ]
+    }
+  }
+}

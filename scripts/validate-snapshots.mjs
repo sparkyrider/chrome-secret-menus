@@ -128,6 +128,20 @@ for (const filename of filenames) {
     `${location}.webui.disabled`,
     ['chrome://', 'chrome-untrusted://'],
   );
+  const legacy = snapshot.capture?.indexLayout === 'legacy';
+  const listedOnly = legacy ? requireUniqueUrlArray(
+    snapshot.webui?.listedOnly,
+    `${location}.webui.listedOnly`,
+    ['chrome://', 'chrome-untrusted://'],
+  ) : [];
+  const internalsSubpages = legacy ? requireUniqueUrlArray(
+    snapshot.internalsSubpages,
+    `${location}.internalsSubpages`,
+    ['chrome://internals/'],
+  ) : [];
+  if (!legacy && (snapshot.webui?.listedOnly || snapshot.internalsSubpages)) {
+    errors.push(`${location} attaches legacy URL groups to a WebUI capture`);
+  }
   const internalEnabled = requireUniqueUrlArray(
     snapshot.internalDebugging?.enabled,
     `${location}.internalDebugging.enabled`,
@@ -155,8 +169,15 @@ for (const filename of filenames) {
     `${location}.internalDebugging`,
   );
 
+  if (legacy && (!listedOnly.length || webuiEnabled.length || webuiDisabled.length ||
+    internalEnabled.length || internalDisabled.length ||
+    snapshot.capture.internalDebuggingMasterToggleEnabled !== undefined)) {
+    errors.push(`${location} mixes legacy list membership with configuration states`);
+  }
+
   const expectedCounts = {
-    webui: webuiEnabled.length + webuiDisabled.length,
+    webui: webuiEnabled.length + webuiDisabled.length + listedOnly.length,
+    ...(legacy && {webuiListedOnly: listedOnly.length, internalsSubpages: internalsSubpages.length}),
     webuiEnabled: webuiEnabled.length,
     webuiDisabled: webuiDisabled.length,
     internalDebugging: internalEnabled.length + internalDisabled.length,

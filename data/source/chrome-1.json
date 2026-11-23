@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.154.36",
+  "sourceRef": "94558e636ae78dfaaa996fe5b02416aad67992ca",
+  "correspondence": "contemporaneous",
+  "groups": {
+    "aboutHandlerRoutes": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 111,
+      "symbol": "StartDataRequest",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "about:dns",
+          "symbol": "kDnsPath"
+        },
+        {
+          "url": "about:histograms",
+          "symbol": "kHistogramsPath"
+        },
+        {
+          "url": "about:memory",
+          "symbol": "kMemoryPath"
+        },
+        {
+          "url": "about:objects",
+          "symbol": "kObjectsPath"
+        },
+        {
+          "url": "about:plugins",
+          "symbol": "kPluginsPath"
+        },
+        {
+          "url": "about:stats",
+          "symbol": "kStatsPath"
+        },
+        {
+          "url": "about:version",
+          "symbol": "kVersionPath"
+        },
+        {
+          "url": "about:credits",
+          "symbol": "kCreditsPath"
+        },
+        {
+          "url": "about:terms",
+          "symbol": "kTermsPath"
+        }
+      ]
+    }
+  }
+}

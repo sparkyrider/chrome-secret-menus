@@ -51,12 +51,14 @@ visited origins, local paths, tokens, policy values, and diagnostic data.
 8. Add the new dated capture in `data/` and keep earlier captures as history.
    Update the README's date, counts, internal debugging table, and source
    links. Check that each row in the complete table matches an entry and
-   feature state in the new snapshot.
+   feature state in the new snapshot. Add the milestone and its records to
+   the [release archive](#update-the-release-archive).
 9. Run the repository checks:
 
    ```sh
    node scripts/validate-snapshots.mjs
-   npx --yes markdownlint-cli2 README.md CONTRIBUTING.md
+   node scripts/render-archive.mjs --check
+   npx --yes markdownlint-cli2 README.md CONTRIBUTING.md "docs/**/*.md"
    ```
 
 10. Verify changed external links and render the Markdown tables before
@@ -87,3 +89,54 @@ listed under `internalDebugging.enabled`.
 Keep platform captures separate rather than merging them into an imaginary
 universal list. A filename should include the Chrome version, operating system,
 and architecture.
+
+## Update the release archive
+
+The [release archive](docs/README.md) indexes one desktop Stable build per
+milestone and records additional builds in
+[`data/releases/desktop-stable.json`](data/releases/desktop-stable.json).
+Use the official announcement for a public rollout date and preserve
+Chromium Dash's date separately when it has a record. Keep the exact browser
+revision from the runtime capture, including when Chrome for Testing carries a
+different revision from regular Chrome with the same version number.
+
+To capture Chrome for Testing on macOS arm64, download the exact build from
+the [Chrome for Testing catalog](https://googlechromelabs.github.io/chrome-for-testing/).
+Launch the local collector from the repository root. It uses a temporary
+profile and a mock keychain.
+
+```sh
+node scripts/capture-snapshot.mjs "/path/to/Google Chrome for Testing" VERSION YYYY-MM-DD
+```
+
+The collector prints JSON after reading `chrome://version` and the rendered
+`chrome://chrome-urls` index using the local DevTools pipe. Save the output
+after a successful capture as `data/chrome-VERSION-macos-arm64.json`.
+Legacy indexes report that the old browser listed an address. Those captures
+store those addresses under `webui.listedOnly` and preserve the separate
+`chrome://internals` subpage list where present. Capture files omit a
+trailing slash on bare hosts so equivalent addresses compare consistently.
+Route paths retain their spelling.
+
+For legacy builds without a runtime capture, check out the release tag or
+the versioned branch commit. The source extractor reads the older About
+handler, URL arrays, and their constant definitions from that checkout. It
+records source paths, symbols, line numbers and build expressions.
+
+```sh
+python3 scripts/extract-source-inventory.py /path/to/chromium VERSION refs/tags/VERSION
+```
+
+Save the output as `data/source/chrome-MILESTONE.json`. For milestones with no
+public release, include the official skip announcement in the catalog. For
+a same-era source fallback, pin the commit, use `--contemporaneous`, and
+describe the exact relationship to the Stable version in the archive.
+
+Rebuild the release pages and URL history after updating the evidence.
+
+```sh
+node scripts/validate-snapshots.mjs
+node scripts/render-archive.mjs
+node scripts/render-archive.mjs --check
+npx --yes markdownlint-cli2 README.md CONTRIBUTING.md "docs/**/*.md"
+```
