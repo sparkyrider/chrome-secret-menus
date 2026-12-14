@@ -12,12 +12,8 @@ const sections = [
   ['guides/', 'Guides'], ['screenshots/', 'Screenshots'], ['about/', 'About'],
 ];
 
-const starIcon = `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-  <path d="m12 1.8 3.1 6.4 7.1 1-5.1 5 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1Z" stroke="currentColor" stroke-linejoin="round"/>
-</svg>`;
-const starBadge = 'https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus';
-const starButton = `<a class="star-button" href="${repo}">${starIcon}Star on GitHub<img
-  src="${starBadge}?style=flat-square&amp;label=&amp;color=132c50" height="24" alt=""></a>`;
+const starBadge = 'https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus?style=social';
+const starButton = `<a class="stars" href="${repo}" aria-label="Star Chrome Secret Menus on GitHub"><img src="${starBadge}" height="20" alt="Star on GitHub"></a>`;
 
 export function route(file) {
   if (file === 'README.md') return base;
@@ -35,8 +31,7 @@ export function layout({file, heading, title, summary, contents, toc, intro, ind
     <span>${comparison ? 'Found these comparisons useful?' : 'Found this guide useful?'}</span>
     ${starButton}</div>` : '';
   // The About article already links to the project. Keep one invitation per page end.
-  const footerStar = closing || file === 'docs/about.md' ? '' :
-    `<a class="star-link" href="${repo}">${starIcon}Star on GitHub</a>`;
+  const footerStar = closing || file === 'docs/about.md' ? '' : starButton;
   const canonical = origin + path;
   const verification = process.env.GOOGLE_SITE_VERIFICATION;
   const googleTag = home && verification ? `<meta name="google-site-verification" content="${escape(verification)}">` : '';
@@ -88,7 +83,7 @@ export function layout({file, heading, title, summary, contents, toc, intro, ind
 <header><div class="wrap mast">
   <a class="brand" href="${base}"><img width="37" height="37" src="${base}mark.svg" alt="">${name}</a>
   <nav aria-label="Main">${nav}</nav>
-  ${home ? '' : `<a class="stars" href="${repo}" aria-label="Star Chrome Secret Menus on GitHub"><img src="${starBadge}?style=social" height="20" alt="Star on GitHub"></a>`}
+  ${starButton}
 </div></header>
 <main id="main">
   <div class="cover"><div class="wrap hero">

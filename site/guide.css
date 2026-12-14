@@ -32,7 +32,8 @@ header { border-bottom: 1px solid var(--line) }
 .mast nav a { display: grid; align-items: center; color: var(--body); height: 100%; position: relative; white-space: nowrap }
 .mast nav a:hover, .mast nav [aria-current] { color: var(--link) }
 .mast nav [aria-current]::after { content: ''; height: 3px; width: 100%; position: absolute; bottom: 0; background: var(--link); border-radius: 4px 4px 0 0 }
-.stars img { display: block; min-width: 80px; font: 600 14px 'DM Sans', sans-serif }
+.stars { display: inline-flex; align-items: center; min-height: 28px }
+.stars img { display: block; height: 20px; background: transparent; min-width: 80px; font: 600 14px 'DM Sans', sans-serif }
 .cover { background: var(--wash); border-bottom: 1px solid var(--line) }
 .hero { display: grid; grid-template-columns: minmax(0,1fr) 32%; align-items: center; column-gap: 4%; padding-block: 38px }
 h1, h2, h3, h4 { font-weight: 730; color: var(--ink); line-height: 1.16; letter-spacing: -.035em; text-wrap: pretty }
@@ -43,17 +44,7 @@ h1 { font-size: clamp(30px,3.1vw,43px); margin: 0; text-wrap: balance; overflow-
 .project-meta, .star-invite { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px }
 .project-meta { margin-top: 15px }
 .project-meta .credit { margin: 0 }
-.star-button, .star-link { display: inline-flex; align-items: center; gap: 8px; font-weight: 650 }
-.star-button {
-  padding: 9px 14px; min-height: 44px; border-radius: 12px;
-  background: var(--ink); color: white; text-decoration: none; font-size: 15px;
-}
-.star-button svg { color: #ffd375 }
-.star-button img { height: 24px; background: transparent; border-left: 1px solid #607898; padding-left: 8px; margin-left: 3px }
-.star-button:hover { color: white; box-shadow: 0 0 0 3px #a9c9ff }
-.star-button:hover svg { color: #ffe5a6 }
 .star-invite { border-top: 1px solid var(--line); margin-top: 36px; padding-top: 24px; color: var(--ink); font-weight: 600 }
-.star-link svg { color: #ad6900; width: 16px; height: 16px }
 .lead p { font-size: 17px; max-width: 64ch; line-height: 1.55; margin: 19px 0 22px }
 .art { grid-column: 2; grid-row: 1 / 3; max-width: 100%; height: auto; justify-self: center }
 .lookup { position: relative; display: flex; align-items: center; z-index: 2; max-width: 620px }
@@ -153,7 +144,7 @@ footer .wrap a:last-child { margin-left: auto }
   article > blockquote { padding: 12px }
 }
 @media print {
-  .art, .lookup, header, aside, .skip, footer, .star-button, .star-invite { display: none }
+  .art, .lookup, header, aside, .skip, footer, .stars, .star-invite { display: none }
   .hero, .layout, .table-wrap { display: block; overflow: visible }
   .wrap { width: 100% }
   tr, img { break-inside: avoid }
