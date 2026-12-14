@@ -1,10 +1,12 @@
 # Chrome 112
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 113 →](chrome-113.md) · [← Chrome 111](chrome-111.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 113 →](chrome-113.md) · [← Chrome 111](chrome-111.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/112.0.5615.49) · [Source inventory JSON](../../data/source/chrome-112.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 112.0.5615.0](../screenshots/builds/chromium-112.0.5615.0-macos-arm64.md).
 
 ## Changes from the previous release
 

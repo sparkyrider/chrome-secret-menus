@@ -1,10 +1,12 @@
 # Chrome 70
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 71 →](chrome-71.md) · [← Chrome 69](chrome-69.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 71 →](chrome-71.md) · [← Chrome 69](chrome-69.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/70.0.3538.67) · [Source inventory JSON](../../data/source/chrome-70.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 70.0.3538.0](../screenshots/builds/chromium-70.0.3538.0-linux-x64.md).
 
 ## Changes from the previous release
 

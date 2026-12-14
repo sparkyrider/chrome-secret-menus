@@ -1,6 +1,6 @@
 # Chrome 39
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 40 →](chrome-40.md) · [← Chrome 38](chrome-38.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 40 →](chrome-40.md) · [← Chrome 38](chrome-38.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/39.0.2171.65) · [Source inventory JSON](../../data/source/chrome-39.json).
 
@@ -136,3 +136,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `39.0.2171.71` | 2014-11-25 | `39.0.2171.65` | [`465742dffbc8`](https://chromium.googlesource.com/chromium/src/+/465742dffbc8f2edcb5dacd2afc8b095199172fc) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2014/11/stable-channel-update_25.html) |
 | macOS | `39.0.2171.65` | 2014-11-18 | `38.0.2125.122` | [`df9a6771580c`](https://chromium.googlesource.com/chromium/src/+/df9a6771580cfbd8eca670eb8bd779a0712b895e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) |
 | Linux | `39.0.2171.65` | 2014-11-18 | `38.0.2125.122` | [`df9a6771580c`](https://chromium.googlesource.com/chromium/src/+/df9a6771580cfbd8eca670eb8bd779a0712b895e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) |
+| Windows | `39.0.2171.65` | 2014-11-18 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) |

@@ -1,12 +1,18 @@
 # Chrome 118
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 119 →](chrome-119.md) · [← Chrome 117](chrome-117.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 119 →](chrome-119.md) · [← Chrome 117](chrome-117.md)
 
 **Evidence** · Exact Chrome for Testing `118.0.5993.70` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-118.0.5993.70-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/118.0.5993.70/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`e52f33f30b91b4ddfad649acddc39ab570473b86`](https://chromium.googlesource.com/chromium/src/+/e52f33f30b91b4ddfad649acddc39ab570473b86).
 
 This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 118.0.5993.70](../screenshots/builds/chrome-for-testing-118.0.5993.70-macos-arm64.md).
+
+## Visual changes
+
+- [The GPU report switches to a file download](../screenshots/visual-changes.md#the-gpu-report-switches-to-a-file-download)
 
 ## Changes from the previous release
 

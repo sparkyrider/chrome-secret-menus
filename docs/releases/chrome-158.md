@@ -1,12 +1,14 @@
 # Chrome 158
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [← Chrome 157](chrome-157.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 159 →](chrome-159.md) · [← Chrome 157](chrome-157.md)
 
 **Evidence** · Exact Chrome for Testing `158.0.8127.36` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-158.0.8127.36-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.36/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`14d6f648e8cd7ad750a4044200ce94d3321be260`](https://chromium.googlesource.com/chromium/src/+/14d6f648e8cd7ad750a4044200ce94d3321be260).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 158.0.8127.36](../screenshots/builds/chrome-for-testing-158.0.8127.36-macos-arm64.md).
 
 ## Changes from the previous release
 
@@ -247,6 +249,26 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |
+| macOS | `158.0.8127.110` | 2026-12-09 | `158.0.8127.109` | [`7fba3d060419`](https://chromium.googlesource.com/chromium/src/+/7fba3d060419e108e4dfaa63fb20371413d61fd4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| Windows | `158.0.8127.110` | 2026-12-09 | `158.0.8127.109` | [`7fba3d060419`](https://chromium.googlesource.com/chromium/src/+/7fba3d060419e108e4dfaa63fb20371413d61fd4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Windows | `158.0.8127.109` | 2026-12-02 | `158.0.8127.108` | [`6794c5eca2c5`](https://chromium.googlesource.com/chromium/src/+/6794c5eca2c577a2a8105e641fd90a474e3259ff) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| macOS | `158.0.8127.109` | 2026-12-02 | `158.0.8127.108` | [`6794c5eca2c5`](https://chromium.googlesource.com/chromium/src/+/6794c5eca2c577a2a8105e641fd90a474e3259ff) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| macOS | `158.0.8127.91` | 2026-12-01 | `158.0.8127.90` | [`c5a71dfdfc36`](https://chromium.googlesource.com/chromium/src/+/c5a71dfdfc36ad35a0903e86a428da00c64661d8) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| macOS | `158.0.8127.108` | 2026-12-01 | `158.0.8127.107` | [`5ff9b21a37fb`](https://chromium.googlesource.com/chromium/src/+/5ff9b21a37fbc784561076fb23670ae4694bb605) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| macOS | `158.0.8127.107` | 2026-12-01 | `158.0.8127.91` | [`03768130ff04`](https://chromium.googlesource.com/chromium/src/+/03768130ff041b65ae5b9ec12e4f1902756ffb44) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| Windows | `158.0.8127.91` | 2026-12-01 | `158.0.8127.90` | [`c5a71dfdfc36`](https://chromium.googlesource.com/chromium/src/+/c5a71dfdfc36ad35a0903e86a428da00c64661d8) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Windows | `158.0.8127.108` | 2026-12-01 | `158.0.8127.107` | [`5ff9b21a37fb`](https://chromium.googlesource.com/chromium/src/+/5ff9b21a37fbc784561076fb23670ae4694bb605) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Windows | `158.0.8127.107` | 2026-12-01 | `158.0.8127.91` | [`03768130ff04`](https://chromium.googlesource.com/chromium/src/+/03768130ff041b65ae5b9ec12e4f1902756ffb44) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Linux | `158.0.8127.107` | 2026-12-01 | `158.0.8127.88` | [`03768130ff04`](https://chromium.googlesource.com/chromium/src/+/03768130ff041b65ae5b9ec12e4f1902756ffb44) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
+| macOS | `158.0.8127.90` | 2026-11-24 | `158.0.8127.89` | [`c1ff4094daf9`](https://chromium.googlesource.com/chromium/src/+/c1ff4094daf96842585398f5900fbe632f25e501) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| Windows | `158.0.8127.90` | 2026-11-24 | `158.0.8127.89` | [`c1ff4094daf9`](https://chromium.googlesource.com/chromium/src/+/c1ff4094daf96842585398f5900fbe632f25e501) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Windows | `158.0.8127.89` | 2026-11-23 | `158.0.8127.88` | [`1de57fa19722`](https://chromium.googlesource.com/chromium/src/+/1de57fa19722fa6d6841d4f596c394d015580656) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Windows | `158.0.8127.88` | 2026-11-23 | `158.0.8127.38` | [`0cefb18236a2`](https://chromium.googlesource.com/chromium/src/+/0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| Windows | `158.0.8127.38` | 2026-11-23 | `158.0.8127.37` | [`bd978cc8489e`](https://chromium.googlesource.com/chromium/src/+/bd978cc8489e498e709a40f55b1037e521b5a22d) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |
+| macOS | `158.0.8127.89` | 2026-11-23 | `158.0.8127.88` | [`1de57fa19722`](https://chromium.googlesource.com/chromium/src/+/1de57fa19722fa6d6841d4f596c394d015580656) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| macOS | `158.0.8127.88` | 2026-11-23 | `158.0.8127.38` | [`0cefb18236a2`](https://chromium.googlesource.com/chromium/src/+/0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| macOS | `158.0.8127.38` | 2026-11-23 | `158.0.8127.37` | [`bd978cc8489e`](https://chromium.googlesource.com/chromium/src/+/bd978cc8489e498e709a40f55b1037e521b5a22d) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
+| Linux | `158.0.8127.88` | 2026-11-23 | `158.0.8127.36` | [`0cefb18236a2`](https://chromium.googlesource.com/chromium/src/+/0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | Linux | `158.0.8127.36` | 2026-11-17 | `157.0.8103.78` | [`14d6f648e8cd`](https://chromium.googlesource.com/chromium/src/+/14d6f648e8cd7ad750a4044200ce94d3321be260) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | macOS | `158.0.8127.37` | 2026-11-12 | `158.0.8127.36` | [`b8c2be851f62`](https://chromium.googlesource.com/chromium/src/+/b8c2be851f62f6a394ec57955d7f31335d7cb6d4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
 | Windows | `158.0.8127.37` | 2026-11-12 | `158.0.8127.36` | [`b8c2be851f62`](https://chromium.googlesource.com/chromium/src/+/b8c2be851f62f6a394ec57955d7f31335d7cb6d4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000) |

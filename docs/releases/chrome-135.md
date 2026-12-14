@@ -1,12 +1,18 @@
 # Chrome 135
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 136 →](chrome-136.md) · [← Chrome 134](chrome-134.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 136 →](chrome-136.md) · [← Chrome 134](chrome-134.md)
 
 **Evidence** · Exact Chrome for Testing `135.0.7049.84` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-135.0.7049.84-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.84/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`6c019e56001911b3fd467e03bf68c435924d62f4`](https://chromium.googlesource.com/chromium/src/+/6c019e56001911b3fd467e03bf68c435924d62f4).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 135.0.7049.84](../screenshots/builds/chrome-for-testing-135.0.7049.84-macos-arm64.md).
+
+## Visual changes
+
+- [The URL index adds an internal debugging switch](../screenshots/visual-changes.md#the-url-index-adds-an-internal-debugging-switch)
 
 ## Changes from the previous release
 

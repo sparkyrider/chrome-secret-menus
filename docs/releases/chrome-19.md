@@ -1,6 +1,6 @@
 # Chrome 19
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 20 →](chrome-20.md) · [← Chrome 18](chrome-18.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 20 →](chrome-20.md) · [← Chrome 18](chrome-18.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/19.0.1084.46) · [Source inventory JSON](../../data/source/chrome-19.json).
 

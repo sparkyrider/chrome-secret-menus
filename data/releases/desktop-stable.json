@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "researchedOn": "2026-11-23",
+  "researchedOn": "2026-12-14",
   "sources": {
     "Windows": "https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Windows&num=1000",
     "macOS": "https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000",
@@ -10,6 +10,105 @@
   },
   "releases": [
     {
+      "milestone": 159,
+      "status": "released",
+      "representativeVersion": "159.0.8154.59",
+      "announcement": {
+        "date": "2026-12-08",
+        "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+      },
+      "builds": [
+        {
+          "platform": "Linux",
+          "version": "159.0.8154.58",
+          "recordedOn": "2026-12-08",
+          "previousVersion": "158.0.8127.107",
+          "chromiumRevision": "dddaafb376caed960222ec039fe068737c3bb2db",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "Windows",
+          "version": "159.0.8154.59",
+          "recordedOn": "2026-12-02",
+          "previousVersion": "159.0.8154.58",
+          "chromiumRevision": "feb46ee808abee961e9321277b70b55697d3f8ad",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "Windows",
+          "version": "159.0.8154.58",
+          "recordedOn": "2026-12-02",
+          "previousVersion": "159.0.8154.34",
+          "chromiumRevision": "dddaafb376caed960222ec039fe068737c3bb2db",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "macOS",
+          "version": "159.0.8154.59",
+          "recordedOn": "2026-12-02",
+          "previousVersion": "159.0.8154.58",
+          "chromiumRevision": "feb46ee808abee961e9321277b70b55697d3f8ad",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "macOS",
+          "version": "159.0.8154.58",
+          "recordedOn": "2026-12-02",
+          "previousVersion": "159.0.8154.34",
+          "chromiumRevision": "dddaafb376caed960222ec039fe068737c3bb2db",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "macOS",
+          "version": "159.0.8154.34",
+          "recordedOn": "2026-11-24",
+          "previousVersion": "159.0.8154.33",
+          "chromiumRevision": "4deb883708d3d25100c5aac2148aafc95dae95ac",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "macOS",
+          "version": "159.0.8154.33",
+          "recordedOn": "2026-11-24",
+          "previousVersion": "159.0.8154.13",
+          "chromiumRevision": "ab2e5d8ad16ca47ad4361c9517225f1ac884d255",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "Windows",
+          "version": "159.0.8154.34",
+          "recordedOn": "2026-11-24",
+          "previousVersion": "159.0.8154.33",
+          "chromiumRevision": "4deb883708d3d25100c5aac2148aafc95dae95ac",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "Windows",
+          "version": "159.0.8154.33",
+          "recordedOn": "2026-11-24",
+          "previousVersion": "159.0.8154.13",
+          "chromiumRevision": "ab2e5d8ad16ca47ad4361c9517225f1ac884d255",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "macOS",
+          "version": "159.0.8154.13",
+          "recordedOn": "2026-11-18",
+          "previousVersion": "158.0.8127.37",
+          "chromiumRevision": "4d790f9eb4c8abe65b8aaa3feba664e7c734ba56",
+          "chromiumBranchPosition": 1739869
+        },
+        {
+          "platform": "Windows",
+          "version": "159.0.8154.13",
+          "recordedOn": "2026-11-18",
+          "previousVersion": "158.0.8127.37",
+          "chromiumRevision": "4d790f9eb4c8abe65b8aaa3feba664e7c734ba56",
+          "chromiumBranchPosition": 1739869
+        }
+      ]
+    },
+    {
       "milestone": 158,
       "status": "released",
       "representativeVersion": "158.0.8127.36",
@@ -18,6 +117,166 @@
         "url": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html"
       },
       "builds": [
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.110",
+          "recordedOn": "2026-12-09",
+          "previousVersion": "158.0.8127.109",
+          "chromiumRevision": "7fba3d060419e108e4dfaa63fb20371413d61fd4",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.110",
+          "recordedOn": "2026-12-09",
+          "previousVersion": "158.0.8127.109",
+          "chromiumRevision": "7fba3d060419e108e4dfaa63fb20371413d61fd4",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.109",
+          "recordedOn": "2026-12-02",
+          "previousVersion": "158.0.8127.108",
+          "chromiumRevision": "6794c5eca2c577a2a8105e641fd90a474e3259ff",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.109",
+          "recordedOn": "2026-12-02",
+          "previousVersion": "158.0.8127.108",
+          "chromiumRevision": "6794c5eca2c577a2a8105e641fd90a474e3259ff",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.91",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.90",
+          "chromiumRevision": "c5a71dfdfc36ad35a0903e86a428da00c64661d8",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.108",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.107",
+          "chromiumRevision": "5ff9b21a37fbc784561076fb23670ae4694bb605",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.107",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.91",
+          "chromiumRevision": "03768130ff041b65ae5b9ec12e4f1902756ffb44",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.91",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.90",
+          "chromiumRevision": "c5a71dfdfc36ad35a0903e86a428da00c64661d8",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.108",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.107",
+          "chromiumRevision": "5ff9b21a37fbc784561076fb23670ae4694bb605",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.107",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.91",
+          "chromiumRevision": "03768130ff041b65ae5b9ec12e4f1902756ffb44",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Linux",
+          "version": "158.0.8127.107",
+          "recordedOn": "2026-12-01",
+          "previousVersion": "158.0.8127.88",
+          "chromiumRevision": "03768130ff041b65ae5b9ec12e4f1902756ffb44",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.90",
+          "recordedOn": "2026-11-24",
+          "previousVersion": "158.0.8127.89",
+          "chromiumRevision": "c1ff4094daf96842585398f5900fbe632f25e501",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.90",
+          "recordedOn": "2026-11-24",
+          "previousVersion": "158.0.8127.89",
+          "chromiumRevision": "c1ff4094daf96842585398f5900fbe632f25e501",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.89",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.88",
+          "chromiumRevision": "1de57fa19722fa6d6841d4f596c394d015580656",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.88",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.38",
+          "chromiumRevision": "0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Windows",
+          "version": "158.0.8127.38",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.37",
+          "chromiumRevision": "bd978cc8489e498e709a40f55b1037e521b5a22d",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.89",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.88",
+          "chromiumRevision": "1de57fa19722fa6d6841d4f596c394d015580656",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.88",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.38",
+          "chromiumRevision": "0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "macOS",
+          "version": "158.0.8127.38",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.37",
+          "chromiumRevision": "bd978cc8489e498e709a40f55b1037e521b5a22d",
+          "chromiumBranchPosition": 1727472
+        },
+        {
+          "platform": "Linux",
+          "version": "158.0.8127.88",
+          "recordedOn": "2026-11-23",
+          "previousVersion": "158.0.8127.36",
+          "chromiumRevision": "0cefb18236a23db1ebb6b2bc040fbbaf8cbe759e",
+          "chromiumBranchPosition": 1727472
+        },
         {
           "platform": "Linux",
           "version": "158.0.8127.36",
@@ -19354,6 +19613,12 @@
           "previousVersion": "47.0.2526.111",
           "chromiumRevision": "6b53888d9893e17210eb2ec98d8e9f8d5ea8a5d1",
           "announcement": "https://chromereleases.googleblog.com/2016/01/stable-channel-update_20.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "48.0.2564.82",
+          "recordedOn": "2016-01-20",
+          "announcement": "https://chromereleases.googleblog.com/2016/01/stable-channel-update_20.html"
         }
       ]
     },
@@ -19446,6 +19711,12 @@
           "previousVersion": "46.0.2490.86",
           "chromiumRevision": "9a9ccd65b451d3e6098e7d2632befae54e596791",
           "announcement": "https://chromereleases.googleblog.com/2015/12/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "47.0.2526.73",
+          "recordedOn": "2015-12-01",
+          "announcement": "https://chromereleases.googleblog.com/2015/12/stable-channel-update.html"
         }
       ]
     },
@@ -19516,6 +19787,12 @@
           "recordedOn": "2015-10-13",
           "previousVersion": "45.0.2454.101",
           "chromiumRevision": "07d51ee3ea74c918d7eb65938af89e443bf95a3a",
+          "announcement": "https://chromereleases.googleblog.com/2015/10/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "46.0.2490.71",
+          "recordedOn": "2015-10-13",
           "announcement": "https://chromereleases.googleblog.com/2015/10/stable-channel-update.html"
         }
       ]
@@ -19609,6 +19886,12 @@
           "recordedOn": "2015-09-01",
           "previousVersion": "44.0.2403.157",
           "chromiumRevision": "4321fbd965a0cfb327829005e6054c07669f81d5",
+          "announcement": "https://chromereleases.googleblog.com/2015/09/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "45.0.2454.85",
+          "recordedOn": "2015-09-01",
           "announcement": "https://chromereleases.googleblog.com/2015/09/stable-channel-update.html"
         }
       ]
@@ -19746,6 +20029,12 @@
           "recordedOn": "2015-07-21",
           "previousVersion": "43.0.2357.134",
           "chromiumRevision": "87743e845df958e132adc9a024b608e6a81f767e",
+          "announcement": "https://chromereleases.googleblog.com/2015/07/stable-channel-update_21.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "44.0.2403.89",
+          "recordedOn": "2015-07-21",
           "announcement": "https://chromereleases.googleblog.com/2015/07/stable-channel-update_21.html"
         }
       ]
@@ -19892,6 +20181,12 @@
           "previousVersion": "42.0.2311.152",
           "chromiumRevision": "d4165d5336fc2cd9a9ee89694c5f3e0a7e611774",
           "announcement": "https://chromereleases.googleblog.com/2015/05/stable-channel-update_19.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "43.0.2357.65",
+          "recordedOn": "2015-05-19",
+          "announcement": "https://chromereleases.googleblog.com/2015/05/stable-channel-update_19.html"
         }
       ]
     },
@@ -19960,6 +20255,12 @@
           "recordedOn": "2015-04-14",
           "previousVersion": "41.0.2272.118",
           "chromiumRevision": "5d28207cac889976c94107da36f69ae01ff0223e",
+          "announcement": "https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "42.0.2311.90",
+          "recordedOn": "2015-04-14",
           "announcement": "https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html"
         }
       ]
@@ -20059,6 +20360,12 @@
           "recordedOn": "2015-03-03",
           "previousVersion": "40.0.2214.115",
           "chromiumRevision": "45d2489fbf9d0f9020010fe18ce8f6dcf0e2da9a",
+          "announcement": "https://chromereleases.googleblog.com/2015/03/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "41.0.2272.76",
+          "recordedOn": "2015-03-03",
           "announcement": "https://chromereleases.googleblog.com/2015/03/stable-channel-update.html"
         }
       ]
@@ -20179,6 +20486,12 @@
           "previousVersion": "39.0.2171.99",
           "chromiumRevision": "39fb37d2cea6903d5dfbaa4a243f45bf15c2f5bc",
           "announcement": "https://chromereleases.googleblog.com/2015/01/stable-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "40.0.2214.91",
+          "recordedOn": "2015-01-21",
+          "announcement": "https://chromereleases.googleblog.com/2015/01/stable-update.html"
         }
       ]
     },
@@ -20271,6 +20584,12 @@
           "recordedOn": "2014-11-18",
           "previousVersion": "38.0.2125.122",
           "chromiumRevision": "df9a6771580cfbd8eca670eb8bd779a0712b895e",
+          "announcement": "https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "39.0.2171.65",
+          "recordedOn": "2014-11-18",
           "announcement": "https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html"
         }
       ]
@@ -20365,6 +20684,12 @@
           "previousVersion": "37.0.2062.120",
           "chromiumRevision": "b85e622b0cf61866bf83955940eee17b95125940",
           "announcement": "https://chromereleases.googleblog.com/2014/10/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "38.0.2125.101",
+          "recordedOn": "2014-10-07",
+          "announcement": "https://chromereleases.googleblog.com/2014/10/stable-channel-update.html"
         }
       ]
     },
@@ -20444,6 +20769,12 @@
           "recordedOn": "2014-08-26",
           "previousVersion": "36.0.1985.143",
           "announcement": "https://chromereleases.googleblog.com/2014/08/stable-channel-update_26.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "37.0.2062.94",
+          "recordedOn": "2014-08-26",
+          "announcement": "https://chromereleases.googleblog.com/2014/08/stable-channel-update_26.html"
         }
       ]
     },
@@ -20493,6 +20824,12 @@
           "previousVersion": "35.0.1916.153",
           "chromiumRevision": "283153",
           "announcement": "https://chromereleases.googleblog.com/2014/07/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "36.0.1985.125",
+          "recordedOn": "2014-07-16",
+          "announcement": "https://chromereleases.googleblog.com/2014/07/stable-channel-update.html"
         }
       ]
     },
@@ -20541,6 +20878,12 @@
           "recordedOn": "2014-05-20",
           "previousVersion": "34.0.1847.137",
           "chromiumRevision": "270117",
+          "announcement": "https://chromereleases.googleblog.com/2014/05/stable-channel-update_20.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "35.0.1916.114",
+          "recordedOn": "2014-05-20",
           "announcement": "https://chromereleases.googleblog.com/2014/05/stable-channel-update_20.html"
         }
       ]
@@ -20613,6 +20956,12 @@
           "previousVersion": "33.0.1750.152",
           "chromiumRevision": "260972",
           "announcement": "https://chromereleases.googleblog.com/2014/04/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "34.0.1847.116",
+          "recordedOn": "2014-04-08",
+          "announcement": "https://chromereleases.googleblog.com/2014/04/stable-channel-update.html"
         }
       ]
     },
@@ -20639,6 +20988,12 @@
           "recordedOn": "2014-03-15",
           "previousVersion": "33.0.1750.149",
           "chromiumRevision": "256984"
+        },
+        {
+          "platform": "Windows",
+          "version": "33.0.1750.154",
+          "recordedOn": "2014-03-14",
+          "announcement": "https://chromereleases.googleblog.com/2014/03/stable-channel-update_14.html"
         },
         {
           "platform": "macOS",
@@ -20778,6 +21133,12 @@
           "recordedOn": "2014-01-14",
           "previousVersion": "31.0.1650.63",
           "chromiumRevision": "244503",
+          "announcement": "https://chromereleases.googleblog.com/2014/01/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "32.0.1700.76",
+          "recordedOn": "2014-01-14",
           "announcement": "https://chromereleases.googleblog.com/2014/01/stable-channel-update.html"
         }
       ]
@@ -20923,6 +21284,12 @@
           "previousVersion": "29.0.1547.76",
           "chromiumRevision": "225456",
           "announcement": "https://chromereleases.googleblog.com/2013/10/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "30.0.1599.66",
+          "recordedOn": "2013-10-01",
+          "announcement": "https://chromereleases.googleblog.com/2013/10/stable-channel-update.html"
         }
       ]
     },
@@ -20979,6 +21346,12 @@
           "announcement": "https://chromereleases.googleblog.com/2013/09/stable-channel-update.html"
         },
         {
+          "platform": "Windows",
+          "version": "29.0.1547.66",
+          "recordedOn": "2013-09-02",
+          "announcement": "https://chromereleases.googleblog.com/2013/09/stable-channel-update.html"
+        },
+        {
           "platform": "macOS",
           "version": "29.0.1547.62",
           "recordedOn": "2013-08-28",
@@ -21006,6 +21379,12 @@
           "previousVersion": "28.0.1500.95",
           "chromiumRevision": "217859",
           "announcement": "https://chromereleases.googleblog.com/2013/08/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "29.0.1547.57",
+          "recordedOn": "2013-08-20",
+          "announcement": "https://chromereleases.googleblog.com/2013/08/stable-channel-update.html"
         }
       ]
     },
@@ -21032,6 +21411,12 @@
           "recordedOn": "2013-07-30",
           "previousVersion": "28.0.1500.71",
           "chromiumRevision": "213514",
+          "announcement": "https://chromereleases.googleblog.com/2013/07/stable-channel-update_30.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "28.0.1500.95",
+          "recordedOn": "2013-07-30",
           "announcement": "https://chromereleases.googleblog.com/2013/07/stable-channel-update_30.html"
         },
         {
@@ -21164,6 +21549,12 @@
           "recordedOn": "2013-05-21",
           "previousVersion": "26.0.1410.63",
           "chromiumRevision": "200836",
+          "announcement": "https://chromereleases.googleblog.com/2013/05/stable-channel-release.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "27.0.1453.93",
+          "recordedOn": "2013-05-21",
           "announcement": "https://chromereleases.googleblog.com/2013/05/stable-channel-release.html"
         }
       ]
@@ -21326,6 +21717,12 @@
           "previousVersion": "24.0.1312.70",
           "chromiumRevision": "6a6730a60c8b1689850a8666005faa593dbaee86",
           "announcement": "https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "25.0.1364.97",
+          "recordedOn": "2013-02-21",
+          "announcement": "https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html"
         }
       ]
     },
@@ -21432,6 +21829,12 @@
           "previousVersion": "23.0.1271.97",
           "chromiumRevision": "427c9f2540352770ea0a0662a4c90728ac0f4417",
           "announcement": "https://chromereleases.googleblog.com/2013/01/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "24.0.1312.52",
+          "recordedOn": "2013-01-10",
+          "announcement": "https://chromereleases.googleblog.com/2013/01/stable-channel-update.html"
         }
       ]
     },
@@ -21533,6 +21936,12 @@
           "previousVersion": "22.0.1229.94",
           "chromiumRevision": "eb3146a9fcc7ca9908c4d809472c32cb0997414d",
           "announcement": "https://chromereleases.googleblog.com/2012/11/stable-channel-release-and-beta-channel.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "23.0.1271.64",
+          "recordedOn": "2012-11-06",
+          "announcement": "https://chromereleases.googleblog.com/2012/11/stable-channel-release-and-beta-channel.html"
         }
       ]
     },
@@ -21618,6 +22027,12 @@
       "builds": [
         {
           "platform": "macOS",
+          "version": "21.0.1180.90",
+          "recordedOn": "2012-09-24",
+          "announcement": "https://chromereleases.googleblog.com/2012/09/stable-channel-update.html"
+        },
+        {
+          "platform": "macOS",
           "version": "21.0.1180.89",
           "recordedOn": "2012-08-30",
           "previousVersion": "21.0.1180.82",
@@ -21652,6 +22067,12 @@
           "recordedOn": "2012-08-21",
           "previousVersion": "21.0.1180.79",
           "chromiumRevision": "24e77c2e2f213618fa43a62de8476eaa5016cf14",
+          "announcement": "https://chromereleases.googleblog.com/2012/08/stable-channel-update_21.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "21.0.1180.83",
+          "recordedOn": "2012-08-21",
           "announcement": "https://chromereleases.googleblog.com/2012/08/stable-channel-update_21.html"
         },
         {
@@ -21726,6 +22147,12 @@
           "recordedOn": "2012-07-31",
           "previousVersion": "20.0.1132.57",
           "chromiumRevision": "dfa40603224d944227f7f6c31be62eb1c66def5f",
+          "announcement": "https://chromereleases.googleblog.com/2012/07/stable-channel-release.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "21.0.1180.60",
+          "recordedOn": "2012-07-31",
           "announcement": "https://chromereleases.googleblog.com/2012/07/stable-channel-release.html"
         }
       ]
@@ -21797,6 +22224,12 @@
           "recordedOn": "2012-06-26",
           "previousVersion": "19.0.1084.56",
           "chromiumRevision": "21e71e400d29c74a7d41bc3d7bf3b1d8be004401",
+          "announcement": "https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "20.0.1132.43",
+          "recordedOn": "2012-06-26",
           "announcement": "https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html"
         }
       ]
@@ -21987,6 +22420,12 @@
           "previousVersion": "17.0.963.83",
           "chromiumRevision": "7a59b79cb3b714b592821264182d46fd6f769d37",
           "announcement": "https://chromereleases.googleblog.com/2012/03/stable-channel-release-and-beta-channel.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "18.0.1025.142",
+          "recordedOn": "2012-03-28",
+          "announcement": "https://chromereleases.googleblog.com/2012/03/stable-channel-release-and-beta-channel.html"
         }
       ]
     },
@@ -22117,6 +22556,12 @@
           "previousVersion": "16.0.912.77",
           "chromiumRevision": "a1857a1d70734d4bd3f8b681aca73d7da9581460",
           "announcement": "https://chromereleases.googleblog.com/2012/02/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "17.0.963.46",
+          "recordedOn": "2012-02-08",
+          "announcement": "https://chromereleases.googleblog.com/2012/02/stable-channel-update.html"
         }
       ]
     },
@@ -22184,6 +22629,12 @@
           "recordedOn": "2011-12-13",
           "previousVersion": "15.0.874.121",
           "chromiumRevision": "95fea742bb7690c548001b571c7c5dd0ae79352d",
+          "announcement": "https://chromereleases.googleblog.com/2011/12/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "16.0.912.63",
+          "recordedOn": "2011-12-13",
           "announcement": "https://chromereleases.googleblog.com/2011/12/stable-channel-update.html"
         }
       ]
@@ -22275,6 +22726,12 @@
           "recordedOn": "2011-10-25",
           "previousVersion": "14.0.835.202",
           "chromiumRevision": "7a1f6efd07fda0fa7bdaa9e216f6521667279e0e",
+          "announcement": "https://chromereleases.googleblog.com/2011/10/chrome-stable-release.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "15.0.874.102",
+          "recordedOn": "2011-10-25",
           "announcement": "https://chromereleases.googleblog.com/2011/10/chrome-stable-release.html"
         }
       ]
@@ -22545,6 +23002,12 @@
           "previousVersion": "11.0.696.77",
           "chromiumRevision": "0209d413e1503ea8a688b986dd8a65d08514b967",
           "announcement": "https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "12.0.742.91",
+          "recordedOn": "2011-06-07",
+          "announcement": "https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html"
         }
       ]
     },
@@ -22655,6 +23118,12 @@
           "recordedOn": "2011-04-27",
           "previousVersion": "10.0.648.205",
           "chromiumRevision": "18f144687d6136e150f237c149f2e9d2d065be94",
+          "announcement": "https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "11.0.696.57",
+          "recordedOn": "2011-04-27",
           "announcement": "https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html"
         }
       ]
@@ -22792,6 +23261,12 @@
           "recordedOn": "2011-03-08",
           "previousVersion": "9.0.597.107",
           "chromiumRevision": "e8740d27a85d4ad5ac70a63115aeb6cc8c7687a9",
+          "announcement": "https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "10.0.648.127",
+          "recordedOn": "2011-03-08",
           "announcement": "https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html"
         }
       ]
@@ -23015,6 +23490,12 @@
           "previousVersion": "6.0.472.63",
           "chromiumRevision": "9a9057fe6ac20056ff27d6dc5611c1483fae02f7",
           "announcement": "https://chromereleases.googleblog.com/2010/10/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "7.0.517.41",
+          "recordedOn": "2010-10-19",
+          "announcement": "https://chromereleases.googleblog.com/2010/10/stable-channel-update.html"
         }
       ]
     },
@@ -23084,6 +23565,12 @@
           "chromiumRevision": "5d2c96e58456480425ea6a78f024a94602b629d0"
         },
         {
+          "platform": "Windows",
+          "version": "6.0.472.59",
+          "recordedOn": "2010-09-14",
+          "announcement": "https://chromereleases.googleblog.com/2010/09/stable-beta-channel-updates_14.html"
+        },
+        {
           "platform": "macOS",
           "version": "6.0.472.55",
           "recordedOn": "2010-09-07",
@@ -23120,6 +23607,12 @@
           "previousVersion": "5.0.375.127",
           "chromiumRevision": "3011df9257cbb4530269eff5fb1e6fbce50bb3fa",
           "announcement": "https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "6.0.472.53",
+          "recordedOn": "2010-09-02",
+          "announcement": "https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html"
         }
       ]
     },
@@ -23149,6 +23642,12 @@
           "announcement": "https://chromereleases.googleblog.com/2010/08/stable-channel-update_19.html"
         },
         {
+          "platform": "Windows",
+          "version": "5.0.375.127",
+          "recordedOn": "2010-08-19",
+          "announcement": "https://chromereleases.googleblog.com/2010/08/stable-channel-update_19.html"
+        },
+        {
           "platform": "Linux",
           "version": "5.0.375.126",
           "recordedOn": "2010-08-11",
@@ -23159,6 +23658,12 @@
           "version": "5.0.375.126",
           "recordedOn": "2010-08-10",
           "previousVersion": "5.0.375.125",
+          "announcement": "https://chromereleases.googleblog.com/2010/08/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "5.0.375.126",
+          "recordedOn": "2010-08-10",
           "announcement": "https://chromereleases.googleblog.com/2010/08/stable-channel-update.html"
         },
         {
@@ -23178,6 +23683,18 @@
           "announcement": "https://chromereleases.googleblog.com/2010/07/stable-channel-update_26.html"
         },
         {
+          "platform": "Windows",
+          "version": "5.0.375.125",
+          "recordedOn": "2010-07-26",
+          "announcement": "https://chromereleases.googleblog.com/2010/07/stable-channel-update_26.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "5.0.375.99",
+          "recordedOn": "2010-07-02",
+          "announcement": "https://chromereleases.googleblog.com/2010/07/stable-channel-update.html"
+        },
+        {
           "platform": "macOS",
           "version": "5.0.375.99",
           "recordedOn": "2010-07-01",
@@ -23205,6 +23722,12 @@
           "recordedOn": "2010-06-24",
           "previousVersion": "5.0.375.70",
           "chromiumRevision": "f0e144159dee995efb9dbaaadf55d530136270e7",
+          "announcement": "https://chromereleases.googleblog.com/2010/06/stable-channel-update_24.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "5.0.375.86",
+          "recordedOn": "2010-06-24",
           "announcement": "https://chromereleases.googleblog.com/2010/06/stable-channel-update_24.html"
         },
         {
@@ -23221,6 +23744,12 @@
           "recordedOn": "2010-06-08",
           "previousVersion": "5.0.375.55",
           "chromiumRevision": "dc500d1028c37e639a84b08e96de0d5ab2e97777",
+          "announcement": "https://chromereleases.googleblog.com/2010/06/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "5.0.375.70",
+          "recordedOn": "2010-06-08",
           "announcement": "https://chromereleases.googleblog.com/2010/06/stable-channel-update.html"
         },
         {
@@ -23254,9 +23783,39 @@
       "builds": [
         {
           "platform": "Windows",
+          "version": "4.1.249.1064",
+          "recordedOn": "2010-04-27",
+          "announcement": "https://chromereleases.googleblog.com/2010/04/stable-update-bug-and-security-fixes.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "4.1.249.1059",
+          "recordedOn": "2010-04-20",
+          "announcement": "https://chromereleases.googleblog.com/2010/04/stable-update-security-fixes.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "4.1.249.1045",
+          "recordedOn": "2010-03-30",
+          "announcement": "https://chromereleases.googleblog.com/2010/03/stable-update-disable-translate.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "4.1.249.1042",
+          "recordedOn": "2010-03-23",
+          "announcement": "https://chromereleases.googleblog.com/2010/03/stable-update-fix-extension-install.html"
+        },
+        {
+          "platform": "Windows",
           "version": "4.1.249.1036",
           "recordedOn": "2010-03-17",
           "announcement": "https://chromereleases.googleblog.com/2010/03/stable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "4.0.249.89",
+          "recordedOn": "2010-02-10",
+          "announcement": "https://chromereleases.googleblog.com/2010/02/stable-channel-update.html"
         },
         {
           "platform": "Windows",
@@ -23277,6 +23836,30 @@
       "builds": [
         {
           "platform": "Windows",
+          "version": "3.0.195.38",
+          "recordedOn": "2009-12-14",
+          "announcement": "https://chromereleases.googleblog.com/2009/12/stable-update-crash-fixes.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "3.0.195.33",
+          "recordedOn": "2009-11-12",
+          "announcement": "https://chromereleases.googleblog.com/2009/11/stable-update-fix-google-chrome-not.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "3.0.195.27",
+          "recordedOn": "2009-10-12",
+          "announcement": "https://chromereleases.googleblog.com/2009/10/betastable-channel-update.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "3.0.195.24",
+          "recordedOn": "2009-09-30",
+          "announcement": "https://chromereleases.googleblog.com/2009/09/stable-channel-update_30.html"
+        },
+        {
+          "platform": "Windows",
           "version": "3.0.195.21",
           "recordedOn": "2009-09-15",
           "announcement": "https://chromereleases.googleblog.com/2009/09/stable-channel-update.html"
@@ -23292,6 +23875,30 @@
         "url": "https://chromereleases.googleblog.com/2009/05/stable-update-google-chrome-2017228.html"
       },
       "builds": [
+        {
+          "platform": "Windows",
+          "version": "2.0.172.43",
+          "recordedOn": "2009-08-25",
+          "announcement": "https://chromereleases.googleblog.com/2009/08/stable-update-security-fixes.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "2.0.172.37",
+          "recordedOn": "2009-07-16",
+          "announcement": "https://chromereleases.googleblog.com/2009/07/stable-beta-update-bug-fixes.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "2.0.172.33",
+          "recordedOn": "2009-06-22",
+          "announcement": "https://chromereleases.googleblog.com/2009/06/stable-beta-update-security-fix.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "2.0.172.31",
+          "recordedOn": "2009-06-09",
+          "announcement": "https://chromereleases.googleblog.com/2009/06/stable-update-2-webkit-security-fixes.html"
+        },
         {
           "platform": "Windows",
           "version": "2.0.172.28",
@@ -23310,6 +23917,48 @@
         "url": "https://chromereleases.googleblog.com/2008/12/stable-release-google-chrome-is-out-of.html"
       },
       "builds": [
+        {
+          "platform": "Windows",
+          "version": "1.0.154.65",
+          "recordedOn": "2009-05-07",
+          "announcement": "https://chromereleases.googleblog.com/2009/05/stable-update-bug-fix.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "1.0.154.64",
+          "recordedOn": "2009-05-05",
+          "announcement": "https://chromereleases.googleblog.com/2009/05/stable-update-security-fix.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "1.0.154.59",
+          "recordedOn": "2009-04-23",
+          "announcement": "https://chromereleases.googleblog.com/2009/04/stable-update-security-fix.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "1.0.154.53",
+          "recordedOn": "2009-03-23",
+          "announcement": "https://chromereleases.googleblog.com/2009/03/stable-update-fix-default-browser-on.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "1.0.154.48",
+          "recordedOn": "2009-02-03",
+          "announcement": "https://chromereleases.googleblog.com/2009/02/stable-and-beta-update-incognito-mode.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "1.0.154.46",
+          "recordedOn": "2009-01-28",
+          "announcement": "https://chromereleases.googleblog.com/2009/01/stable-beta-update-yahoo-mail-and.html"
+        },
+        {
+          "platform": "Windows",
+          "version": "1.0.154.43",
+          "recordedOn": "2009-01-09",
+          "announcement": "https://chromereleases.googleblog.com/2009/01/stable-beta-update-new-gears.html"
+        },
         {
           "platform": "Windows",
           "version": "1.0.154.36",

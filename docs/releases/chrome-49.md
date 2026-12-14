@@ -1,6 +1,6 @@
 # Chrome 49
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 50 →](chrome-50.md) · [← Chrome 48](chrome-48.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 50 →](chrome-50.md) · [← Chrome 48](chrome-48.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/49.0.2623.75) · [Source inventory JSON](../../data/source/chrome-49.json).
 

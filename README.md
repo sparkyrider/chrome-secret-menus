@@ -8,31 +8,55 @@ Paste `chrome://chrome-urls` into Google Chrome's address bar to see its hidden
 menus. `chrome://about` opens the same list. This guide explains which pages
 help you check settings, troubleshoot a problem, or inspect how Chrome works.
 
-> **Verified November 23, 2026 · Chrome 158 Stable.** Google announced
-> **158.0.8127.36/.37** for Windows and macOS and **158.0.8127.36** for Linux.
-> The rollout is staged. Check your installed build at `chrome://version`.
-> [Google's desktop release announcement](https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html).
+> **Verified December 14, 2026 · Chrome 159 Stable.** Google announced
+> **159.0.8154.58/.59** for Windows and macOS and **159.0.8154.58** for Linux.
+> Check your installed version at `chrome://version`.
+> [Desktop Stable announcement](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) ·
+> [Chrome 160 Early Stable for a limited Windows and Mac rollout](https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html).
 
-In a fresh **Chrome for Testing 158.0.8127.36** profile on macOS arm64, Chrome
-listed **127 Chrome URLs** (115 enabled, 12 disabled), **41 internal debugging
+In a fresh **Chrome for Testing 159.0.8154.59** profile on macOS arm64, Chrome
+listed **127 Chrome URLs** (114 enabled, 13 disabled), **41 internal debugging
 entries** (39 configuration-enabled, 2 disabled), and **34 debug commands**.
-The [complete November snapshot](data/chrome-158.0.8127.36-macos-arm64.json)
-preserves all three lists. For the changes since July, see
-[renamed and retired pages](#removed-renamed-and-easily-misunderstood-pages).
+[Complete December snapshot](data/chrome-159.0.8154.59-macos-arm64.json).
+
+**What changed since Chrome 158?** The total stayed at 127. The regular list
+gained `chrome://craft` as a disabled entry and lost `chrome://sync-confirmation`.
+The internal debugging and command lists matched the previous capture.
+The [visual comparisons](docs/screenshots/visual-changes.md) also show changes
+to tab settings, third-party cookie guidance, and the Isolated Web App tool.
+[Compare the Craft entries](docs/screenshots/visual-changes.md#craft-appears-in-the-url-index) ·
+[Chrome 159 inventory and changes](docs/releases/chrome-159.md) ·
+[Renamed and retired pages](#removed-renamed-and-easily-misunderstood-pages).
 
 ## Browse previous Chrome releases
 
-The [Chrome Stable release archive](docs/README.md) covers every desktop
-milestone from Chrome 158 back to Chrome 1. Each release page includes its
-URL inventory, a comparison with the preceding release where evidence is
-comparable, and the desktop builds found in Google's release records. Browse
-the [URL history](docs/urls/README.md) by address, or follow
+The [desktop Stable archive](docs/README.md) covers **Chrome 1–159**. It has
+one page for each of the 158 shipped milestones plus a note explaining
+[why Chrome 82 was skipped](docs/releases/chrome-82.md). Each shipped milestone
+has one indexed build. The tables also list known Windows, macOS, and Linux
+builds. A build record alone does not mean the browser was run.
+
+- **45 inventories** come from running Chrome for Testing on macOS arm64.
+- **112 inventories** come from matching release source. For [Chrome 1](docs/releases/chrome-1.md), only a same-era Chromium revision was available.
+- [Screenshot coverage](docs/screenshots/coverage.md) identifies the specific builds and platforms photographed. Archived Chromium images are labeled separately.
+
+Browse the [URL history](docs/urls/README.md) by address or follow
 [major menu changes](docs/menu-history.md) across releases.
+
+## See how the pages changed
+
+Start with [what changed between builds](docs/screenshots/visual-changes.md)
+for screenshots of new controls, reorganized settings, and diagnostic
+panels. The [full timelines](docs/screenshots/README.md) link every capture
+to its exact build, product, and platform. The
+[visual troubleshooting guides](docs/guides/README.md) connect these screens
+to common problems, including graphics acceleration, tab reloads, and site
+permissions.
 
 ## Start with Chrome's own list
 
 Your browser builds its own list from the platform, profile, policies, and
-features it has enabled. Chrome 158 groups entries under three headings.
+features it has enabled. Chrome 159 groups entries under three headings.
 
 1. **List of Chrome URLs** includes ordinary settings and diagnostic pages,
    embedded dialogs, side panels, and registered features. Disabled entries
@@ -48,7 +72,7 @@ features it has enabled. Chrome 158 groups entries under three headings.
 
 | Status | Meaning |
 | --- | --- |
-| **Available** | Enabled in the Chrome 158 macOS capture, or directly verified for a subpage. |
+| **Available** | Enabled in the Chrome 159 macOS capture, or directly verified for a subpage. |
 | **Internal toggle** | Requires the master toggle under Internal Debugging Page URLs. |
 | **Feature/profile** | Registered, but usefulness or availability depends on a feature, account, region, policy, or profile state. |
 | **Platform/build** | Compiled or registered only on certain operating systems or build configurations. |
@@ -56,7 +80,7 @@ features it has enabled. Chrome 158 groups entries under three headings.
 | **Partially legacy** | The page remains useful, but a major older function has been removed. |
 | **Legacy alias** | Still resolves, but another host is canonical. |
 | **Removed** | No longer registered in the stated Chrome release. |
-| **Upstream only** | Found in the pinned Chromium development source and absent from the Chrome 158 release source. |
+| **Upstream only** | Found in the pinned Chromium development source and absent from the Chrome 159 release source. |
 
 > [!CAUTION]
 > Internal pages can reveal visited origins, account identifiers, device
@@ -126,7 +150,7 @@ troubleshooting.
 | URL | Status | What it is for |
 | --- | --- | --- |
 | `chrome://blob-internals` | Available | Active blob objects and backing storage. |
-| `chrome://discards` | Internal toggle | Tab lifecycle/discardability state and manual discard controls. |
+| `chrome://discards` | Internal toggle | Tab lifecycle and manual discard controls. [See the Chrome 159 capture warning](docs/guides/tabs.md). |
 | `chrome://indexeddb-internals` | Available | IndexedDB origins, paths, and metadata. |
 | `chrome://quota-internals` | Available | Storage quota usage and buckets by origin. |
 | `chrome://tracing` | Internal toggle | Low-level tracing UI; separate from the newer Local Traces page. |
@@ -153,9 +177,10 @@ troubleshooting.
 | `chrome://apps` | Available | Chrome's app home for installed web apps and, where applicable, legacy Chrome Apps. The page itself is not obsolete. |
 | `chrome://app-settings` | Flow/embedded | Per-app settings surface, normally opened with an app identifier. |
 | `chrome://bookmarks` | Available | Bookmark Manager. |
+| `chrome://craft` | Feature/profile | Listed but disabled in the Chrome 159 capture. Its [Craft feature check](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/craft/craft_ui.cc#22) is independent of the debugging switch. |
 | `chrome://downloads` | Available | Downloads UI. |
 | `chrome://history` | Available | Browsing History UI. |
-| `chrome://iwa-dev` | Available / Feature/profile | Isolated Web App Developer Tool. The page opens in a regular profile. Installing or updating development apps requires IWA developer mode. [Chromium's IWA tool documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/iwa_dev/README.md). |
+| `chrome://iwa-dev` | Available / Feature/profile | Isolated Web App Developer Tool. The page opens in a regular profile. Installing or updating development apps requires IWA developer mode. [Chromium's IWA tool documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/iwa_dev/README.md). |
 | `chrome://ntp-tiles-internals` | Available | See which sites supply the shortcut tiles on the New Tab Page and where Chrome got them. |
 | `chrome://password-manager-internals` | Available | Password-manager event diagnostics. Output can be sensitive. |
 | `chrome://print` | Platform/build | Print Preview in builds that include it; normally opened as part of a print flow. |
@@ -184,7 +209,7 @@ eligible.
 
 ## Complete Internal Debugging URL set
 
-The Chrome 158 macOS capture started with the master toggle off. Turning it on
+The Chrome 159 macOS capture started with the master toggle off. Turning it on
 made 39 of these 41 entries clickable. The two marked “+ feature” still had
 an unmet feature check.
 
@@ -198,7 +223,7 @@ an unmet feature check.
 | `chrome://content-settings` | Internal toggle | Inspect Chrome's content-setting rules, patterns, and sources. Use `chrome://settings/content` to change site permissions. |
 | `chrome://context-hub` | Internal toggle | Experimental Context Hub diagnostics. |
 | `chrome://contextual-cueing-internals` | Internal toggle | Contextual cue generation and feedback. |
-| `chrome://critical-actions-internals` | Internal toggle | Inspect recorded critical actions. The page opens even when action logging is inactive. [Chromium's page documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/critical_actions/README.md). |
+| `chrome://critical-actions-internals` | Internal toggle | Inspect recorded critical actions. The page opens even when action logging is inactive. [Chromium's page documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/critical_actions/README.md). |
 | `chrome://data-sharing-internals` | Internal toggle | Data-sharing and shared-tab-group service state. |
 | `chrome://discards` | Internal toggle | Tab lifecycle and discard controls. |
 | `chrome://download-internals` | Internal toggle | Download service tasks and state. |
@@ -252,7 +277,7 @@ produces an empty or incomplete surface.
 
 ## Platform and build differences
 
-Both dated snapshots cover macOS arm64. The Chrome 158 source also identifies
+The runtime inventories cover macOS arm64. The Chrome 159 source also identifies
 pages compiled for other operating systems and builds.
 
 | URL | Where/when |
@@ -260,8 +285,8 @@ pages compiled for other operating systems and builds.
 | `chrome://conflicts` | Windows module/conflict diagnostics. |
 | `chrome://sandbox` | Windows, Linux, ChromeOS, and Android; not macOS. |
 | `chrome://linux-proxy-config` | Linux, ChromeOS, and OpenBSD. |
-| `chrome://unexportable-keys-internals` | macOS in Chrome 158. |
-| `chrome://chrome-finds-internals` | Chrome 158 registers this diagnostic under its Android build guard. It was also listed in the July desktop capture. [Registration in Chrome 158](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#353). |
+| `chrome://unexportable-keys-internals` | macOS in Chrome 159. |
+| `chrome://chrome-finds-internals` | Chrome 159 registers this diagnostic under its Android build guard. It was also listed in the July desktop capture. [Registration in Chrome 159](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/chrome_web_ui_configs.cc#353). |
 | `chrome://webxr-internals` | Builds with WebXR/VR support. |
 | `chrome://print`, extension pages, certificate UI | Depend on their corresponding build features. |
 
@@ -273,11 +298,12 @@ desktop inventory.
 
 The July guide listed `chrome://iwa-dev`, `chrome://notebooks-internals`, and
 `chrome://organizer-panel.top-chrome` as development-only. All three appear in
-Chrome 158 Stable. The table tracks older addresses that changed or often cause
+Chrome 159 Stable. The table tracks older addresses that changed or often cause
 confusion. [July Chrome 151 snapshot](data/chrome-151.0.7922.71-macos-arm64.json).
 
-| URL or area | Chrome 158 status | Current guidance |
+| URL or area | Chrome 159 status | Current guidance |
 | --- | --- | --- |
+| `chrome://sync-confirmation` | **Removed** | Chrome 158 [registered this sign-in dialog](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#413). It left the [Chrome 159 desktop list](docs/releases/chrome-159.md#changes-from-the-previous-release). Use Settings to manage sync. |
 | `chrome://omnibox` | **Legacy alias** | Redirects to `chrome://omnibox-internals`, which requires the internal debugging toggle. Paths, queries, and fragments survive the redirect. [Chromium rename](https://chromium.googlesource.com/chromium/src/+/dc45e295ff43587775c85e7183c509f47e662bfc). |
 | `chrome://memory-internals` | **Removed** | Chromium retired its old heap-profiling UI. For trace recording, use `chrome://traces`. [Heap-profiler removal](https://chromium.googlesource.com/chromium/src/+/a96d6bdf29f85803872faee47f723d7ff48bda58). |
 | `chrome://content-annotator-internals` | **Removed** | The content-annotation diagnostic page and its logging backend were deleted. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/b097414df3afcaab1a7a24a3c3768a568b050f34). |
@@ -322,11 +348,15 @@ own set under **Command URLs for Debug**.
 
 ## Chromium development preview
 
-`chrome://craft` is **upstream only**. The November 23 Chromium main revision
-(Chrome 160 development) registers this desktop page behind the Craft feature.
-Chrome 158 has no corresponding registration.
-[Pinned development registration](https://chromium.googlesource.com/chromium/src/+/567b985b342dbd46faf32b83d25accbf287259dd/chrome/browser/ui/webui/chrome_web_ui_configs.cc#375) ·
-[Craft feature check](https://chromium.googlesource.com/chromium/src/+/567b985b342dbd46faf32b83d25accbf287259dd/chrome/browser/ui/webui/craft/craft_ui.cc).
+The [December 14 Chromium development revision](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ui/webui/chrome_web_ui_configs.cc#379)
+includes the following **upstream only** examples. They are absent from the
+Chrome 159 desktop registrations and the tested index.
+
+| Address | What the development source shows |
+| --- | --- |
+| `chrome://agent-permission-prompt` | [Permission dialog](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ui/webui/agent_permission_prompt/agent_permission_prompt_ui.h#18) for regular profiles with the Agents feature. |
+| `chrome://agents-flyout.top-chrome` | A browser-owned [flyout](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ui/webui/agents_flyout/agents_flyout_ui.cc#33) that requires an agent service for the profile. |
+| `chrome://ttc-internals` | [Internal diagnostics](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ttc/debug/ttc_internals_ui.h#19) in builds that [enable TTC debug tools](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ui/webui/chrome_web_ui_configs.cc#493). |
 
 ## Edge and Brave
 
@@ -347,8 +377,8 @@ the matching Chromium tag establish which menus it lists.
   for desktop versions and staged rollouts.
 - [Chrome for Testing availability](https://googlechromelabs.github.io/chrome-for-testing/)
   for official versioned test binaries and channel metadata.
-- [Chrome 158 release notes](https://chromestatus.com/release-notes/158)
-  and [Chrome Enterprise 158 release notes](https://chromeenterprise.google/resources/release-notes/?ver=158)
+- [Chrome 159 release notes](https://chromestatus.com/release-notes/159)
+  and [Chrome Enterprise 159 release notes](https://chromeenterprise.google/resources/release-notes/?ver=159)
   for platform changes and enterprise rollout details.
 - [Chrome flags documentation](https://developer.chrome.com/docs/web-platform/chrome-flags)
   and [Chrome Help's flags warning](https://support.google.com/chrome/answer/16552482).
@@ -356,16 +386,16 @@ the matching Chromium tag establish which menus it lists.
   [performance features](https://support.google.com/chrome/answer/12929150)
   and Chrome for Developers on
   [debugging built-in AI models](https://developer.chrome.com/docs/ai/debug-built-in-model).
-- The Chrome 158 [browser registrations](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc),
-  [content registrations](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/content/browser/webui/content_web_ui_configs.cc),
-  [command list](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/common/webui_url_constants.cc),
-  and [debug URL definitions](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/third_party/blink/public/common/chrome_debug_urls.h).
-- The [list handler](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_urls/chrome_urls_handler.cc)
-  and [list UI](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/components/webui/chrome_urls/resources/app.ts)
+- The Chrome 159 [browser registrations](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/chrome_web_ui_configs.cc),
+  [content registrations](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/content/browser/webui/content_web_ui_configs.cc),
+  [command list](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/common/webui_url_constants.cc),
+  and [debug URL definitions](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/third_party/blink/public/common/chrome_debug_urls.h).
+- The [list handler](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/chrome_urls/chrome_urls_handler.cc)
+  and [list UI](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/components/webui/chrome_urls/resources/app.ts)
   show how Chrome groups entries and applies the master toggle.
-- The [Session Service route](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/internals/internals_ui.cc),
-  [Local Traces alias](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/content/browser/tracing/traces_internals/traces_internals_ui.h),
-  and [network diagnostics](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/net_internals/net_internals_ui.cc)
+- The [Session Service route](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/internals/internals_ui.cc),
+  [Local Traces alias](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/content/browser/tracing/traces_internals/traces_internals_ui.h),
+  and [network diagnostics](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/net_internals/net_internals_ui.cc)
   document the special routes in this guide.
 
 Contributions should include reproducible version, platform, runtime-group, and

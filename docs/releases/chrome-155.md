@@ -1,12 +1,19 @@
 # Chrome 155
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 156 →](chrome-156.md) · [← Chrome 154](chrome-154.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 156 →](chrome-156.md) · [← Chrome 154](chrome-154.md)
 
 **Evidence** · Exact Chrome for Testing `155.0.8059.39` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-155.0.8059.39-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/155.0.8059.39/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`3ff7ac5a9224be9156d7f8703a06e22890aafd34`](https://chromium.googlesource.com/chromium/src/+/3ff7ac5a9224be9156d7f8703a06e22890aafd34).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 155.0.8059.39](../screenshots/builds/chrome-for-testing-155.0.8059.39-macos-arm64.md).
+
+## Visual changes
+
+- [Discards adds a Memory tab](../screenshots/visual-changes.md#discards-adds-a-memory-tab)
+- [Two addresses appear in the debugging index](../screenshots/visual-changes.md#two-addresses-appear-in-the-debugging-index)
 
 ## Changes from the previous release
 

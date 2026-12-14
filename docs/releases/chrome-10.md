@@ -1,6 +1,6 @@
 # Chrome 10
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 11 →](chrome-11.md) · [← Chrome 9](chrome-9.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 11 →](chrome-11.md) · [← Chrome 9](chrome-9.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/10.0.648.127) · [Source inventory JSON](../../data/source/chrome-10.json).
 
@@ -73,3 +73,4 @@ Compared with [Chrome 9](chrome-9.md). Entries describe what each captured or so
 | Linux | `10.0.648.133` | 2011-03-11 | `10.0.648.127` | [`de2c2eb57a8c`](https://chromium.googlesource.com/chromium/src/+/de2c2eb57a8cfc0e41a73508b6bd726b43d0b0cc) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/03/stable-and-beta-channel-updates.html) |
 | macOS | `10.0.648.127` | 2011-03-08 | `9.0.597.107` | [`e8740d27a85d`](https://chromium.googlesource.com/chromium/src/+/e8740d27a85d4ad5ac70a63115aeb6cc8c7687a9) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html) |
 | Linux | `10.0.648.127` | 2011-03-08 | `9.0.597.107` | [`e8740d27a85d`](https://chromium.googlesource.com/chromium/src/+/e8740d27a85d4ad5ac70a63115aeb6cc8c7687a9) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html) |
+| Windows | `10.0.648.127` | 2011-03-08 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html) |

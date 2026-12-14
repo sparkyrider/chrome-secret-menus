@@ -1,10 +1,12 @@
 # Chrome 92
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 93 →](chrome-93.md) · [← Chrome 91](chrome-91.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 93 →](chrome-93.md) · [← Chrome 91](chrome-91.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/92.0.4515.107) · [Source inventory JSON](../../data/source/chrome-92.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 92.0.4515.0](../screenshots/builds/chromium-92.0.4515.0-macos-arm64.md).
 
 ## Changes from the previous release
 

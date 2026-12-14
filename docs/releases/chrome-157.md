@@ -1,12 +1,18 @@
 # Chrome 157
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 158 →](chrome-158.md) · [← Chrome 156](chrome-156.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 158 →](chrome-158.md) · [← Chrome 156](chrome-156.md)
 
 **Evidence** · Exact Chrome for Testing `157.0.8103.38` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-157.0.8103.38-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/157.0.8103.38/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`a733b5afbb3ba618844ff8876b89ad1a774b2f18`](https://chromium.googlesource.com/chromium/src/+/a733b5afbb3ba618844ff8876b89ad1a774b2f18).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 157.0.8103.38](../screenshots/builds/chrome-for-testing-157.0.8103.38-macos-arm64.md).
+
+## Visual changes
+
+- [The Isolated Web App developer tool opens](../screenshots/visual-changes.md#the-isolated-web-app-developer-tool-opens)
 
 ## Changes from the previous release
 

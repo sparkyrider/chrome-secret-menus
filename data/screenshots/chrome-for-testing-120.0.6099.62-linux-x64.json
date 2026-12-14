@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "id": "chrome-for-testing-120.0.6099.62-linux-x64",
+  "capturedOn": "2026-11-23",
+  "version": "120.0.6099.62",
+  "milestone": 120,
+  "source": "https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.62/linux64/chrome-linux64.zip",
+  "family": "chrome-for-testing",
+  "chromiumRevision": "93ab19d804d479b507c4694305631dfb65f8e930",
+  "platform": "Linux",
+  "architecture": "x64",
+  "osKernelRelease": "6.1.0-56-cloud-amd64",
+  "environment": "an isolated Debian x86-64 VM",
+  "width": 960,
+  "viewportHeight": 640,
+  "selection": "all",
+  "pages": [
+    {
+      "page": "about",
+      "status": "browser-exited"
+    },
+    {
+      "page": "accessibility",
+      "status": "browser-exited"
+    },
+    {
+      "page": "actor-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "app-service-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "apps",
+      "status": "captured",
+      "image": "0b48d4368ea6055c559f6a4af10522bbf5d999908bf0303deafaa2074c756328",
+      "resolvedUrl": "chrome://apps/",
+      "debugEnabled": false
+    },
+    {
+      "page": "attribution-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "autofill-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "autofill-ml-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "blob-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "bluetooth-internals",
+      "status": "fixture-needed"
+    },
+    {
+      "page": "bookmarks",
+      "status": "captured",
+      "image": "2e86a4457f8ed3a5647d699a6352aaf461bb5b9e9213305fa5ee73b32c72d548",
+      "resolvedUrl": "chrome://bookmarks/",
+      "debugEnabled": false
+    },
+    {
+      "page": "browsing-topics-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "certificate-manager",
+      "status": "browser-exited"
+    },
+    {
+      "page": "chrome-urls",
+      "status": "captured",
+      "image": "c0671ba7070136993d42147580d35f99409dc9511313282de047af8cee6f3ebd",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "chrome-urls-debug-off",
+      "status": "unlisted"
+    },
+    {
+      "page": "chrome-urls-debug-on",
+      "status": "browser-exited"
+    },
+    {
+      "page": "color-pipeline-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "commerce-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "components",
+      "status": "captured",
+      "image": "7d6801bb6cb9de4504ab43355069d009ff5cd2af8115133265644cf40b68e243",
+      "resolvedUrl": "chrome://components/",
+      "debugEnabled": false
+    },
+    {
+      "page": "content-annotator-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "content-settings",
+      "status": "browser-exited"
+    },
+    {
+      "page": "context-hub",
+      "status": "browser-exited"
+    },
+    {
+      "page": "contextual-cueing-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "crashes",
+      "status": "browser-exited"
+    },
+    {
+      "page": "credits",
+      "status": "captured",
+      "image": "38bcc4351ef3a0c9162ef1bcf7e7d7e00fa6d3b0277d5a58e2c1a32fa1333ccf",
+      "resolvedUrl": "chrome://credits/",
+      "debugEnabled": false
+    },
+    {
+      "page": "critical-actions-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "data-sharing-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "dino",
+      "status": "unavailable"
+    },
+    {
+      "page": "discards",
+      "status": "captured",
+      "image": "87579fa417e2f4c215611e82f37fde6d12cda24c12d9c1ebdb9372c9a00a11cd",
+      "resolvedUrl": "chrome://discards/",
+      "debugEnabled": false,
+      "softwareRendering": true
+    },
+    {
+      "page": "dns",
+      "status": "browser-exited"
+    },
+    {
+      "page": "download-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "downloads",
+      "status": "captured",
+      "image": "7d4f26bcc2a2c73a8fdde415b5ce08368100108783875251a9cbff95ab27ff8f",
+      "resolvedUrl": "chrome://downloads/",
+      "debugEnabled": false
+    },
+    {
+      "page": "extensions",
+      "status": "captured",
+      "image": "fe89e3fd94f83c697acaf7bf7524276802a3607d514551ed46571cc51e275cd3",
+      "resolvedUrl": "chrome://extensions/",
+      "debugEnabled": false
+    },
+    {
+      "page": "extensions-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "extensions-shortcuts",
+      "status": "captured",
+      "image": "db4f7f605e9ae8111cfd1c437e9a81f55d3d22c783e39d3187bd2004e3426e47",
+      "resolvedUrl": "chrome://extensions/shortcuts",
+      "debugEnabled": false
+    },
+    {
+      "page": "family-link-user-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "flags",
+      "status": "captured",
+      "image": "c3a3f7daab6eed1c5607f6dbd75d6894e275a2975b88ec8e7d6f58b36d6ace44",
+      "resolvedUrl": "chrome://flags/",
+      "debugEnabled": false
+    },
+    {
+      "page": "flash",
+      "status": "browser-exited"
+    },
+    {
+      "page": "gcm-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "gpu",
+      "status": "captured",
+      "image": "f704e3be9627be1ac1b6bee3cc00f2a8c7bdb9dedcb4fa468660eb8637459749",
+      "resolvedUrl": "chrome://gpu/",
+      "debugEnabled": false,
+      "softwareRendering": true
+    },
+    {
+      "page": "histograms",
+      "status": "browser-exited"
+    },
+    {
+      "page": "history",
+      "status": "captured",
+      "image": "17a1d9379553bb64d2df5ac1608b0fb7d32fd8cb8c8799afc4595ac6f5c37910",
+      "resolvedUrl": "chrome://history/",
+      "debugEnabled": false
+    },
+    {
+      "page": "history-clusters-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "history-syncedtabs",
+      "status": "captured",
+      "image": "17a1d9379553bb64d2df5ac1608b0fb7d32fd8cb8c8799afc4595ac6f5c37910",
+      "resolvedUrl": "chrome://history/",
+      "debugEnabled": false
+    },
+    {
+      "page": "indexeddb-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "indigo-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "infobar-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "inspect",
+      "status": "browser-exited"
+    },
+    {
+      "page": "internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "internals-session-service",
+      "status": "browser-exited"
+    },
+    {
+      "page": "interstitials",
+      "status": "browser-exited"
+    },
+    {
+      "page": "iwa-dev",
+      "status": "browser-exited"
+    },
+    {
+      "page": "legion-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "location-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "management",
+      "status": "captured",
+      "image": "63a94402eb64446e3593225fe728b1344b77da3851aa58feb930dea861a4ad0a",
+      "resolvedUrl": "chrome://management/",
+      "debugEnabled": false
+    },
+    {
+      "page": "media-engagement",
+      "status": "browser-exited"
+    },
+    {
+      "page": "media-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "media-router-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "memory",
+      "status": "browser-exited"
+    },
+    {
+      "page": "memory-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "metrics-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "net-export",
+      "status": "captured",
+      "image": "b505d2d75b047f6c294b7b69dab3ea35ae093d4472276adb411b3a76793d1f3b",
+      "resolvedUrl": "chrome://net-export/",
+      "debugEnabled": false,
+      "softwareRendering": true
+    },
+    {
+      "page": "net-internals",
+      "status": "captured",
+      "image": "2ab856aea8574b7db4d53b8bace17ab1f0a1336d5e57f0d307b0722a5ee803f8",
+      "resolvedUrl": "chrome://net-internals/#events",
+      "debugEnabled": false,
+      "softwareRendering": true
+    },
+    {
+      "page": "net-internals-dns",
+      "status": "browser-exited"
+    },
+    {
+      "page": "net-internals-hsts",
+      "status": "browser-exited"
+    },
+    {
+      "page": "net-internals-sockets",
+      "status": "browser-exited"
+    },
+    {
+      "page": "network-errors",
+      "status": "browser-exited"
+    },
+    {
+      "page": "newtab",
+      "status": "captured",
+      "image": "911a95f32f844422e9842c80e5d1872bd38ffe7313716f71d5877f3f5274e4d9",
+      "resolvedUrl": "chrome://new-tab-page/",
+      "debugEnabled": false
+    },
+    {
+      "page": "notebooks-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "ntp-tiles-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "omnibox",
+      "status": "browser-exited"
+    },
+    {
+      "page": "omnibox-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "on-device-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "on-device-translation-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "optimization-guide-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "page-action-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "password-manager",
+      "status": "browser-exited"
+    },
+    {
+      "page": "password-manager-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "plugins",
+      "status": "browser-exited"
+    },
+    {
+      "page": "policy",
+      "status": "captured",
+      "image": "a030efba2f0cf74b0adf2dc989dd8c6aacaf404ae8e8ab0e546dc69185423e1b",
+      "resolvedUrl": "chrome://policy/",
+      "debugEnabled": false
+    },
+    {
+      "page": "predictors",
+      "status": "browser-exited"
+    },
+    {
+      "page": "privacy-sandbox-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "private-aggregation-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "private-ai-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "process-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "profile-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "quota-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "regional-capabilities-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "safe-browsing",
+      "status": "browser-exited"
+    },
+    {
+      "page": "sandbox",
+      "status": "browser-exited"
+    },
+    {
+      "page": "segmentation-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "serviceworker-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-accessibility",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-appearance",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-clearbrowserdata",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-content",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-content-all",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-content-camera",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-content-cookies",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-content-microphone",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-content-notifications",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-cookies",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-downloads",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-help",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-languages",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-performance",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-privacy",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-reset",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-search",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-security",
+      "status": "browser-exited"
+    },
+    {
+      "page": "settings-system",
+      "status": "browser-exited"
+    },
+    {
+      "page": "site-engagement",
+      "status": "browser-exited"
+    },
+    {
+      "page": "subresource-filter-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "suggest-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "sync-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "system",
+      "status": "browser-exited"
+    },
+    {
+      "page": "tab-strip-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "terms",
+      "status": "captured",
+      "image": "1304f86a7c13698b863a8f0338960b3232162221ed99c81903a1ffc265fc266e",
+      "resolvedUrl": "chrome://terms/",
+      "debugEnabled": false
+    },
+    {
+      "page": "topics-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "traces",
+      "status": "browser-exited"
+    },
+    {
+      "page": "traces-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "tracing",
+      "status": "browser-exited"
+    },
+    {
+      "page": "translate-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "ukm",
+      "status": "browser-exited"
+    },
+    {
+      "page": "unexportable-keys-internals",
+      "status": "fixture-needed"
+    },
+    {
+      "page": "updater",
+      "status": "browser-exited"
+    },
+    {
+      "page": "usb-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "user-actions",
+      "status": "browser-exited"
+    },
+    {
+      "page": "user-education-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "version",
+      "status": "captured",
+      "image": "8a5907e734bf0aadc127a0b5369f983863be5f1224dc03dfc6fabf708adbbb1b",
+      "resolvedUrl": "chrome://version/",
+      "debugEnabled": false
+    },
+    {
+      "page": "view-http-cache",
+      "status": "browser-exited"
+    },
+    {
+      "page": "web-app-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "webnn-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "webrtc-internals",
+      "status": "browser-exited"
+    },
+    {
+      "page": "webrtc-logs",
+      "status": "browser-exited"
+    },
+    {
+      "page": "webui-gallery",
+      "status": "browser-exited"
+    }
+  ]
+}

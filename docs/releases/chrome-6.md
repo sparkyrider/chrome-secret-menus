@@ -1,6 +1,6 @@
 # Chrome 6
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 7 →](chrome-7.md) · [← Chrome 5](chrome-5.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 7 →](chrome-7.md) · [← Chrome 5](chrome-5.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/6.0.472.53) · [Source inventory JSON](../../data/source/chrome-6.json).
 
@@ -59,8 +59,10 @@ Compared with [Chrome 5](chrome-5.md). Entries describe what each captured or so
 | Linux | `6.0.472.62` | 2010-09-17 | `6.0.472.59` | [`8851069dc096`](https://chromium.googlesource.com/chromium/src/+/8851069dc0968502daa14d5aec9a31020b936f02) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-beta-channel-updates_17.html) |
 | macOS | `6.0.472.59` | 2010-09-15 | `6.0.472.55` | [`5d2c96e58456`](https://chromium.googlesource.com/chromium/src/+/5d2c96e58456480425ea6a78f024a94602b629d0) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
 | Linux | `6.0.472.59` | 2010-09-15 | `6.0.472.55` | [`5d2c96e58456`](https://chromium.googlesource.com/chromium/src/+/5d2c96e58456480425ea6a78f024a94602b629d0) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
+| Windows | `6.0.472.59` | 2010-09-14 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-beta-channel-updates_14.html) |
 | macOS | `6.0.472.55` | 2010-09-07 | `6.0.472.53` | [`96f6d348a097`](https://chromium.googlesource.com/chromium/src/+/96f6d348a097ced57e0c72d38f472a87182fd13e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-beta-channel-updates.html) |
 | Windows | `6.0.472.55` | 2010-09-07 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-beta-channel-updates.html) |
 | Linux | `6.0.472.55` | 2010-09-07 | `6.0.472.53` | [`96f6d348a097`](https://chromium.googlesource.com/chromium/src/+/96f6d348a097ced57e0c72d38f472a87182fd13e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-beta-channel-updates.html) |
 | macOS | `6.0.472.53` | 2010-09-02 | `5.0.375.127` | [`3011df9257cb`](https://chromium.googlesource.com/chromium/src/+/3011df9257cbb4530269eff5fb1e6fbce50bb3fa) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) |
 | Linux | `6.0.472.53` | 2010-09-02 | `5.0.375.127` | [`3011df9257cb`](https://chromium.googlesource.com/chromium/src/+/3011df9257cbb4530269eff5fb1e6fbce50bb3fa) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) |
+| Windows | `6.0.472.53` | 2010-09-02 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) |

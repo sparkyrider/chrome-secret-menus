@@ -1,10 +1,12 @@
 # Chrome 104
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 105 →](chrome-105.md) · [← Chrome 103](chrome-103.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 105 →](chrome-105.md) · [← Chrome 103](chrome-103.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/104.0.5112.79) · [Source inventory JSON](../../data/source/chrome-104.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 104.0.5112.0](../screenshots/builds/chromium-104.0.5112.0-macos-arm64.md).
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 115
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 116 →](chrome-116.md) · [← Chrome 114](chrome-114.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 116 →](chrome-116.md) · [← Chrome 114](chrome-114.md)
 
 **Evidence** · Exact Chrome for Testing `115.0.5790.98` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-115.0.5790.98-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/115.0.5790.98/mac-arm64/chrome-mac-arm64.zip).
 
@@ -9,6 +9,12 @@
 This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
 
 The test binary reports a different Chromium revision than the desktop Stable feed records for this version. The inventory is tied to the test binary revision above.
+
+[Screenshots from Chrome for Testing 115.0.5790.98](../screenshots/builds/chrome-for-testing-115.0.5790.98-macos-arm64.md).
+
+## Visual changes
+
+- [The GPU report lists Skia Graphite](../screenshots/visual-changes.md#the-gpu-report-lists-skia-graphite)
 
 ## Changes from the previous release
 

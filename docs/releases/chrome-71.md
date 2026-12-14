@@ -1,10 +1,16 @@
 # Chrome 71
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 72 →](chrome-72.md) · [← Chrome 70](chrome-70.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 72 →](chrome-72.md) · [← Chrome 70](chrome-70.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/71.0.3578.80) · [Source inventory JSON](../../data/source/chrome-71.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 71.0.3578.0](../screenshots/builds/chromium-71.0.3578.0-linux-x64.md).
+
+## Visual changes
+
+- [Network Internals moves event viewing to a separate tool](../screenshots/visual-changes.md#network-internals-moves-event-viewing-to-a-separate-tool)
 
 ## Changes from the previous release
 

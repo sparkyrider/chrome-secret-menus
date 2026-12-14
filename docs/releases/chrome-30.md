@@ -1,6 +1,6 @@
 # Chrome 30
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 31 →](chrome-31.md) · [← Chrome 29](chrome-29.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 31 →](chrome-31.md) · [← Chrome 29](chrome-29.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/30.0.1599.66) · [Source inventory JSON](../../data/source/chrome-30.json).
 
@@ -131,3 +131,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Windows | `30.0.1599.69` | 2013-10-03 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2013/10/stable-channel-update_3.html) |
 | macOS | `30.0.1599.66` | 2013-10-01 | `29.0.1547.76` | [`r225456`](https://crrev.com/225456) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/10/stable-channel-update.html) |
 | Linux | `30.0.1599.66` | 2013-10-01 | `29.0.1547.76` | [`r225456`](https://crrev.com/225456) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/10/stable-channel-update.html) |
+| Windows | `30.0.1599.66` | 2013-10-01 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2013/10/stable-channel-update.html) |

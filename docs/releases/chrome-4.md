@@ -1,6 +1,6 @@
 # Chrome 4
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 5 →](chrome-5.md) · [← Chrome 3](chrome-3.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 5 →](chrome-5.md) · [← Chrome 3](chrome-3.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/4.0.249.78) · [Source inventory JSON](../../data/source/chrome-4.json).
 
@@ -47,5 +47,10 @@ Compared with [Chrome 3](chrome-3.md). Entries describe what each captured or so
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |
+| Windows | `4.1.249.1064` | 2010-04-27 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/04/stable-update-bug-and-security-fixes.html) |
+| Windows | `4.1.249.1059` | 2010-04-20 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/04/stable-update-security-fixes.html) |
+| Windows | `4.1.249.1045` | 2010-03-30 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/03/stable-update-disable-translate.html) |
+| Windows | `4.1.249.1042` | 2010-03-23 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/03/stable-update-fix-extension-install.html) |
 | Windows | `4.1.249.1036` | 2010-03-17 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/03/stable-channel-update.html) |
+| Windows | `4.0.249.89` | 2010-02-10 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/02/stable-channel-update.html) |
 | Windows | `4.0.249.78` | 2010-01-25 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/01/stable-channel-update_25.html) |

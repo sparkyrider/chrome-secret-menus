@@ -1,6 +1,6 @@
 # Chrome 26
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 27 →](chrome-27.md) · [← Chrome 25](chrome-25.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 27 →](chrome-27.md) · [← Chrome 25](chrome-25.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/26.0.1410.43) · [Source inventory JSON](../../data/source/chrome-26.json).
 

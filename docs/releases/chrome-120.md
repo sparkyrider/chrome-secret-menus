@@ -1,12 +1,14 @@
 # Chrome 120
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 121 →](chrome-121.md) · [← Chrome 119](chrome-119.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 121 →](chrome-121.md) · [← Chrome 119](chrome-119.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/120.0.6099.62) · [Source inventory JSON](../../data/source/chrome-120.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
 
 The macOS arm64 Chrome for Testing build exited during startup on the capture host. The URL inventory comes from the Chromium release tag.
+
+[Screenshots from Chrome for Testing 120.0.6099.62](../screenshots/builds/chrome-for-testing-120.0.6099.62-linux-x64.md).
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 18
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 19 →](chrome-19.md) · [← Chrome 17](chrome-17.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 19 →](chrome-19.md) · [← Chrome 17](chrome-17.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/18.0.1025.142) · [Source inventory JSON](../../data/source/chrome-18.json).
 
@@ -116,3 +116,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `18.0.1025.151` | 2012-04-05 | `18.0.1025.142` | [`2df4a2c07899`](https://chromium.googlesource.com/chromium/src/+/2df4a2c07899bf67a40f585888fc1f0069f63db5) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/04/stable-and-beta-channel-updates.html) |
 | macOS | `18.0.1025.142` | 2012-04-05 | `17.0.963.83` | [`7a59b79cb3b7`](https://chromium.googlesource.com/chromium/src/+/7a59b79cb3b714b592821264182d46fd6f769d37) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
 | Linux | `18.0.1025.142` | 2012-03-28 | `17.0.963.83` | [`7a59b79cb3b7`](https://chromium.googlesource.com/chromium/src/+/7a59b79cb3b714b592821264182d46fd6f769d37) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/03/stable-channel-release-and-beta-channel.html) |
+| Windows | `18.0.1025.142` | 2012-03-28 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/03/stable-channel-release-and-beta-channel.html) |

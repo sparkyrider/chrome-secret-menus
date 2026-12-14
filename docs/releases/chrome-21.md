@@ -1,6 +1,6 @@
 # Chrome 21
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 22 →](chrome-22.md) · [← Chrome 20](chrome-20.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 22 →](chrome-22.md) · [← Chrome 20](chrome-20.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/21.0.1180.57) · [Source inventory JSON](../../data/source/chrome-21.json).
 
@@ -102,11 +102,13 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |
+| macOS | `21.0.1180.90` | 2012-09-24 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/09/stable-channel-update.html) |
 | macOS | `21.0.1180.89` | 2012-08-30 | `21.0.1180.82` | [`dd287e6db666`](https://chromium.googlesource.com/chromium/src/+/dd287e6db666b8a291c866b0342644a8813b5ff6) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_30.html) |
 | Windows | `21.0.1180.89` | 2012-08-30 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_30.html) |
 | Linux | `21.0.1180.89` | 2012-08-30 | `21.0.1180.81` | [`dd287e6db666`](https://chromium.googlesource.com/chromium/src/+/dd287e6db666b8a291c866b0342644a8813b5ff6) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_30.html) |
 | macOS | `21.0.1180.82` | 2012-08-21 | `21.0.1180.79` | [`43008cfee6b8`](https://chromium.googlesource.com/chromium/src/+/43008cfee6b818063db8cb124262e5b59d075486) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_21.html) |
 | Linux | `21.0.1180.81` | 2012-08-21 | `21.0.1180.79` | [`24e77c2e2f21`](https://chromium.googlesource.com/chromium/src/+/24e77c2e2f213618fa43a62de8476eaa5016cf14) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_21.html) |
+| Windows | `21.0.1180.83` | 2012-08-21 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_21.html) |
 | macOS | `21.0.1180.79` | 2012-08-14 | `21.0.1180.77` | [`ada51cbdc6bb`](https://chromium.googlesource.com/chromium/src/+/ada51cbdc6bb9356fd23f0ca98eb37c70cd3254f) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_14.html) |
 | Windows | `21.0.1180.79` | 2012-08-14 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_14.html) |
 | Linux | `21.0.1180.79` | 2012-08-14 | `21.0.1180.77` | [`ada51cbdc6bb`](https://chromium.googlesource.com/chromium/src/+/ada51cbdc6bb9356fd23f0ca98eb37c70cd3254f) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/08/stable-channel-update_14.html) |
@@ -117,3 +119,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `21.0.1180.75` | 2012-08-08 | `21.0.1180.57` | [`1259ae35d686`](https://chromium.googlesource.com/chromium/src/+/1259ae35d686f6a29e4bdefd2af827a5e29c2bae) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | macOS | `21.0.1180.57` | 2012-07-31 | `20.0.1132.57` | [`dfa40603224d`](https://chromium.googlesource.com/chromium/src/+/dfa40603224d944227f7f6c31be62eb1c66def5f) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/07/stable-channel-release.html) |
 | Linux | `21.0.1180.57` | 2012-07-31 | `20.0.1132.57` | [`dfa40603224d`](https://chromium.googlesource.com/chromium/src/+/dfa40603224d944227f7f6c31be62eb1c66def5f) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/07/stable-channel-release.html) |
+| Windows | `21.0.1180.60` | 2012-07-31 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/07/stable-channel-release.html) |

@@ -1,10 +1,12 @@
 # Chrome 97
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 98 →](chrome-98.md) · [← Chrome 96](chrome-96.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 98 →](chrome-98.md) · [← Chrome 96](chrome-96.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/97.0.4692.71) · [Source inventory JSON](../../data/source/chrome-97.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 97.0.4692.0](../screenshots/builds/chromium-97.0.4692.0-macos-arm64.md).
 
 ## Changes from the previous release
 

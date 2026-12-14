@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "changes": [
+    {
+      "id": "craft-appears-in-the-url-index",
+      "title": "Craft appears in the URL index",
+      "description": "Chrome 159 lists `chrome://craft` among the regular URLs. Its own [Craft feature check](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/craft/craft_ui.cc#22) controls whether the link works. The internal debugging switch applies to a different section.",
+      "before": {
+        "build": "chrome-for-testing-158.0.8127.36-macos-arm64",
+        "page": "chrome-urls",
+        "image": "0556952506657f06e677e175c85e33057740032d78d231f8bf1e0095d5115814",
+        "caption": "The list goes directly from `chrome://contextual-tasks` to `chrome://crashes`.",
+        "view": "craft-appears-in-the-url-index-before"
+      },
+      "after": {
+        "build": "chrome-for-testing-159.0.8154.59-macos-arm64",
+        "page": "chrome-urls",
+        "image": "c66786369120b36df8761360901fc008f69239644c28410adabecf4325983068",
+        "caption": "The new `chrome://craft` row is plain text. The feature was disabled in this profile.",
+        "view": "craft-appears-in-the-url-index-after"
+      }
+    },
+    {
+      "id": "tab-controls-move-in-appearance",
+      "title": "Tab controls move in Appearance",
+      "description": "If you use Ctrl+Tab to switch between recently used tabs, look below Show tab search button. Chrome 158 already offered this shortcut farther down the page. In our Chrome 159 profile the two tab group settings were absent from Appearance, moving the shortcut higher.",
+      "before": {
+        "build": "chrome-for-testing-158.0.8127.36-macos-arm64",
+        "page": "settings-appearance",
+        "image": "290e156dc149ae44e095d7b44e07ddef1e941aaba1ed769f5f2c6fc9c4d97250",
+        "caption": "Two bookmarks bar options for tab groups follow the tab search switch.",
+        "view": "tab-controls-move-in-appearance-before"
+      },
+      "after": {
+        "build": "chrome-for-testing-159.0.8154.59-macos-arm64",
+        "page": "settings-appearance",
+        "image": "dd8a59fa6fa66fbdc4a933c9c85aab7fabe1b74e9089a5c565cc749de65fcafc",
+        "caption": "The Ctrl+Tab switch now follows the tab search switch, above Side panel position.",
+        "view": "tab-controls-move-in-appearance-after"
+      }
+    },
+    {
+      "id": "cookie-settings-explain-incognito-blocking",
+      "title": "Cookie settings explain Incognito blocking",
+      "description": "The expanded Allow third-party cookies option now explains what happens in Incognito. Both profiles had the same option selected. This comparison documents the wording change.",
+      "before": {
+        "build": "chrome-for-testing-158.0.8127.36-macos-arm64",
+        "page": "settings-cookies",
+        "image": "87cba955919c6636cf6d505103aa3f62f96c0a41db221ba8da272d050cd1da85",
+        "caption": "The expanded option explains how sites use cookies and which features depend on them.",
+        "view": "cookie-settings-explain-incognito-blocking-before"
+      },
+      "after": {
+        "build": "chrome-for-testing-159.0.8154.59-macos-arm64",
+        "page": "settings-cookies",
+        "image": "78f2b39169dc100fdcafd20d85b6d39467022600993c418042f5c79359f8697b",
+        "caption": "An extra line says that Incognito blocks third-party cookies even when the regular profile allows them.",
+        "view": "cookie-settings-explain-incognito-blocking-after"
+      }
+    },
+    {
+      "id": "the-developer-tool-gains-a-developer-mode-switch",
+      "title": "The developer tool gains a Developer mode switch",
+      "description": "The Isolated Web App developer page changed how it presents setup. Chrome 159 puts Developer mode in the header. In this fresh profile the switch was unavailable and the page still asked for the Isolated Web Apps flag.",
+      "before": {
+        "build": "chrome-for-testing-158.0.8127.36-macos-arm64",
+        "page": "iwa-dev",
+        "image": "8075f35956d4bb849ea001844fb6f97c27fdb5a4297e791fac76e57006f7d0f8",
+        "caption": "The setup instructions link to two flags, one for Isolated Web Apps and one for Developer Mode.",
+        "view": "the-developer-tool-gains-a-developer-mode-switch-before"
+      },
+      "after": {
+        "build": "chrome-for-testing-159.0.8154.59-macos-arm64",
+        "page": "iwa-dev",
+        "image": "d4b6b6893bf833de8564efa9857f633cc234eca5151ddeb7c2fb9e6982bd5d7c",
+        "caption": "Developer mode appears as a disabled switch in the top right. The instructions below link to one flag.",
+        "view": "the-developer-tool-gains-a-developer-mode-switch-after"
+      }
+    },
+    {
+      "id": "the-isolated-web-app-developer-tool-opens",
+      "title": "The Isolated Web App developer tool opens",
+      "description": "The Chrome 156 index marks `chrome://iwa-dev` disabled. In Chrome 157 the page opens and lists the two flags needed to use developer tools for Isolated Web Apps.",
+      "after": {
+        "build": "chrome-for-testing-157.0.8103.38-macos-arm64",
+        "page": "iwa-dev",
+        "image": "8075f35956d4bb849ea001844fb6f97c27fdb5a4297e791fac76e57006f7d0f8",
+        "caption": "The developer page opens and names the two flags needed to use it.",
+        "view": "the-isolated-web-app-developer-tool-opens-after"
+      },
+      "previousMilestone": 156
+    },
+    {
+      "id": "discards-adds-a-memory-tab",
+      "title": "Discards adds a Memory tab",
+      "description": "Chrome 154 shows Discards, Database, and Graph. Chrome 155 adds a Memory tab. Both captures were taken with internal debugging enabled.",
+      "after": {
+        "build": "chrome-for-testing-155.0.8059.39-macos-arm64",
+        "page": "discards",
+        "image": "2d0ef21ed2cf86675c8363826052cc9c6aa1f03f75ea0d96451de9881bf56c81",
+        "caption": "A Memory tab joins the top bar beside Graph.",
+        "view": "discards-adds-a-memory-tab-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-154.0.8037.57-macos-arm64",
+        "page": "discards",
+        "image": "4b0ab6bf6ea9be38525f3d218c6d3337919d0d0cd985092cef0acf9d6c293bf5",
+        "caption": "The top bar contains Discards, Database, and Graph.",
+        "view": "discards-adds-a-memory-tab-before"
+      }
+    },
+    {
+      "id": "two-addresses-appear-in-the-debugging-index",
+      "title": "Two addresses appear in the debugging index",
+      "description": "The Chrome 155 list includes `chrome://browser-actuator-internals` and `chrome://critical-actions-internals`. Compare the lines under the disabled switch in the two builds.",
+      "after": {
+        "build": "chrome-for-testing-155.0.8059.39-macos-arm64",
+        "page": "chrome-urls-debug-off",
+        "image": "eb47801a2769ac1b43f7f84876461f10246e69290235c68b2c9d055bfd2f8acd",
+        "caption": "Browser Actuator Internals and Critical Actions Internals appear in the list.",
+        "view": "two-addresses-appear-in-the-debugging-index-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-154.0.8037.57-macos-arm64",
+        "page": "chrome-urls-debug-off",
+        "image": "790a4f1ed1d5d456f10054fc37235783966f8a2dde2f9d107ae3172a85f5c236",
+        "caption": "Chrome Finds Internals follows Autofill ML Internals, and Data Sharing Internals follows Contextual Cueing Internals.",
+        "view": "two-addresses-appear-in-the-debugging-index-before"
+      }
+    },
+    {
+      "id": "content-settings-appears-in-the-debugging-index",
+      "title": "Content Settings appears in the debugging index",
+      "description": "The Chrome 153 list shows `chrome://content-settings` between Content Annotator Internals and Context Hub. This is the internal rules diagnostic, separate from Site settings.",
+      "after": {
+        "build": "chrome-for-testing-153.0.8010.36-macos-arm64",
+        "page": "chrome-urls-debug-off",
+        "image": "2d59cb3c3c39dca1c02c2db6f5964dadc2f716507d59fe769bc6a91db265be6b",
+        "caption": "The internal Content Settings diagnostic is listed between Content Annotator Internals and Context Hub.",
+        "view": "content-settings-appears-in-the-debugging-index-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-152.0.7977.64-macos-arm64",
+        "page": "chrome-urls-debug-off",
+        "image": "581279efd11c2345bf776c9936c28656ec8c119edffba05811a1fa01730faf94",
+        "caption": "Content Annotator Internals is followed by Context Hub.",
+        "view": "content-settings-appears-in-the-debugging-index-before"
+      }
+    },
+    {
+      "id": "netlog-export-offers-ndjson",
+      "title": "NetLog export offers NDJSON",
+      "description": "Chrome 151 shows capture modes and a maximum log size. Chrome 152 adds a File Format choice between JSON (Default) and NDJSON.",
+      "after": {
+        "build": "chrome-for-testing-152.0.7977.64-macos-arm64",
+        "page": "net-export",
+        "image": "8049f2c1d04c7b2d67147c46db7cf8c684a563f210bafe161f0348d4230f4000",
+        "caption": "File Format lets you choose between JSON and NDJSON.",
+        "view": "netlog-export-offers-ndjson-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-151.0.7922.71-macos-arm64",
+        "page": "net-export",
+        "image": "2a14e4021db3bf3ae0ced291e416681f09e90f1cefb21a75355cebb2db4bb382",
+        "caption": "The form offers logging modes and a maximum log size.",
+        "view": "netlog-export-offers-ndjson-before"
+      }
+    },
+    {
+      "id": "network-internals-adds-utilities",
+      "title": "Network Internals adds Utilities",
+      "description": "The Chrome 149 sidebar adds Utilities below Shared Dictionaries. The Events panel still directs readers to NetLog export.",
+      "after": {
+        "build": "chrome-for-testing-149.0.7827.53-macos-arm64",
+        "page": "net-internals",
+        "image": "2379695b9cae47d498a3dd8401746c4fead9771faaf1ad50ab596406759ffab4",
+        "caption": "A Utilities entry appears beneath Shared Dictionaries.",
+        "view": "network-internals-adds-utilities-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-148.0.7778.96-macos-arm64",
+        "page": "net-internals",
+        "image": "18994eb8257a0ec71cd35c1f021b09c1f0c307a79e505d5d0d67250b335de22c",
+        "caption": "The navigation ends at Shared Dictionaries.",
+        "view": "network-internals-adds-utilities-before"
+      }
+    },
+    {
+      "id": "the-gpu-report-lists-treesinviz",
+      "title": "The GPU report lists TreesInViz",
+      "description": "A TreesInViz line appears in Graphics Feature Status in the Chrome 138 capture. Its displayed status describes the test machine.",
+      "after": {
+        "build": "chrome-for-testing-138.0.7204.49-macos-arm64",
+        "page": "gpu",
+        "image": "548dda2ffe193cd571bb4cefe2003497f42b49fa7d125c5a0296c958babd5af8",
+        "caption": "Graphics Feature Status includes a TreesInViz row, shown as Disabled on the test machine.",
+        "view": "the-gpu-report-lists-treesinviz-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-137.0.7151.55-macos-arm64",
+        "page": "gpu",
+        "image": "765aaae90dc2d37c9349bb2a044b43793692e7d8a6378d93d00fa0cf3ece0d93",
+        "caption": "Graphics Feature Status lists Skia Graphite, followed by video acceleration rows.",
+        "view": "the-gpu-report-lists-treesinviz-before"
+      }
+    },
+    {
+      "id": "the-url-index-adds-an-internal-debugging-switch",
+      "title": "The URL index adds an internal debugging switch",
+      "description": "The Chrome 134 inventory lists `chrome://discards` with regular WebUI pages. In Chrome 135 it appears as plain text in the separate Internal Debugging Page URLs section until the switch is enabled.",
+      "after": {
+        "build": "chrome-for-testing-135.0.7049.84-macos-arm64",
+        "page": "chrome-urls-debug-off",
+        "image": "2664221364cded7d6315d681306c0df3a7f4f96979b6176af80ff2c2469d745f",
+        "caption": "The new switch enables internal debugging pages such as Discards, which is shown as plain text while the switch is off.",
+        "view": "the-url-index-adds-an-internal-debugging-switch-after"
+      },
+      "previousMilestone": 134
+    },
+    {
+      "id": "site-settings-brings-permission-categories-higher",
+      "title": "Site settings brings permission categories higher",
+      "description": "Chrome 131 places an illustration above Recent activity. With the illustration gone in Chrome 132, Location, Camera, Microphone, and Notifications fit in the same viewport.",
+      "after": {
+        "build": "chrome-for-testing-132.0.6834.83-macos-arm64",
+        "page": "settings-content",
+        "image": "c876d8782a8cf5916dec7601e4771e9f093e0fe96dddf4d56f1167502ca53498",
+        "caption": "Removing the illustration brings Location, Camera, Microphone, and Notifications into the same view.",
+        "view": "site-settings-brings-permission-categories-higher-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-131.0.6778.69-macos-arm64",
+        "page": "settings-content",
+        "image": "d1afb620498c481465cab6852bfc54f5844e3f765761ac82f392547259a86031",
+        "caption": "An illustration sits above Recent activity and pushes most permission categories below the viewport.",
+        "view": "site-settings-brings-permission-categories-higher-before"
+      }
+    },
+    {
+      "id": "discards-separates-freeze-and-discard-eligibility",
+      "title": "Discards separates freeze and discard eligibility",
+      "description": "Chrome 132 shows Is Discardable and Is Freezable side by side, with View Reason links where eligibility is unavailable. The Chrome 131 view shows discard eligibility only.",
+      "after": {
+        "build": "chrome-for-testing-132.0.6834.83-macos-arm64",
+        "page": "discards",
+        "image": "dc018c70d42d87eedc4f3bf0c4d365e3adc2bd5816c5bb525fd678d44fb2966f",
+        "caption": "Separate Is Discardable and Is Freezable columns show which actions are available and provide reason links.",
+        "view": "discards-separates-freeze-and-discard-eligibility-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-131.0.6778.69-macos-arm64",
+        "page": "discards",
+        "image": "31cdb57ea5309ad7521a4a21676efbf21f179e5334f7b322fde04ab9542473e3",
+        "caption": "The table reports discard eligibility.",
+        "view": "discards-separates-freeze-and-discard-eligibility-before"
+      }
+    },
+    {
+      "id": "downloads-becomes-download-history",
+      "title": "Downloads becomes Download History",
+      "description": "The same `chrome://downloads` address changes its heading from Downloads to Download History. The search field changes its wording to match.",
+      "after": {
+        "build": "chrome-for-testing-125.0.6422.60-macos-arm64",
+        "page": "downloads",
+        "image": "70eb940120fb03d18acbad1c2f6c34d3a7ba07a79239f7faad70b645b0670af1",
+        "caption": "The same page is titled Download History and uses Search download history.",
+        "view": "downloads-becomes-download-history-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-124.0.6367.60-macos-arm64",
+        "page": "downloads",
+        "image": "c158e184cbaa223f422185f16628eeabe99af439f0bfca478472b8eced82e7e2",
+        "caption": "The toolbar says Downloads and the search box says Search downloads.",
+        "view": "downloads-becomes-download-history-before"
+      }
+    },
+    {
+      "id": "the-gpu-report-switches-to-a-file-download",
+      "title": "The GPU report switches to a file download",
+      "description": "Chrome 117 offers Copy Report to Clipboard. Chrome 118 offers Download Report to File, changing how you collect the report for troubleshooting.",
+      "after": {
+        "build": "chrome-for-testing-118.0.5993.70-macos-arm64",
+        "page": "gpu",
+        "image": "05ccae2ada3473e5b6ac83a321d5dce781407e14605aa24c48c9fc422a37ba93",
+        "caption": "Download Report to File saves the GPU report as a file.",
+        "view": "the-gpu-report-switches-to-a-file-download-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-117.0.5938.62-macos-arm64",
+        "page": "gpu",
+        "image": "cebe8d869da3734ed985fc646f38dbcc524d6c942f4bcb4ab75e3c50608e68e6",
+        "caption": "Copy Report to Clipboard puts the GPU report on the clipboard.",
+        "view": "the-gpu-report-switches-to-a-file-download-before"
+      }
+    },
+    {
+      "id": "network-internals-adds-shared-dictionaries",
+      "title": "Network Internals adds Shared Dictionaries",
+      "description": "The Chrome 117 sidebar adds Shared Dictionaries below Domain Security Policy. The main panel retains its note about the removed events viewer.",
+      "after": {
+        "build": "chrome-for-testing-117.0.5938.62-macos-arm64",
+        "page": "net-internals",
+        "image": "5be208f1d48b72ae426a067b4eb2f55d941d05cb98fc5fb8ef44297949003262",
+        "caption": "Shared Dictionaries appears below Domain Security Policy.",
+        "view": "network-internals-adds-shared-dictionaries-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-116.0.5845.96-macos-arm64",
+        "page": "net-internals",
+        "image": "6d16512e59c7f4441bab097c6d53738edd3876be2ca1caddc6c7937d0a27a070",
+        "caption": "The navigation ends at Domain Security Policy.",
+        "view": "network-internals-adds-shared-dictionaries-before"
+      }
+    },
+    {
+      "id": "the-gpu-report-lists-skia-graphite",
+      "title": "The GPU report lists Skia Graphite",
+      "description": "The Chrome 115 capture adds a Skia Graphite row to Graphics Feature Status. The row can be present while reporting Disabled.",
+      "after": {
+        "build": "chrome-for-testing-115.0.5790.98-macos-arm64",
+        "page": "gpu",
+        "image": "cebe8d869da3734ed985fc646f38dbcc524d6c942f4bcb4ab75e3c50608e68e6",
+        "caption": "Graphics Feature Status adds Skia Graphite, shown as Disabled on the test machine.",
+        "view": "the-gpu-report-lists-skia-graphite-after"
+      },
+      "before": {
+        "build": "chrome-for-testing-114.0.5735.90-macos-arm64",
+        "page": "gpu",
+        "image": "7262281272457116856fe18ee88b680aeac114466ecdc566fed9476c94ac9f63",
+        "caption": "Graphics Feature Status shows the existing acceleration rows.",
+        "view": "the-gpu-report-lists-skia-graphite-before"
+      }
+    },
+    {
+      "id": "chromium-redesigns-the-downloads-toolbar",
+      "title": "Chromium redesigns the Downloads toolbar",
+      "description": "The Chromium 98 snapshot shows a blue toolbar with a rectangular search box. The Chromium 99 snapshot uses a neutral toolbar, a Chromium icon, and a rounded search field at the same address.",
+      "after": {
+        "build": "chromium-99.0.4844.0-macos-arm64",
+        "page": "downloads",
+        "image": "0c832f1574987d49a94707530885f762daff023202748d27637ef169bc0ab322",
+        "caption": "A neutral toolbar adds a Chromium icon and a rounded search box.",
+        "view": "chromium-redesigns-the-downloads-toolbar-after"
+      },
+      "before": {
+        "build": "chromium-98.0.4758.0-macos-arm64",
+        "page": "downloads",
+        "image": "6fa62757a64379955294bc4e25a75c6dd965cbb9a8d2442b6f9e7984ec8a24ab",
+        "caption": "A blue toolbar contains a rectangular search box.",
+        "view": "chromium-redesigns-the-downloads-toolbar-before"
+      }
+    },
+    {
+      "id": "network-internals-moves-event-viewing-to-a-separate-tool",
+      "title": "Network Internals moves event viewing to a separate tool",
+      "description": "The Chromium 70 snapshot shows the built-in Events viewer with a filter and a live event table. The Chromium 71 Events panel directs readers to NetLog export for capture and to an external viewer for analysis.",
+      "before": {
+        "build": "chromium-70.0.3538.0-linux-x64",
+        "page": "net-internals",
+        "image": "b342f2324c8777d694c940bb1c84e9dc069b38ebdb4aa44a5c695ecdd3278a3b",
+        "caption": "The Events viewer has a search filter and a live table of network events.",
+        "view": "network-internals-moves-event-viewing-to-a-separate-tool-before"
+      },
+      "after": {
+        "build": "chromium-71.0.3578.0-linux-x64",
+        "page": "net-internals",
+        "image": "e8221b050660a9e5a1364817963d2a4e72e3c2c831ed42d7efc45483efd36025",
+        "caption": "The Events panel points to NetLog export for capture and an external viewer for analysis.",
+        "view": "network-internals-moves-event-viewing-to-a-separate-tool-after"
+      }
+    }
+  ]
+}

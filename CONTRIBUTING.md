@@ -53,16 +53,20 @@ visited origins, local paths, tokens, policy values, and diagnostic data.
    links. Check that each row in the complete table matches an entry and
    feature state in the new snapshot. Add the milestone and its records to
    the [release archive](#update-the-release-archive).
-9. Run the repository checks:
+9. Run the repository checks with Node.js 22 or later.
 
    ```sh
    node scripts/validate-snapshots.mjs
    node scripts/render-archive.mjs --check
+   node scripts/render-screenshots.mjs --check
+   node scripts/validate-docs.mjs
    npx --yes markdownlint-cli2 README.md CONTRIBUTING.md "docs/**/*.md"
    ```
 
 10. Verify changed external links and render the Markdown tables before
-    opening a pull request.
+    opening a pull request. For a large archive update, review the branch's
+    rendered README and linked pages. [GitHub limits the files and images
+    shown in a diff](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits#diff-limits).
 11. When the refresh reaches `main`, update the month and year in the GitHub
     repository description to match the published verification date.
 
@@ -99,6 +103,19 @@ Use the official announcement for a public rollout date and preserve
 Chromium Dash's date separately when it has a record. Keep the exact browser
 revision from the runtime capture, including when Chrome for Testing carries a
 different revision from regular Chrome with the same version number.
+
+Wait for the desktop Stable promotion to count a new milestone. Early Stable
+appears in the same feeds and can precede that announcement. For a released
+milestone, keep distinct platform/version pairs, including staged builds.
+Check the original announcements for missing platforms and early patches.
+Use `announcement.scope` of `milestone` when the post does not establish
+the indexed patch. Retain older records when they fall out of a rolling feed.
+
+Update the Mac arm64 download matches in
+[availability.json](data/screenshots/availability.json) from the intersection
+of the desktop versions and the Chrome for Testing catalog. Date the sections
+independently when the archived Chromium snapshot searches were last run
+on another day.
 
 To capture Chrome for Testing on macOS arm64, download the exact build from
 the [Chrome for Testing catalog](https://googlechromelabs.github.io/chrome-for-testing/).
@@ -137,6 +154,78 @@ Rebuild the release pages and URL history after updating the evidence.
 ```sh
 node scripts/validate-snapshots.mjs
 node scripts/render-archive.mjs
+node scripts/render-screenshots.mjs
 node scripts/render-archive.mjs --check
+node scripts/render-screenshots.mjs --check
+node scripts/validate-docs.mjs
 npx --yes markdownlint-cli2 README.md CONTRIBUTING.md "docs/**/*.md"
+```
+
+## Capture an internal page screenshot
+
+The [screenshot gallery](docs/screenshots/README.md) links each image to
+the exact browser binary, Chromium revision, OS and architecture. Chrome
+for Testing and archived Chromium have separate product labels. Older
+milestones can have a same-era Chromium screenshot and a different
+desktop Stable build in the release archive.
+
+The local capture tool uses Chrome's DevTools pipe and writes the results
+of the routes in [the page catalog](data/screenshots/pages.json). It uses
+a signed-out temporary profile and a fixed viewport. Install `cwebp` for lossless WebP output and download the browser
+from Google's Chrome for Testing or Chromium snapshot catalog.
+
+```sh
+node scripts/capture-screenshots.mjs EXECUTABLE VERSION YYYY-MM-DD BINARY_URL OUTPUT_DIRECTORY
+```
+
+Review the images before adding them. Diagnostic pages may display device
+data, account information, or local paths. Use a controlled profile or
+limit the image to the relevant section. The collector records when a
+page needs a different fixture, when navigation fails, and when a visible
+value needs redaction. Debug commands stay in the URL index evidence.
+
+Inspect the actual image pixels before staging a file. The DOM check can
+miss a location field, a late update, or an adjacent settings panel in an
+older build. Use local OCR to flag possible paths and identifiers in a
+large batch, then inspect the matches. Download settings require manual
+review because the folder can contain the account name.
+
+When a crop removes private data, keep the original outside Git. Record
+`clip` as `[left, top, width, height]` in viewport pixels on the observation
+and use the SHA-256 of the cropped WebP for `image`. Confirm that the saved
+file contains only the intended controls. Presentation crops in `views.json`
+link to their originals and cannot hide private data. Before a first push,
+check the files in all commits the branch would publish. A later deletion
+leaves the earlier file in history.
+
+Copy the manifest into `data/screenshots/` and the referenced files from
+`OUTPUT_DIRECTORY/images/` into `docs/screenshots/images/`, preserving
+their filenames and subdirectories. The gallery uses one file for any
+byte-identical images and keeps each build's observation.
+
+For the [visual change index](docs/screenshots/visual-changes.md), add a
+record to [the reviewed comparisons](data/screenshots/changes.json) when
+you can name the visible change and explain why it matters. Compare the
+same page, product, platform, and debugging state. Link the previous
+release's inventory when a new section has only a later screenshot. Pin
+each image hash so a recapture prompts another review. Report what the
+tested builds show and identify any machine-dependent diagnostic values.
+
+Write a short photo description for each side of a comparison. Describe
+the controls or labels visible in that specific build. Keep crops and
+callouts in [the presentation views](data/screenshots/views.json) so each
+edited view can link to its original. Use orange callouts where the change
+is hard to spot, and check the crop at native size.
+
+Regenerate the presentation views with Pillow, NumPy, and the
+image-annotations skill. Pass `--skill-scripts` if you installed the skill
+outside `~/.codex/skills/image-annotations/scripts`.
+
+```sh
+python3 scripts/prepare-screenshot-views.py
+node scripts/render-archive.mjs
+node scripts/render-screenshots.mjs
+node scripts/render-screenshots.mjs --check
+node scripts/render-archive.mjs --check
+node scripts/validate-docs.mjs
 ```

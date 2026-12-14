@@ -1,6 +1,6 @@
 # Chrome 12
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 13 →](chrome-13.md) · [← Chrome 11](chrome-11.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 13 →](chrome-13.md) · [← Chrome 11](chrome-11.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/12.0.742.91) · [Source inventory JSON](../../data/source/chrome-12.json).
 
@@ -68,3 +68,4 @@ Compared with [Chrome 11](chrome-11.md). Entries describe what each captured or 
 | Linux | `12.0.742.100` | 2011-06-14 | `12.0.742.91` | [`a49250eecf54`](https://chromium.googlesource.com/chromium/src/+/a49250eecf549057dae2df59f1b95768cef5cff0) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/06/stable-beta-channel-updates.html) |
 | macOS | `12.0.742.91` | 2011-06-07 | `11.0.696.77` | [`0209d413e150`](https://chromium.googlesource.com/chromium/src/+/0209d413e1503ea8a688b986dd8a65d08514b967) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html) |
 | Linux | `12.0.742.91` | 2011-06-07 | `11.0.696.77` | [`0209d413e150`](https://chromium.googlesource.com/chromium/src/+/0209d413e1503ea8a688b986dd8a65d08514b967) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html) |
+| Windows | `12.0.742.91` | 2011-06-07 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html) |

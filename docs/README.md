@@ -1,8 +1,8 @@
 # Chrome Stable release archive
 
-Desktop milestones through Chrome 158, researched 2026-11-23. The indexed build anchors each URL inventory. Release pages also list the Windows, macOS, and Linux build records available for that milestone.
+Desktop milestones through Chrome 159, researched 2026-12-14. The indexed build anchors each URL inventory. Release pages also list the Windows, macOS, and Linux build records available for that milestone.
 
-[Current guide](../README.md) · [URL history](urls/README.md) · [Menu history highlights](menu-history.md) · [How to read the evidence](#how-to-read-the-evidence) · [Release catalog JSON](../data/releases/desktop-stable.json)
+[Current guide](../README.md) · [URL history](urls/README.md) · [Menu history highlights](menu-history.md) · [Visual changes](screenshots/visual-changes.md) · [Screenshot coverage](screenshots/coverage.md) · [How to read the evidence](#how-to-read-the-evidence) · [Release catalog JSON](../data/releases/desktop-stable.json)
 
 ## How to read the evidence
 
@@ -12,13 +12,16 @@ Desktop milestones through Chrome 158, researched 2026-11-23. The indexed build 
 - Record dates reflect Chromium Dash timestamps in UTC or the calendar date printed on a Chrome Releases announcement. Dash includes some staged builds and has limited Windows coverage before Chrome 48.
 - A list change shows where evidence differs between indexed builds. Exact introduction, removal, and redirect history requires corroboration across patch versions and source changes.
 
-**Coverage** · 157 shipped milestones, 44 runtime inventories, 112 release-source inventories, and 1 contemporary-source inventory. The catalog contains 2,671 desktop build records.
+**Coverage** · 158 shipped milestones, 45 runtime inventories, 112 release-source inventories, and 1 contemporary-source inventory.
 
-## Chrome 158–151
+The catalog contains **1,252 distinct version numbers** across 2,767 platform records. A version can appear once for each operating system. Only the indexed build anchors the menu comparison. Historical patch records are incomplete, especially for the earliest Windows releases.
+
+## Chrome 159–151
 
 | Milestone | Indexed build | Announcement | URL evidence | Build records |
 | --- | --- | --- | --- | --- |
-| [Chrome 158](releases/chrome-158.md) | `158.0.8127.36` | [2026-11-17](https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html) | Runtime capture | 7 |
+| [Chrome 159](releases/chrome-159.md) | `159.0.8154.59` | [2026-12-08](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) | Runtime capture | 11 |
+| [Chrome 158](releases/chrome-158.md) | `158.0.8127.36` | [2026-11-17](https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html) | Runtime capture | 27 |
 | [Chrome 157](releases/chrome-157.md) | `157.0.8103.38` | [2026-11-03](https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html) | Runtime capture | 27 |
 | [Chrome 156](releases/chrome-156.md) | `156.0.8078.47` | [2026-10-20](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html) | Runtime capture | 31 |
 | [Chrome 155](releases/chrome-155.md) | `155.0.8059.39` | [2026-10-06](https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_086471744.html) | Runtime capture | 29 |
@@ -153,56 +156,56 @@ Desktop milestones through Chrome 158, researched 2026-11-23. The indexed build 
 | --- | --- | --- | --- | --- |
 | [Chrome 50](releases/chrome-50.md) | `50.0.2661.75` | [2016-04-13](https://chromereleases.googleblog.com/2016/04/stable-channel-update_13.html) | Release source | 12 |
 | [Chrome 49](releases/chrome-49.md) | `49.0.2623.75` | [2016-03-02](https://chromereleases.googleblog.com/2016/03/stable-channel-update.html) | Release source | 16 |
-| [Chrome 48](releases/chrome-48.md) | `48.0.2564.82` | [2016-01-20](https://chromereleases.googleblog.com/2016/01/stable-channel-update_20.html) | Release source | 14 |
-| [Chrome 47](releases/chrome-47.md) | `47.0.2526.73` | [2015-12-01](https://chromereleases.googleblog.com/2015/12/stable-channel-update.html) | Release source | 11 |
-| [Chrome 46](releases/chrome-46.md) | `46.0.2490.71` | [2015-10-13](https://chromereleases.googleblog.com/2015/10/stable-channel-update.html) | Release source | 8 |
-| [Chrome 45](releases/chrome-45.md) | `45.0.2454.85` | [2015-09-01](https://chromereleases.googleblog.com/2015/09/stable-channel-update.html) | Release source | 11 |
-| [Chrome 44](releases/chrome-44.md) | `44.0.2403.89` | [2015-07-21](https://chromereleases.googleblog.com/2015/07/stable-channel-update_21.html) | Release source | 17 |
-| [Chrome 43](releases/chrome-43.md) | `43.0.2357.65` | [2015-05-19](https://chromereleases.googleblog.com/2015/05/stable-channel-update_19.html) | Release source | 18 |
-| [Chrome 42](releases/chrome-42.md) | `42.0.2311.90` | [2015-04-14](https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html) | Release source | 8 |
-| [Chrome 41](releases/chrome-41.md) | `41.0.2272.76` | [2015-03-03](https://chromereleases.googleblog.com/2015/03/stable-channel-update.html) | Release source | 12 |
-| [Chrome 40](releases/chrome-40.md) | `40.0.2214.91` | [2015-01-21](https://chromereleases.googleblog.com/2015/01/stable-update.html) | Release source | 15 |
-| [Chrome 39](releases/chrome-39.md) | `39.0.2171.65` | [2014-11-18](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) | Release source | 11 |
-| [Chrome 38](releases/chrome-38.md) | `38.0.2125.101` | [2014-10-07](https://chromereleases.googleblog.com/2014/10/stable-channel-update.html) | Release source | 11 |
-| [Chrome 37](releases/chrome-37.md) | `37.0.2062.94` | [2014-08-26](https://chromereleases.googleblog.com/2014/08/stable-channel-update_26.html) | Release source | 10 |
-| [Chrome 36](releases/chrome-36.md) | `36.0.1985.125` | [2014-07-16](https://chromereleases.googleblog.com/2014/07/stable-channel-update.html) | Release source | 5 |
-| [Chrome 35](releases/chrome-35.md) | `35.0.1916.114` | [2014-05-20](https://chromereleases.googleblog.com/2014/05/stable-channel-update_20.html) | Release source | 5 |
-| [Chrome 34](releases/chrome-34.md) | `34.0.1847.116` | [2014-04-08](https://chromereleases.googleblog.com/2014/04/stable-channel-update.html) | Release source | 8 |
-| [Chrome 33](releases/chrome-33.md) | `33.0.1750.115` | [2014-02-20](https://chromereleases.googleblog.com/2014/02/stable-channel-update_20.html) | Release source | 12 |
-| [Chrome 32](releases/chrome-32.md) | `32.0.1700.77` | [2014-01-14](https://chromereleases.googleblog.com/2014/01/stable-channel-update.html) | Release source | 8 |
+| [Chrome 48](releases/chrome-48.md) | `48.0.2564.82` | [2016-01-20](https://chromereleases.googleblog.com/2016/01/stable-channel-update_20.html) | Release source | 15 |
+| [Chrome 47](releases/chrome-47.md) | `47.0.2526.73` | [2015-12-01](https://chromereleases.googleblog.com/2015/12/stable-channel-update.html) | Release source | 12 |
+| [Chrome 46](releases/chrome-46.md) | `46.0.2490.71` | [2015-10-13](https://chromereleases.googleblog.com/2015/10/stable-channel-update.html) | Release source | 9 |
+| [Chrome 45](releases/chrome-45.md) | `45.0.2454.85` | [2015-09-01](https://chromereleases.googleblog.com/2015/09/stable-channel-update.html) | Release source | 12 |
+| [Chrome 44](releases/chrome-44.md) | `44.0.2403.89` | [2015-07-21](https://chromereleases.googleblog.com/2015/07/stable-channel-update_21.html) | Release source | 18 |
+| [Chrome 43](releases/chrome-43.md) | `43.0.2357.65` | [2015-05-19](https://chromereleases.googleblog.com/2015/05/stable-channel-update_19.html) | Release source | 19 |
+| [Chrome 42](releases/chrome-42.md) | `42.0.2311.90` | [2015-04-14](https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html) | Release source | 9 |
+| [Chrome 41](releases/chrome-41.md) | `41.0.2272.76` | [2015-03-03](https://chromereleases.googleblog.com/2015/03/stable-channel-update.html) | Release source | 13 |
+| [Chrome 40](releases/chrome-40.md) | `40.0.2214.91` | [2015-01-21](https://chromereleases.googleblog.com/2015/01/stable-update.html) | Release source | 16 |
+| [Chrome 39](releases/chrome-39.md) | `39.0.2171.65` | [2014-11-18](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) | Release source | 12 |
+| [Chrome 38](releases/chrome-38.md) | `38.0.2125.101` | [2014-10-07](https://chromereleases.googleblog.com/2014/10/stable-channel-update.html) | Release source | 12 |
+| [Chrome 37](releases/chrome-37.md) | `37.0.2062.94` | [2014-08-26](https://chromereleases.googleblog.com/2014/08/stable-channel-update_26.html) | Release source | 11 |
+| [Chrome 36](releases/chrome-36.md) | `36.0.1985.125` | [2014-07-16](https://chromereleases.googleblog.com/2014/07/stable-channel-update.html) | Release source | 6 |
+| [Chrome 35](releases/chrome-35.md) | `35.0.1916.114` | [2014-05-20](https://chromereleases.googleblog.com/2014/05/stable-channel-update_20.html) | Release source | 6 |
+| [Chrome 34](releases/chrome-34.md) | `34.0.1847.116` | [2014-04-08](https://chromereleases.googleblog.com/2014/04/stable-channel-update.html) | Release source | 9 |
+| [Chrome 33](releases/chrome-33.md) | `33.0.1750.115` | [2014-02-20](https://chromereleases.googleblog.com/2014/02/stable-channel-update_20.html) | Release source | 13 |
+| [Chrome 32](releases/chrome-32.md) | `32.0.1700.77` | [2014-01-14](https://chromereleases.googleblog.com/2014/01/stable-channel-update.html) | Release source | 9 |
 | [Chrome 31](releases/chrome-31.md) | `31.0.1650.48` | [2013-11-12](https://chromereleases.googleblog.com/2013/11/stable-channel-update.html) | Release source | 9 |
-| [Chrome 30](releases/chrome-30.md) | `30.0.1599.66` | [2013-10-01](https://chromereleases.googleblog.com/2013/10/stable-channel-update.html) | Release source | 8 |
-| [Chrome 29](releases/chrome-29.md) | `29.0.1547.57` | [2013-08-20](https://chromereleases.googleblog.com/2013/08/stable-channel-update.html) | Release source | 10 |
-| [Chrome 28](releases/chrome-28.md) | `28.0.1500.45` | [2013-06-17](https://chromereleases.googleblog.com/2013/06/stable-channel-update_17.html) | Release source | 11 |
-| [Chrome 27](releases/chrome-27.md) | `27.0.1453.93` | [2013-05-21](https://chromereleases.googleblog.com/2013/05/stable-channel-release.html) | Release source | 8 |
+| [Chrome 30](releases/chrome-30.md) | `30.0.1599.66` | [2013-10-01](https://chromereleases.googleblog.com/2013/10/stable-channel-update.html) | Release source | 9 |
+| [Chrome 29](releases/chrome-29.md) | `29.0.1547.57` | [2013-08-20](https://chromereleases.googleblog.com/2013/08/stable-channel-update.html) | Release source | 12 |
+| [Chrome 28](releases/chrome-28.md) | `28.0.1500.45` | [2013-06-17](https://chromereleases.googleblog.com/2013/06/stable-channel-update_17.html) | Release source | 12 |
+| [Chrome 27](releases/chrome-27.md) | `27.0.1453.93` | [2013-05-21](https://chromereleases.googleblog.com/2013/05/stable-channel-release.html) | Release source | 9 |
 | [Chrome 26](releases/chrome-26.md) | `26.0.1410.43` | [2013-03-26](https://chromereleases.googleblog.com/2013/03/stable-channel-update_26.html) | Release source | 7 |
 
 ## Chrome 25–1
 
 | Milestone | Indexed build | Announcement | URL evidence | Build records |
 | --- | --- | --- | --- | --- |
-| [Chrome 25](releases/chrome-25.md) | `25.0.1364.97` | [2013-02-21](https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html) | Release source | 12 |
-| [Chrome 24](releases/chrome-24.md) | `24.0.1312.52` | [2013-01-10](https://chromereleases.googleblog.com/2013/01/stable-channel-update.html) | Release source | 13 |
-| [Chrome 23](releases/chrome-23.md) | `23.0.1271.64` | [2012-11-06](https://chromereleases.googleblog.com/2012/11/stable-channel-release-and-beta-channel.html) | Release source | 12 |
+| [Chrome 25](releases/chrome-25.md) | `25.0.1364.97` | [2013-02-21](https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html) | Release source | 13 |
+| [Chrome 24](releases/chrome-24.md) | `24.0.1312.52` | [2013-01-10](https://chromereleases.googleblog.com/2013/01/stable-channel-update.html) | Release source | 14 |
+| [Chrome 23](releases/chrome-23.md) | `23.0.1271.64` | [2012-11-06](https://chromereleases.googleblog.com/2012/11/stable-channel-release-and-beta-channel.html) | Release source | 13 |
 | [Chrome 22](releases/chrome-22.md) | `22.0.1229.79` | [2012-09-25](https://chromereleases.googleblog.com/2012/09/stable-channel-update_25.html) | Release source | 8 |
-| [Chrome 21](releases/chrome-21.md) | `21.0.1180.57` | [2012-07-31](https://chromereleases.googleblog.com/2012/07/stable-channel-release.html) | Release source | 15 |
-| [Chrome 20](releases/chrome-20.md) | `20.0.1132.43` | [2012-06-26](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html) | Release source | 8 |
+| [Chrome 21](releases/chrome-21.md) | `21.0.1180.57` | [2012-07-31](https://chromereleases.googleblog.com/2012/07/stable-channel-release.html) | Release source | 18 |
+| [Chrome 20](releases/chrome-20.md) | `20.0.1132.43` | [2012-06-26](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html) | Release source | 9 |
 | [Chrome 19](releases/chrome-19.md) | `19.0.1084.46` | [2012-05-15](https://chromereleases.googleblog.com/2012/05/stable-channel-update.html) | Release source | 9 |
-| [Chrome 18](releases/chrome-18.md) | `18.0.1025.142` | [2012-03-28](https://chromereleases.googleblog.com/2012/03/stable-channel-release-and-beta-channel.html) | Release source | 14 |
-| [Chrome 17](releases/chrome-17.md) | `17.0.963.56` | [2012-02-15](https://chromereleases.googleblog.com/2012/02/chrome-stable-update.html) | Release source | 17 |
-| [Chrome 16](releases/chrome-16.md) | `16.0.912.63` | [2011-12-13](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) | Release source | 8 |
-| [Chrome 15](releases/chrome-15.md) | `15.0.874.102` | [2011-10-25](https://chromereleases.googleblog.com/2011/10/chrome-stable-release.html) | Release source | 11 |
+| [Chrome 18](releases/chrome-18.md) | `18.0.1025.142` | [2012-03-28](https://chromereleases.googleblog.com/2012/03/stable-channel-release-and-beta-channel.html) | Release source | 15 |
+| [Chrome 17](releases/chrome-17.md) | `17.0.963.56` | [2012-02-15](https://chromereleases.googleblog.com/2012/02/chrome-stable-update.html) | Release source | 18 |
+| [Chrome 16](releases/chrome-16.md) | `16.0.912.63` | [2011-12-13](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) | Release source | 9 |
+| [Chrome 15](releases/chrome-15.md) | `15.0.874.102` | [2011-10-25](https://chromereleases.googleblog.com/2011/10/chrome-stable-release.html) | Release source | 12 |
 | [Chrome 14](releases/chrome-14.md) | `14.0.835.163` | [2011-09-16](https://chromereleases.googleblog.com/2011/09/stable-channel-update_16.html) | Release source | 8 |
 | [Chrome 13](releases/chrome-13.md) | `13.0.782.107` | [2011-08-02](https://chromereleases.googleblog.com/2011/08/stable-channel-update.html) | Release source | 13 |
-| [Chrome 12](releases/chrome-12.md) | `12.0.742.91` | [2011-06-07](https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html) | Release source | 11 |
-| [Chrome 11](releases/chrome-11.md) | `11.0.696.57` | [2011-04-27](https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html) | Release source | 14 |
-| [Chrome 10](releases/chrome-10.md) | `10.0.648.127` | [2011-03-08](https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html) | Release source | 17 |
+| [Chrome 12](releases/chrome-12.md) | `12.0.742.91` | [2011-06-07](https://chromereleases.googleblog.com/2011/06/chrome-stable-release.html) | Release source | 12 |
+| [Chrome 11](releases/chrome-11.md) | `11.0.696.57` | [2011-04-27](https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html) | Release source | 15 |
+| [Chrome 10](releases/chrome-10.md) | `10.0.648.127` | [2011-03-08](https://chromereleases.googleblog.com/2011/03/chrome-stable-release.html) | Release source | 18 |
 | [Chrome 9](releases/chrome-9.md) | `9.0.597.84` | [2011-02-03](https://chromereleases.googleblog.com/2011/02/stable-channel-update.html) | Release source | 12 |
 | [Chrome 8](releases/chrome-8.md) | `8.0.552.215` | [2010-12-02](https://chromereleases.googleblog.com/2010/12/stable-beta-channel-updates.html) | Release source | 9 |
-| [Chrome 7](releases/chrome-7.md) | `7.0.517.41` | [2010-10-19](https://chromereleases.googleblog.com/2010/10/stable-channel-update.html) | Release source | 5 |
-| [Chrome 6](releases/chrome-6.md) | `6.0.472.53` | [2010-09-02](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) | Release source | 13 |
-| [Chrome 5](releases/chrome-5.md) | `5.0.375.55` | [2010-05-25](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) | Release source | 15 |
-| [Chrome 4](releases/chrome-4.md) | `4.0.249.78` | [2010-01-25](https://chromereleases.googleblog.com/2010/01/stable-channel-update_25.html) | Release source | 2 |
-| [Chrome 3](releases/chrome-3.md) | `3.0.195.21` | [2009-09-15](https://chromereleases.googleblog.com/2009/09/stable-channel-update.html) | Release source | 1 |
-| [Chrome 2](releases/chrome-2.md) | `2.0.172.28` | [2009-05-21](https://chromereleases.googleblog.com/2009/05/stable-update-google-chrome-2017228.html) | Release source | 1 |
-| [Chrome 1](releases/chrome-1.md) | `1.0.154.36` | [2008-12-11](https://chromereleases.googleblog.com/2008/12/stable-release-google-chrome-is-out-of.html) | Contemporary source | 1 |
+| [Chrome 7](releases/chrome-7.md) | `7.0.517.41` | [2010-10-19](https://chromereleases.googleblog.com/2010/10/stable-channel-update.html) | Release source | 6 |
+| [Chrome 6](releases/chrome-6.md) | `6.0.472.53` | [2010-09-02](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) | Release source | 15 |
+| [Chrome 5](releases/chrome-5.md) | `5.0.375.55` | [2010-05-25](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) | Release source | 21 |
+| [Chrome 4](releases/chrome-4.md) | `4.0.249.78` | [2010-01-25](https://chromereleases.googleblog.com/2010/01/stable-channel-update_25.html) | Release source | 7 |
+| [Chrome 3](releases/chrome-3.md) | `3.0.195.21` | [2009-09-15](https://chromereleases.googleblog.com/2009/09/stable-channel-update.html) | Release source | 5 |
+| [Chrome 2](releases/chrome-2.md) | `2.0.172.28` | [2009-05-21](https://chromereleases.googleblog.com/2009/05/stable-update-google-chrome-2017228.html) | Release source | 5 |
+| [Chrome 1](releases/chrome-1.md) | `1.0.154.36` | [2008-12-11](https://chromereleases.googleblog.com/2008/12/stable-release-google-chrome-is-out-of.html) | Contemporary source | 8 |

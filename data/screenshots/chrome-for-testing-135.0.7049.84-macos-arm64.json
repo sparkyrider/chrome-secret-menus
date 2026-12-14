@@ -1,0 +1,866 @@
+{
+  "schemaVersion": 1,
+  "id": "chrome-for-testing-135.0.7049.84-macos-arm64",
+  "capturedOn": "2026-11-23",
+  "version": "135.0.7049.84",
+  "milestone": 135,
+  "source": "https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.84/mac-arm64/chrome-mac-arm64.zip",
+  "family": "chrome-for-testing",
+  "chromiumRevision": "6c019e56001911b3fd467e03bf68c435924d62f4",
+  "platform": "macOS",
+  "architecture": "arm64",
+  "osKernelRelease": "27.2.0",
+  "width": 960,
+  "viewportHeight": 640,
+  "selection": "all",
+  "pages": [
+    {
+      "page": "about",
+      "status": "captured",
+      "image": "7973dd26b93c1b08ec6e4a4f25b297749273cf07ff4d666e661cbd7f033f4285",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "accessibility",
+      "status": "captured",
+      "image": "154dc4ee6ce9c83bf35b834798906cbf93df0bb4f3a9d25bba151b76694b358e",
+      "resolvedUrl": "chrome://accessibility/",
+      "debugEnabled": false
+    },
+    {
+      "page": "actor-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "app-service-internals",
+      "status": "captured",
+      "image": "39b6d683d99971d6442308afceb4d80246093940d123da1bd26541aa8fa7442a",
+      "resolvedUrl": "chrome://app-service-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "apps",
+      "status": "captured",
+      "image": "7ac4893623cf8dfa613375e8ee09e3663685f09c26e677ee813a0f4873d49738",
+      "resolvedUrl": "chrome://apps/",
+      "debugEnabled": false
+    },
+    {
+      "page": "attribution-internals",
+      "status": "captured",
+      "image": "1c921e5d7bd00df410633e1c07570d679edd654a467cfbaf95a8e7c5684388b7",
+      "resolvedUrl": "chrome://attribution-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "autofill-internals",
+      "status": "captured",
+      "image": "c2575889b2663840d2d0ff789313418d148a1276fa22fb6e5374e38988966ae1",
+      "resolvedUrl": "chrome://autofill-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "autofill-ml-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "blob-internals",
+      "status": "captured",
+      "image": "9a3f5042dcf19128e5e09b16c51ea308e4692d5d32db50e217a59b45868a5394",
+      "resolvedUrl": "chrome://blob-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "bluetooth-internals",
+      "status": "fixture-needed"
+    },
+    {
+      "page": "bookmarks",
+      "status": "captured",
+      "image": "97b5474544ff5ddb2786773a86a64d3cd1f95b2a9b4188ac86ed9f24a8e7945e",
+      "resolvedUrl": "chrome://bookmarks/",
+      "debugEnabled": false
+    },
+    {
+      "page": "browsing-topics-internals",
+      "status": "unavailable"
+    },
+    {
+      "page": "certificate-manager",
+      "status": "captured",
+      "image": "80b573a9f4637646677c149e949c7a07e362e42afc516ae018bccced49589dad",
+      "resolvedUrl": "chrome://certificate-manager/",
+      "debugEnabled": false
+    },
+    {
+      "page": "chrome-urls",
+      "status": "captured",
+      "image": "7ec8665fdab525c129e1a12ab08742cdf0d7de999d9ab7141b4ed39833beca4f",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "chrome-urls-debug-off",
+      "status": "captured",
+      "image": "2664221364cded7d6315d681306c0df3a7f4f96979b6176af80ff2c2469d745f",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "chrome-urls-debug-on",
+      "status": "captured",
+      "image": "c11e0432023881264b30128fd85cb14f28e5dd244df97c44ea223a848588bbab",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": true
+    },
+    {
+      "page": "color-pipeline-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "commerce-internals",
+      "status": "captured",
+      "image": "a6a598050fb8736bf907e8691bb3acdd00d47128c2b9f74b545763c746bec187",
+      "resolvedUrl": "chrome://commerce-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "components",
+      "status": "captured",
+      "image": "892df8e22f3c8410d32ff08a8189c0003d03c7837933d426d351738cce6f8bb0",
+      "resolvedUrl": "chrome://components/",
+      "debugEnabled": false
+    },
+    {
+      "page": "content-annotator-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "content-settings",
+      "status": "unlisted"
+    },
+    {
+      "page": "context-hub",
+      "status": "unlisted"
+    },
+    {
+      "page": "contextual-cueing-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "crashes",
+      "status": "captured",
+      "image": "e8bef3e183ce15cdb3c9999ca7c947bf2fa271f05353e9423f6b58067c1d04a6",
+      "resolvedUrl": "chrome://crashes/",
+      "debugEnabled": false
+    },
+    {
+      "page": "credits",
+      "status": "captured",
+      "image": "33f5ceca4e23f8a42323005cc09752d8167f9e75925b2ccda64ca64083688f4a",
+      "resolvedUrl": "chrome://credits/",
+      "debugEnabled": false
+    },
+    {
+      "page": "critical-actions-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "data-sharing-internals",
+      "status": "captured",
+      "image": "63e5bb3a69e270a60ecdee17e724d338a11288348c621d9fce1b4e12d7021c2a",
+      "resolvedUrl": "chrome://data-sharing-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "dino",
+      "status": "unavailable"
+    },
+    {
+      "page": "discards",
+      "status": "captured",
+      "image": "870eb0aa69c2673b69d9069812c2c0c8f111e2d45317ddf167f5b5a7f7d31fac",
+      "resolvedUrl": "chrome://discards/",
+      "debugEnabled": true
+    },
+    {
+      "page": "dns",
+      "status": "unavailable"
+    },
+    {
+      "page": "download-internals",
+      "status": "captured",
+      "image": "706b9873162c21363d17027e962dee75074e9a0c4a4c8cfd4f9cc2dc5830daa6",
+      "resolvedUrl": "chrome://download-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "downloads",
+      "status": "captured",
+      "image": "8b06fcae6aa8a85d935bfefc980b84304ba1e9f6926b631b489cf5b5fcc5419e",
+      "resolvedUrl": "chrome://downloads/",
+      "debugEnabled": false
+    },
+    {
+      "page": "extensions",
+      "status": "captured",
+      "image": "07ef594fd1965dfb3c339becd0c6005b2a8193b94d7ad8a093dc19df004aec00",
+      "resolvedUrl": "chrome://extensions/",
+      "debugEnabled": false
+    },
+    {
+      "page": "extensions-internals",
+      "status": "needs-redaction"
+    },
+    {
+      "page": "extensions-shortcuts",
+      "status": "captured",
+      "image": "d5f640f4f85cd4a40e76fd696d04ca6aaa0764d30e8dcc5fa98f73d75f18133b",
+      "resolvedUrl": "chrome://extensions/shortcuts",
+      "debugEnabled": false
+    },
+    {
+      "page": "family-link-user-internals",
+      "status": "captured",
+      "image": "d8450c34c17692fdf46e9c67e725d173301b1f79e36364fcd5a99ffca5979c56",
+      "resolvedUrl": "chrome://family-link-user-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "flags",
+      "status": "captured",
+      "image": "56f3a045eb368824f701a9f7a76592c1a79b422fe6156f42575b4ac621982374",
+      "resolvedUrl": "chrome://flags/",
+      "debugEnabled": false
+    },
+    {
+      "page": "flash",
+      "status": "unavailable"
+    },
+    {
+      "page": "gcm-internals",
+      "status": "captured",
+      "image": "894b6e0900f1c1d677ede18e6215f0955a2c8ea662a7dc364f31b4efe1d5d5eb",
+      "resolvedUrl": "chrome://gcm-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "gpu",
+      "status": "captured",
+      "image": "765aaae90dc2d37c9349bb2a044b43793692e7d8a6378d93d00fa0cf3ece0d93",
+      "resolvedUrl": "chrome://gpu/",
+      "debugEnabled": false
+    },
+    {
+      "page": "histograms",
+      "status": "captured",
+      "image": "30d4242072657b395bf869585d2ba1f27ea55d2b2f99d22a1a62f502e7983d88",
+      "resolvedUrl": "chrome://histograms/",
+      "debugEnabled": false
+    },
+    {
+      "page": "history",
+      "status": "captured",
+      "image": "ee2d0fd271c75d6e8c39af6d2b75e243004da05f723d1d46f7268b34864cdbdb",
+      "resolvedUrl": "chrome://history/",
+      "debugEnabled": false
+    },
+    {
+      "page": "history-clusters-internals",
+      "status": "captured",
+      "image": "0ea2ef285f96fb2657a3540ce62e2dc582cb961935df0127dcefd17890b2b3f5",
+      "resolvedUrl": "chrome://history-clusters-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "history-syncedtabs",
+      "status": "captured",
+      "image": "6df06c74242df2cff3aed02a0281b080a7150bc8648df709aa92a8ffcbe9d196",
+      "resolvedUrl": "chrome://history/syncedTabs",
+      "debugEnabled": false
+    },
+    {
+      "page": "indexeddb-internals",
+      "status": "needs-redaction"
+    },
+    {
+      "page": "indigo-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "infobar-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "inspect",
+      "status": "captured",
+      "image": "b3b0460aadd5918de664afc88f6443f8a1d182f165916298e14f6ded08c09ec7",
+      "resolvedUrl": "chrome://inspect/#devices",
+      "debugEnabled": false
+    },
+    {
+      "page": "internals",
+      "status": "unavailable"
+    },
+    {
+      "page": "internals-session-service",
+      "status": "captured",
+      "image": "ac13d5eeefd555cf640e76489a831c98e54a7c534e22966aa522e7d5e3c479a7",
+      "resolvedUrl": "chrome://internals/session-service",
+      "debugEnabled": false
+    },
+    {
+      "page": "interstitials",
+      "status": "captured",
+      "image": "428285ade4cd21495bd32155d2dde0508f45800b5f6ded4e2e7c396052754fd9",
+      "resolvedUrl": "chrome://interstitials/",
+      "debugEnabled": true
+    },
+    {
+      "page": "iwa-dev",
+      "status": "unlisted"
+    },
+    {
+      "page": "legion-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "location-internals",
+      "status": "captured",
+      "image": "fdac2d47a8a35ac12b8f320c0c19e8d3ef2ed20b30107eddb141358cba4ad73e",
+      "resolvedUrl": "chrome://location-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "management",
+      "status": "captured",
+      "image": "c5fd887284da56abdca7ce20c87583ba86f57a19ec4f8c84fb3a330b3402221c",
+      "resolvedUrl": "chrome://management/",
+      "debugEnabled": false
+    },
+    {
+      "page": "media-engagement",
+      "status": "captured",
+      "image": "1cb3999181cd1bb0a0b498353fda003653ec291ecda5159a10fa4e0d8b53b3f6",
+      "resolvedUrl": "chrome://media-engagement/",
+      "debugEnabled": false
+    },
+    {
+      "page": "media-internals",
+      "status": "captured",
+      "image": "4a60deb2cc33f112a85d74f6e1379b7ced25750575410bd8e72761156bd58a18",
+      "resolvedUrl": "chrome://media-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "media-router-internals",
+      "status": "captured",
+      "image": "139cb2a08e0cb093c28f33044027ab6b8f3689b54a870b68fdf08493b4023555",
+      "resolvedUrl": "chrome://media-router-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "memory",
+      "status": "unavailable"
+    },
+    {
+      "page": "memory-internals",
+      "status": "captured",
+      "image": "20d6c37e9c3c8093230c9d7ae956297c32cea9ca2820419abbd658fdd91ac9ad",
+      "resolvedUrl": "chrome://memory-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "metrics-internals",
+      "status": "captured",
+      "image": "60a77ef113bf49fa422c7c0577888d8025323e3a03f9506c225674c238388e30",
+      "resolvedUrl": "chrome://metrics-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-export",
+      "status": "captured",
+      "image": "d76cc1327302656b662ca628732316a37559b32ccfb562849a694262abeed24b",
+      "resolvedUrl": "chrome://net-export/",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-internals",
+      "status": "captured",
+      "image": "1f284ee4e0c0e9cf1106f7278f1f73ff1af0f581d157a71ec45cae00d22d5375",
+      "resolvedUrl": "chrome://net-internals/#events",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-internals-dns",
+      "status": "captured",
+      "image": "2615029fbd2f73239939cc1141bdc6966c5dfaef834b3f66f5064d3000e7a009",
+      "resolvedUrl": "chrome://net-internals/#dns",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-internals-hsts",
+      "status": "captured",
+      "image": "210864e9a5f421a7307c3704a4bb9dbd032867fc3e15e1a4e73943dfb7f2070c",
+      "resolvedUrl": "chrome://net-internals/#hsts",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-internals-sockets",
+      "status": "captured",
+      "image": "bddda1aa6952310b84f4b18cacb93ee7d1f11dbfdd745a591cce12881d9ecf9f",
+      "resolvedUrl": "chrome://net-internals/#sockets",
+      "debugEnabled": false
+    },
+    {
+      "page": "network-errors",
+      "status": "captured",
+      "image": "b8788a88a4537d98193195b27c08df2d70dcd05677800749fe17ff6dbf8b7208",
+      "resolvedUrl": "chrome://network-errors/",
+      "debugEnabled": true
+    },
+    {
+      "page": "newtab",
+      "status": "captured",
+      "image": "47a7b94fc241ef3b31e0b7a3ff6c884b078caf82a7cc3bd99b65c2a4a817adf4",
+      "resolvedUrl": "chrome://new-tab-page/",
+      "debugEnabled": false
+    },
+    {
+      "page": "notebooks-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "ntp-tiles-internals",
+      "status": "captured",
+      "image": "41e71fee79fbcda3868a42e1e9ee9ce69569eea29275c54648113e9255c77f91",
+      "resolvedUrl": "chrome://ntp-tiles-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "omnibox",
+      "status": "captured",
+      "image": "ef2f769304e566d2a042f2990f72616d90ed09b82c2417c150c34c2a079c690f",
+      "resolvedUrl": "chrome://omnibox/",
+      "debugEnabled": true
+    },
+    {
+      "page": "omnibox-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "on-device-internals",
+      "status": "captured",
+      "image": "295bd96a7dc5af2c32a5823ac125e517ff0ce8156d8928dec00c951f24314c0d",
+      "resolvedUrl": "chrome://on-device-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "on-device-translation-internals",
+      "status": "captured",
+      "image": "94dd32d49ad32b6e8c9614683699af5d0bdfc5ec9291367c3360d613768bdea1",
+      "resolvedUrl": "chrome://on-device-translation-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "optimization-guide-internals",
+      "status": "captured",
+      "image": "c4de36b81948f957f7208c73e900db9cd2baf557ac695cde545d7dc3194b8c09",
+      "resolvedUrl": "chrome://optimization-guide-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "page-action-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "password-manager",
+      "status": "captured",
+      "image": "c289b6514e3bb4495c0f535bbf965f0077843bf6b0275f8958e26818427f0e19",
+      "resolvedUrl": "chrome://password-manager/passwords",
+      "debugEnabled": false
+    },
+    {
+      "page": "password-manager-internals",
+      "status": "captured",
+      "image": "920bf6e26e5b641977a5ff5b6d540287a5e9768c48466a6231d5cb36b7c99971",
+      "resolvedUrl": "chrome://password-manager-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "plugins",
+      "status": "unavailable"
+    },
+    {
+      "page": "policy",
+      "status": "captured",
+      "image": "d83d17faee30914e12860b52ecf7ef519b0f6ddfd859eddefccda052e072858a",
+      "resolvedUrl": "chrome://policy/",
+      "debugEnabled": false
+    },
+    {
+      "page": "predictors",
+      "status": "captured",
+      "image": "b341e6ea2967ef2ee9991fdc9998095fec983095b4b146b0d01078a67d643720",
+      "resolvedUrl": "chrome://predictors/",
+      "debugEnabled": false
+    },
+    {
+      "page": "privacy-sandbox-internals",
+      "status": "captured",
+      "image": "e6d0b30784d769b9a9a79e5d4198aa356896a53b063c22335e6f5eae5f1a4b23",
+      "resolvedUrl": "chrome://privacy-sandbox-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "private-aggregation-internals",
+      "status": "captured",
+      "image": "4d347e3642ca6e8906e80157d1f77d260a30922e14c4d41b5b61dd74f6f1d4d7",
+      "resolvedUrl": "chrome://private-aggregation-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "private-ai-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "process-internals",
+      "status": "captured",
+      "image": "9b17048c41906a67a7588480fd0f02de6d96ae208b33d348f801adfa4dc226aa",
+      "resolvedUrl": "chrome://process-internals/#general",
+      "debugEnabled": false
+    },
+    {
+      "page": "profile-internals",
+      "status": "captured",
+      "image": "92ef384106c6db8d51b3d2600341fb56d1f27414f1ce030f74c85a4ca14b5c52",
+      "resolvedUrl": "chrome://profile-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "quota-internals",
+      "status": "captured",
+      "image": "cf289de9881e26b5388e2fa8b38921c481c9a11a9931e815c261f5edc9e68e9c",
+      "resolvedUrl": "chrome://quota-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "regional-capabilities-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "safe-browsing",
+      "status": "captured",
+      "image": "2ec10b5549faf0bbb8c1c8ba37cc9db704bd46a01c08ce586920f73928f4a4c2",
+      "resolvedUrl": "chrome://safe-browsing/",
+      "debugEnabled": true
+    },
+    {
+      "page": "sandbox",
+      "status": "unlisted"
+    },
+    {
+      "page": "segmentation-internals",
+      "status": "captured",
+      "image": "7e8c1d2ca755a4d67aff85b65fcd869d1b9cee425e72f49c4c574f10f30a1704",
+      "resolvedUrl": "chrome://segmentation-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "serviceworker-internals",
+      "status": "captured",
+      "image": "fac13f75211f4838f6d1abe163388cd96d0ff7cf0c1297da1a8910f93ca8ee54",
+      "resolvedUrl": "chrome://serviceworker-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings",
+      "status": "captured",
+      "image": "02b992ce27ec1a0812e228ebc2626c925d2f71644675d6deaa7638193e4c4e87",
+      "resolvedUrl": "chrome://settings/",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-accessibility",
+      "status": "captured",
+      "image": "6636adf14345266707ddfcd3b38c8c54f6124cec06f54d42d2ea75606f9b1e31",
+      "resolvedUrl": "chrome://settings/accessibility",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-appearance",
+      "status": "captured",
+      "image": "4e23fc6adff7d366e71ee55f8e14c31dee025ea5f3aaa9c1607f6f951f6228fd",
+      "resolvedUrl": "chrome://settings/appearance",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-clearbrowserdata",
+      "status": "captured",
+      "image": "51cf259527e67858be11428fdd4526a29d371ab42925c904e4c512da3a38cdf1",
+      "resolvedUrl": "chrome://settings/clearBrowserData",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-content",
+      "status": "captured",
+      "image": "f002da4b068f23ece871a6d4d4e50ff0580c57443b2a93f7c803d679909ada3f",
+      "resolvedUrl": "chrome://settings/content",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-content-all",
+      "status": "captured",
+      "image": "c4c9bf870b4c310243df11e52adfdc13312981b6c6afe33befd9ccc33add5449",
+      "resolvedUrl": "chrome://settings/content/all",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-content-camera",
+      "status": "captured",
+      "image": "11d4bd96150bd0edb2f63ff62d2980fc152580edba4fe2dbd8aa241d5bc9a7af",
+      "resolvedUrl": "chrome://settings/content/camera",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-content-cookies",
+      "status": "captured",
+      "image": "02b992ce27ec1a0812e228ebc2626c925d2f71644675d6deaa7638193e4c4e87",
+      "resolvedUrl": "chrome://settings/",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-content-microphone",
+      "status": "captured",
+      "image": "77bec26c7658d0df39652aa5cd1bd1829bf7b1ccd2d74fd6208a9c4e0d4db7ed",
+      "resolvedUrl": "chrome://settings/content/microphone",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-content-notifications",
+      "status": "captured",
+      "image": "6f4bedbbaef75fb66975f222c3b19fb4e2cc813626988bae158c08f86eba361e",
+      "resolvedUrl": "chrome://settings/content/notifications",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-cookies",
+      "status": "captured",
+      "image": "a5d3174bb6ffba191c84e46735fa168446e46c11a9cc283fa0a5b85b42933f7a",
+      "resolvedUrl": "chrome://settings/cookies",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-downloads",
+      "status": "needs-redaction"
+    },
+    {
+      "page": "settings-help",
+      "status": "captured",
+      "image": "d900669194ce417bd78bbb50f612ab7eb4da2af85f9424f5c9870172f058d280",
+      "resolvedUrl": "chrome://settings/help",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-languages",
+      "status": "captured",
+      "image": "9db29a68ec7594de2a1f1571c79f02de39401c5f365dfa77b05202cedc4e89e5",
+      "resolvedUrl": "chrome://settings/languages",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-performance",
+      "status": "captured",
+      "image": "a09371945309e05689817d3fb3cf46f3b387417fb0fde692213a7375d905ebd9",
+      "resolvedUrl": "chrome://settings/performance",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-privacy",
+      "status": "captured",
+      "image": "b882e63a45cd4fc862f50e0de6ae765db69778ebc6e3453e7090f75dadb5fceb",
+      "resolvedUrl": "chrome://settings/privacy",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-reset",
+      "status": "captured",
+      "image": "91b53bb65581b62499b50b8970b6b8c9cf8cd1694c7b1f42e1c498fb9dd74d2f",
+      "resolvedUrl": "chrome://settings/reset",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-search",
+      "status": "captured",
+      "image": "e688124d540e90aedd1acb3c0149bdd577855034eba650a4942ae9e9acfbbc2c",
+      "resolvedUrl": "chrome://settings/search",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-security",
+      "status": "captured",
+      "image": "720147fb4726ca9473d45acb0e69b0ea334d7009b76677857d1f27019dc34c08",
+      "resolvedUrl": "chrome://settings/security",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings-system",
+      "status": "captured",
+      "image": "066f6f0089213f9a510b52bddc853537236c132bb29dec84d08c25df9588418f",
+      "resolvedUrl": "chrome://settings/system",
+      "debugEnabled": false
+    },
+    {
+      "page": "site-engagement",
+      "status": "captured",
+      "image": "0572ab0217643f101a13fb8d4235604a908efe399a59514ba19101e75f53d5eb",
+      "resolvedUrl": "chrome://site-engagement/",
+      "debugEnabled": false
+    },
+    {
+      "page": "subresource-filter-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "suggest-internals",
+      "status": "captured",
+      "image": "428cce43994c044dbf1ac0aeb38623752182c33f11526d6f3312609feae56252",
+      "resolvedUrl": "chrome://suggest-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "sync-internals",
+      "status": "captured",
+      "image": "56062e21c4454377242b26860ec32e1a096a15f680c6b2b84803e55104f2262c",
+      "resolvedUrl": "chrome://sync-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "system",
+      "status": "captured",
+      "image": "f825d09b7f866ae8dcb34026a3fcbdfa0fbbca11fca1a7d5227827cab3b2daf0",
+      "resolvedUrl": "chrome://system/",
+      "debugEnabled": false
+    },
+    {
+      "page": "tab-strip-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "terms",
+      "status": "captured",
+      "image": "c3a5c15751135bca672f407753f36de287e8b468a85b752c55bd3d818a49c8a5",
+      "resolvedUrl": "chrome://terms/",
+      "debugEnabled": false
+    },
+    {
+      "page": "topics-internals",
+      "status": "captured",
+      "image": "0b9e1e269c4eed6e69d65e7632845f08ae839d3faddccb0370b4367f0d59d34c",
+      "resolvedUrl": "chrome://topics-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "traces",
+      "status": "unlisted"
+    },
+    {
+      "page": "traces-internals",
+      "status": "captured",
+      "image": "e421b5333764fd62379ee974fc977dff3329a227292914da8863bfacb5e38619",
+      "resolvedUrl": "chrome://traces-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "tracing",
+      "status": "capture-error"
+    },
+    {
+      "page": "translate-internals",
+      "status": "captured",
+      "image": "d69c7156f9a1a8367ea65a08d60be290abab5e3ad8de1845a7342ed034242e5b",
+      "resolvedUrl": "chrome://translate-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "ukm",
+      "status": "captured",
+      "image": "60a3035d71c8a198275d042b87b21b468dab86f83fe2752320861de8934f7b15",
+      "resolvedUrl": "chrome://ukm/",
+      "debugEnabled": true
+    },
+    {
+      "page": "unexportable-keys-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "updater",
+      "status": "unlisted"
+    },
+    {
+      "page": "usb-internals",
+      "status": "captured",
+      "image": "e37de54d9b7013b997bcadd5ce0b2615d8e15507327a1f864eda5167db86aa49",
+      "resolvedUrl": "chrome://usb-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "user-actions",
+      "status": "captured",
+      "image": "266af2e44faa2110f1e10d4648b5c2418b9b7cd992bf3bbe99a58a3d04057ac8",
+      "resolvedUrl": "chrome://user-actions/",
+      "debugEnabled": true
+    },
+    {
+      "page": "user-education-internals",
+      "status": "captured",
+      "image": "5ca3d833eb8f4379ec96c98715dcf2c315fce3a2fc8bf5cb33543a2c24a1d0b7",
+      "resolvedUrl": "chrome://user-education-internals/",
+      "debugEnabled": true
+    },
+    {
+      "page": "version",
+      "status": "captured",
+      "image": "ee9286ac8b2dd62ed0e20be53b9733fef2b97d188aa3614b3c98586d078263a7",
+      "resolvedUrl": "chrome://version/",
+      "debugEnabled": false
+    },
+    {
+      "page": "view-http-cache",
+      "status": "unavailable"
+    },
+    {
+      "page": "web-app-internals",
+      "status": "captured",
+      "image": "bb46ec8703e8463decaeaed5ff272c009dd81e0a396a9e5ed697ec6a2d2e9dc8",
+      "resolvedUrl": "chrome://web-app-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "webnn-internals",
+      "status": "unlisted"
+    },
+    {
+      "page": "webrtc-internals",
+      "status": "captured",
+      "image": "3805df0c15745294fb9bf6610f045ca14ffe3f9a202ac5f21152aa75c882b274",
+      "resolvedUrl": "chrome://webrtc-internals/",
+      "debugEnabled": false
+    },
+    {
+      "page": "webrtc-logs",
+      "status": "captured",
+      "image": "25f5b515fa36e51e347f93d4f65b62029a28860ad7735c30fd3dfaffd5c9a40a",
+      "resolvedUrl": "chrome://webrtc-logs/",
+      "debugEnabled": true
+    },
+    {
+      "page": "webui-gallery",
+      "status": "captured",
+      "image": "c0fcb926d1a868d431d8b49c69695e758c8e52f3c2ef4d4c330bfaf22e1c158b",
+      "resolvedUrl": "chrome://webui-gallery/a11y",
+      "debugEnabled": true
+    }
+  ]
+}

@@ -1,12 +1,19 @@
 # Chrome 132
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 133 →](chrome-133.md) · [← Chrome 131](chrome-131.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 133 →](chrome-133.md) · [← Chrome 131](chrome-131.md)
 
 **Evidence** · Exact Chrome for Testing `132.0.6834.83` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-132.0.6834.83-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/132.0.6834.83/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`03d59cf5ecf1d8444838ff9a1e96231304d4ff9c`](https://chromium.googlesource.com/chromium/src/+/03d59cf5ecf1d8444838ff9a1e96231304d4ff9c).
 
 This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 132.0.6834.83](../screenshots/builds/chrome-for-testing-132.0.6834.83-macos-arm64.md).
+
+## Visual changes
+
+- [Site settings brings permission categories higher](../screenshots/visual-changes.md#site-settings-brings-permission-categories-higher)
+- [Discards separates freeze and discard eligibility](../screenshots/visual-changes.md#discards-separates-freeze-and-discard-eligibility)
 
 ## Changes from the previous release
 

@@ -1,10 +1,12 @@
 # Chrome 98
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 99 →](chrome-99.md) · [← Chrome 97](chrome-97.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 99 →](chrome-99.md) · [← Chrome 97](chrome-97.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/98.0.4758.80) · [Source inventory JSON](../../data/source/chrome-98.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 98.0.4758.0](../screenshots/builds/chromium-98.0.4758.0-macos-arm64.md).
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 31
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 32 →](chrome-32.md) · [← Chrome 30](chrome-30.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 32 →](chrome-32.md) · [← Chrome 30](chrome-30.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/31.0.1650.48) · [Source inventory JSON](../../data/source/chrome-31.json).
 

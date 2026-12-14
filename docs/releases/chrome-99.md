@@ -1,10 +1,16 @@
 # Chrome 99
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 100 →](chrome-100.md) · [← Chrome 98](chrome-98.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 100 →](chrome-100.md) · [← Chrome 98](chrome-98.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/99.0.4844.51) · [Source inventory JSON](../../data/source/chrome-99.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 99.0.4844.0](../screenshots/builds/chromium-99.0.4844.0-macos-arm64.md).
+
+## Visual changes
+
+- [Chromium redesigns the Downloads toolbar](../screenshots/visual-changes.md#chromium-redesigns-the-downloads-toolbar)
 
 ## Changes from the previous release
 

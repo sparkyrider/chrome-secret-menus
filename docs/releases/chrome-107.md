@@ -1,10 +1,12 @@
 # Chrome 107
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 108 →](chrome-108.md) · [← Chrome 106](chrome-106.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 108 →](chrome-108.md) · [← Chrome 106](chrome-106.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/107.0.5304.68) · [Source inventory JSON](../../data/source/chrome-107.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+
+[Screenshots from archived Chromium 107.0.5304.0](../screenshots/builds/chromium-107.0.5304.0-macos-arm64.md).
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 69
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 70 →](chrome-70.md) · [← Chrome 68](chrome-68.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 70 →](chrome-70.md) · [← Chrome 68](chrome-68.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/69.0.3497.81) · [Source inventory JSON](../../data/source/chrome-69.json).
 

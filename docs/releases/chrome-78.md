@@ -1,6 +1,6 @@
 # Chrome 78
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 79 →](chrome-79.md) · [← Chrome 77](chrome-77.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 79 →](chrome-79.md) · [← Chrome 77](chrome-77.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/78.0.3904.70) · [Source inventory JSON](../../data/source/chrome-78.json).
 

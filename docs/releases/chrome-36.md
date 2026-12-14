@@ -1,6 +1,6 @@
 # Chrome 36
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 37 →](chrome-37.md) · [← Chrome 35](chrome-35.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 37 →](chrome-37.md) · [← Chrome 35](chrome-35.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/36.0.1985.125) · [Source inventory JSON](../../data/source/chrome-36.json).
 
@@ -125,3 +125,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `36.0.1985.143` | 2014-08-12 | `36.0.1985.125` | [`r287914`](https://crrev.com/287914) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2014/08/stable-channel-update.html) |
 | macOS | `36.0.1985.125` | 2014-07-16 | `35.0.1916.153` | [`r283153`](https://crrev.com/283153) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2014/07/stable-channel-update.html) |
 | Linux | `36.0.1985.125` | 2014-07-16 | `35.0.1916.153` | [`r283153`](https://crrev.com/283153) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2014/07/stable-channel-update.html) |
+| Windows | `36.0.1985.125` | 2014-07-16 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2014/07/stable-channel-update.html) |

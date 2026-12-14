@@ -1,6 +1,6 @@
 # Chrome 46
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 47 →](chrome-47.md) · [← Chrome 45](chrome-45.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 47 →](chrome-47.md) · [← Chrome 45](chrome-45.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/46.0.2490.71) · [Source inventory JSON](../../data/source/chrome-46.json).
 
@@ -146,3 +146,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `46.0.2490.80` | 2015-10-22 | `46.0.2490.71` | [`c6bfd1395b94`](https://chromium.googlesource.com/chromium/src/+/c6bfd1395b9449cb59180d45944a8cb56799bd9c) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2015/10/stable-channel-update_22.html) |
 | macOS | `46.0.2490.71` | 2015-10-13 | `45.0.2454.101` | [`07d51ee3ea74`](https://chromium.googlesource.com/chromium/src/+/07d51ee3ea74c918d7eb65938af89e443bf95a3a) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2015/10/stable-channel-update.html) |
 | Linux | `46.0.2490.71` | 2015-10-13 | `45.0.2454.101` | [`07d51ee3ea74`](https://chromium.googlesource.com/chromium/src/+/07d51ee3ea74c918d7eb65938af89e443bf95a3a) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2015/10/stable-channel-update.html) |
+| Windows | `46.0.2490.71` | 2015-10-13 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2015/10/stable-channel-update.html) |

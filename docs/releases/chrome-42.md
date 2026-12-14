@@ -1,6 +1,6 @@
 # Chrome 42
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 43 →](chrome-43.md) · [← Chrome 41](chrome-41.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 43 →](chrome-43.md) · [← Chrome 41](chrome-41.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/42.0.2311.90) · [Source inventory JSON](../../data/source/chrome-42.json).
 
@@ -139,3 +139,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `42.0.2311.135` | 2015-04-28 | `42.0.2311.90` | — | [Chrome Releases](https://chromereleases.googleblog.com/2015/04/stable-channel-update_28.html) |
 | macOS | `42.0.2311.90` | 2015-04-14 | `41.0.2272.118` | [`5d28207cac88`](https://chromium.googlesource.com/chromium/src/+/5d28207cac889976c94107da36f69ae01ff0223e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html) |
 | Linux | `42.0.2311.90` | 2015-04-14 | `41.0.2272.118` | [`5d28207cac88`](https://chromium.googlesource.com/chromium/src/+/5d28207cac889976c94107da36f69ae01ff0223e) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html) |
+| Windows | `42.0.2311.90` | 2015-04-14 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2015/04/stable-channel-update_14.html) |

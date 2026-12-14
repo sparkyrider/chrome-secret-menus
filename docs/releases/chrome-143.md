@@ -1,12 +1,14 @@
 # Chrome 143
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 144 →](chrome-144.md) · [← Chrome 142](chrome-142.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 144 →](chrome-144.md) · [← Chrome 142](chrome-142.md)
 
 **Evidence** · Exact Chrome for Testing `143.0.7499.40` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-143.0.7499.40-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.40/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`c23ff452476d1b6322d73b9b629420ef119d0388`](https://chromium.googlesource.com/chromium/src/+/c23ff452476d1b6322d73b9b629420ef119d0388).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 143.0.7499.40](../screenshots/builds/chrome-for-testing-143.0.7499.40-macos-arm64.md).
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 5
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 6 →](chrome-6.md) · [← Chrome 4](chrome-4.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 6 →](chrome-6.md) · [← Chrome 4](chrome-4.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/5.0.375.55) · [Source inventory JSON](../../data/source/chrome-5.json).
 
@@ -52,16 +52,22 @@ Compared with [Chrome 4](chrome-4.md). Entries describe what each captured or so
 | --- | --- | --- | --- | --- | --- |
 | macOS | `5.0.375.127` | 2010-08-19 | `5.0.375.126` | [`16e7c539ed2d`](https://chromium.googlesource.com/chromium/src/+/16e7c539ed2d72720e542466df8330e78c4d0df3) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/08/stable-channel-update_19.html) |
 | Linux | `5.0.375.127` | 2010-08-19 | `5.0.375.126` | [`16e7c539ed2d`](https://chromium.googlesource.com/chromium/src/+/16e7c539ed2d72720e542466df8330e78c4d0df3) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/08/stable-channel-update_19.html) |
+| Windows | `5.0.375.127` | 2010-08-19 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/08/stable-channel-update_19.html) |
 | Linux | `5.0.375.126` | 2010-08-11 | `5.0.375.125` | — | — |
 | macOS | `5.0.375.126` | 2010-08-10 | `5.0.375.125` | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/08/stable-channel-update.html) |
+| Windows | `5.0.375.126` | 2010-08-10 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/08/stable-channel-update.html) |
 | macOS | `5.0.375.125` | 2010-07-26 | `5.0.375.99` | [`5f5827805cf9`](https://chromium.googlesource.com/chromium/src/+/5f5827805cf9103e4d38a7224bd2bcd1f604ca8d) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/07/stable-channel-update_26.html) |
 | Linux | `5.0.375.125` | 2010-07-26 | `5.0.375.99` | [`5f5827805cf9`](https://chromium.googlesource.com/chromium/src/+/5f5827805cf9103e4d38a7224bd2bcd1f604ca8d) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/07/stable-channel-update_26.html) |
+| Windows | `5.0.375.125` | 2010-07-26 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/07/stable-channel-update_26.html) |
+| Windows | `5.0.375.99` | 2010-07-02 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/07/stable-channel-update.html) |
 | macOS | `5.0.375.99` | 2010-07-01 | `5.0.375.86` | [`2544c4012ca3`](https://chromium.googlesource.com/chromium/src/+/2544c4012ca37e2672b0fb656838d1fb0d76a6d4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) |
 | Linux | `5.0.375.99` | 2010-07-01 | `5.0.375.86` | [`2544c4012ca3`](https://chromium.googlesource.com/chromium/src/+/2544c4012ca37e2672b0fb656838d1fb0d76a6d4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | macOS | `5.0.375.86` | 2010-06-24 | `5.0.375.70` | [`f0e144159dee`](https://chromium.googlesource.com/chromium/src/+/f0e144159dee995efb9dbaaadf55d530136270e7) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/06/stable-channel-update_24.html) |
 | Linux | `5.0.375.86` | 2010-06-24 | `5.0.375.70` | [`f0e144159dee`](https://chromium.googlesource.com/chromium/src/+/f0e144159dee995efb9dbaaadf55d530136270e7) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/06/stable-channel-update_24.html) |
+| Windows | `5.0.375.86` | 2010-06-24 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/06/stable-channel-update_24.html) |
 | macOS | `5.0.375.70` | 2010-06-08 | `5.0.375.55` | [`dc500d1028c3`](https://chromium.googlesource.com/chromium/src/+/dc500d1028c37e639a84b08e96de0d5ab2e97777) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/06/stable-channel-update.html) |
 | Linux | `5.0.375.70` | 2010-06-08 | `5.0.375.55` | [`dc500d1028c3`](https://chromium.googlesource.com/chromium/src/+/dc500d1028c37e639a84b08e96de0d5ab2e97777) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/06/stable-channel-update.html) |
+| Windows | `5.0.375.70` | 2010-06-08 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/06/stable-channel-update.html) |
 | macOS | `5.0.375.55` | 2010-05-25 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) |
 | Windows | `5.0.375.55` | 2010-05-25 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) |
 | Linux | `5.0.375.55` | 2010-05-25 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) |

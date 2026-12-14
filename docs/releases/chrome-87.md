@@ -1,6 +1,6 @@
 # Chrome 87
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 88 →](chrome-88.md) · [← Chrome 86](chrome-86.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 88 →](chrome-88.md) · [← Chrome 86](chrome-86.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/87.0.4280.66) · [Source inventory JSON](../../data/source/chrome-87.json).
 

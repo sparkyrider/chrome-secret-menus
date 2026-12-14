@@ -1,6 +1,6 @@
 # Chrome 14
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 15 →](chrome-15.md) · [← Chrome 13](chrome-13.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 15 →](chrome-15.md) · [← Chrome 13](chrome-13.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/14.0.835.163) · [Source inventory JSON](../../data/source/chrome-14.json).
 

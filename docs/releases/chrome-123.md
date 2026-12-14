@@ -1,12 +1,14 @@
 # Chrome 123
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 124 →](chrome-124.md) · [← Chrome 122](chrome-122.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 124 →](chrome-124.md) · [← Chrome 122](chrome-122.md)
 
 **Evidence** · Exact Chrome for Testing `123.0.6312.58` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-123.0.6312.58-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/123.0.6312.58/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`6b4b19e9dfbb93aa414dc045bd445287977d8d7a`](https://chromium.googlesource.com/chromium/src/+/6b4b19e9dfbb93aa414dc045bd445287977d8d7a).
 
 This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 123.0.6312.58](../screenshots/builds/chrome-for-testing-123.0.6312.58-macos-arm64.md).
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 13
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 14 →](chrome-14.md) · [← Chrome 12](chrome-12.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 14 →](chrome-14.md) · [← Chrome 12](chrome-12.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/13.0.782.107) · [Source inventory JSON](../../data/source/chrome-13.json).
 

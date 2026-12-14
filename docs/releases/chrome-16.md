@@ -1,6 +1,6 @@
 # Chrome 16
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 17 →](chrome-17.md) · [← Chrome 15](chrome-15.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 17 →](chrome-17.md) · [← Chrome 15](chrome-15.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/16.0.912.63) · [Source inventory JSON](../../data/source/chrome-16.json).
 
@@ -109,3 +109,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Windows | `16.0.912.75` | 2012-01-05 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/01/stable-channel-update.html) |
 | macOS | `16.0.912.63` | 2011-12-13 | `15.0.874.121` | [`95fea742bb76`](https://chromium.googlesource.com/chromium/src/+/95fea742bb7690c548001b571c7c5dd0ae79352d) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) |
 | Linux | `16.0.912.63` | 2011-12-13 | `15.0.874.121` | [`95fea742bb76`](https://chromium.googlesource.com/chromium/src/+/95fea742bb7690c548001b571c7c5dd0ae79352d) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) |
+| Windows | `16.0.912.63` | 2011-12-13 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) |

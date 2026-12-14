@@ -1,6 +1,6 @@
 # Chrome 114
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 115 →](chrome-115.md) · [← Chrome 113](chrome-113.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 115 →](chrome-115.md) · [← Chrome 113](chrome-113.md)
 
 **Evidence** · Exact Chrome for Testing `114.0.5735.90` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-114.0.5735.90-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/114.0.5735.90/mac-arm64/chrome-mac-arm64.zip).
 
@@ -9,6 +9,8 @@
 This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
 
 The test binary reports a different Chromium revision than the desktop Stable feed records for this version. The inventory is tied to the test binary revision above.
+
+[Screenshots from Chrome for Testing 114.0.5735.90](../screenshots/builds/chrome-for-testing-114.0.5735.90-macos-arm64.md).
 
 ## Changes from the previous release
 

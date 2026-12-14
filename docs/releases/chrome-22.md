@@ -1,6 +1,6 @@
 # Chrome 22
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 23 →](chrome-23.md) · [← Chrome 21](chrome-21.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 23 →](chrome-23.md) · [← Chrome 21](chrome-21.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/22.0.1229.79) · [Source inventory JSON](../../data/source/chrome-22.json).
 

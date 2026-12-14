@@ -1,6 +1,6 @@
 # Chrome 9
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 10 →](chrome-10.md) · [← Chrome 8](chrome-8.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 10 →](chrome-10.md) · [← Chrome 8](chrome-8.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/9.0.597.84) · [Source inventory JSON](../../data/source/chrome-9.json).
 

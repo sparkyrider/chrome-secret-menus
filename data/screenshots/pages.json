@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "pages": [
+    {
+      "id": "chrome-urls",
+      "title": "Chrome URL index",
+      "url": "chrome://chrome-urls",
+      "group": "Browser",
+      "height": 450,
+      "readyText": "List of Chrome URLs",
+      "feature": true
+    },
+    {
+      "id": "version",
+      "title": "About Version",
+      "url": "chrome://version",
+      "group": "Browser",
+      "height": 128,
+      "feature": true
+    },
+    {
+      "id": "newtab",
+      "title": "New Tab",
+      "url": "chrome://newtab",
+      "group": "Browser",
+      "feature": true
+    },
+    {
+      "id": "apps",
+      "title": "Apps",
+      "url": "chrome://apps",
+      "group": "Browser"
+    },
+    {
+      "id": "bookmarks",
+      "title": "Bookmark Manager",
+      "url": "chrome://bookmarks",
+      "group": "Browser"
+    },
+    {
+      "id": "history",
+      "title": "History",
+      "url": "chrome://history",
+      "group": "Browser"
+    },
+    {
+      "id": "history-syncedtabs",
+      "title": "History from other devices",
+      "url": "chrome://history/syncedTabs",
+      "group": "Browser"
+    },
+    {
+      "id": "downloads",
+      "title": "Downloads",
+      "url": "chrome://downloads",
+      "group": "Browser"
+    },
+    {
+      "id": "extensions",
+      "title": "Extensions",
+      "url": "chrome://extensions",
+      "group": "Browser"
+    },
+    {
+      "id": "extensions-shortcuts",
+      "title": "Extension keyboard shortcuts",
+      "url": "chrome://extensions/shortcuts",
+      "group": "Browser"
+    },
+    {
+      "id": "components",
+      "title": "Chrome components",
+      "url": "chrome://components",
+      "group": "Browser",
+      "feature": true
+    },
+    {
+      "id": "flags",
+      "title": "Experiments",
+      "url": "chrome://flags",
+      "group": "Browser",
+      "height": 625,
+      "readyText": "Experiments",
+      "feature": true
+    },
+    {
+      "id": "policy",
+      "title": "Enterprise policies",
+      "url": "chrome://policy",
+      "group": "Browser",
+      "height": 270,
+      "feature": true
+    },
+    {
+      "id": "management",
+      "title": "Browser management",
+      "url": "chrome://management",
+      "group": "Browser"
+    },
+    {
+      "id": "credits",
+      "title": "Open-source credits",
+      "url": "chrome://credits",
+      "group": "Browser"
+    },
+    {
+      "id": "terms",
+      "title": "Terms of service",
+      "url": "chrome://terms",
+      "group": "Browser"
+    },
+    {
+      "id": "dino",
+      "title": "Dinosaur page",
+      "url": "chrome://dino",
+      "group": "Browser"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "url": "chrome://settings",
+      "group": "Settings",
+      "feature": true
+    },
+    {
+      "id": "settings-help",
+      "title": "About Chrome settings",
+      "url": "chrome://settings/help",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-appearance",
+      "title": "Appearance",
+      "url": "chrome://settings/appearance",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-security",
+      "title": "Security",
+      "url": "chrome://settings/security",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-privacy",
+      "title": "Privacy and security",
+      "url": "chrome://settings/privacy",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-content",
+      "title": "Site settings",
+      "url": "chrome://settings/content",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-content-all",
+      "title": "Stored site data and permissions",
+      "url": "chrome://settings/content/all",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-content-cookies",
+      "title": "Cookies and site data",
+      "url": "chrome://settings/content/cookies",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-content-camera",
+      "title": "Camera permissions",
+      "url": "chrome://settings/content/camera",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-content-microphone",
+      "title": "Microphone permissions",
+      "url": "chrome://settings/content/microphone",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-content-notifications",
+      "title": "Notification permissions",
+      "url": "chrome://settings/content/notifications",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-cookies",
+      "title": "Third-party cookies",
+      "url": "chrome://settings/cookies",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-performance",
+      "title": "Performance",
+      "url": "chrome://settings/performance",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-system",
+      "title": "System settings",
+      "url": "chrome://settings/system",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-search",
+      "title": "Search engine",
+      "url": "chrome://settings/search",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-downloads",
+      "title": "Download settings",
+      "url": "chrome://settings/downloads",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-reset",
+      "title": "Reset settings",
+      "url": "chrome://settings/reset",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-accessibility",
+      "title": "Accessibility settings",
+      "url": "chrome://settings/accessibility",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-languages",
+      "title": "Language settings",
+      "url": "chrome://settings/languages",
+      "group": "Settings"
+    },
+    {
+      "id": "settings-clearbrowserdata",
+      "title": "Clear browsing data dialog",
+      "url": "chrome://settings/clearBrowserData",
+      "group": "Settings"
+    },
+    {
+      "id": "password-manager",
+      "title": "Password Manager",
+      "url": "chrome://password-manager",
+      "group": "Settings"
+    },
+    {
+      "id": "certificate-manager",
+      "title": "Certificate Manager",
+      "url": "chrome://certificate-manager",
+      "group": "Settings"
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessibility inspection",
+      "url": "chrome://accessibility",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "app-service-internals",
+      "title": "App Service Internals",
+      "url": "chrome://app-service-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "autofill-internals",
+      "title": "Autofill Internals",
+      "url": "chrome://autofill-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "blob-internals",
+      "title": "Blob Internals",
+      "url": "chrome://blob-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "bluetooth-internals",
+      "title": "Bluetooth Internals",
+      "url": "chrome://bluetooth-internals",
+      "group": "Diagnostics",
+      "fixture": "Opening this page initiates Bluetooth discovery. A controlled device fixture is needed."
+    },
+    {
+      "id": "crashes",
+      "title": "Crash reports",
+      "url": "chrome://crashes",
+      "group": "Diagnostics",
+      "height": 148
+    },
+    {
+      "id": "discards",
+      "title": "Tab discards",
+      "url": "chrome://discards",
+      "group": "Diagnostics",
+      "feature": true
+    },
+    {
+      "id": "extensions-internals",
+      "title": "Extension Internals",
+      "url": "chrome://extensions-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "gcm-internals",
+      "title": "Chrome messaging diagnostics",
+      "url": "chrome://gcm-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "gpu",
+      "title": "GPU Internals",
+      "url": "chrome://gpu",
+      "group": "Diagnostics",
+      "height": 345,
+      "readyText": "Graphics Feature Status",
+      "feature": true
+    },
+    {
+      "id": "histograms",
+      "title": "Histograms",
+      "url": "chrome://histograms",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "indexeddb-internals",
+      "title": "IndexedDB Internals",
+      "url": "chrome://indexeddb-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "inspect",
+      "title": "Inspect targets",
+      "url": "chrome://inspect",
+      "group": "Diagnostics",
+      "height": 335
+    },
+    {
+      "id": "internals",
+      "title": "Internals index",
+      "url": "chrome://internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "internals-session-service",
+      "title": "Session service diagnostics",
+      "url": "chrome://internals/session-service",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "iwa-dev",
+      "title": "Isolated Web App Developer Tool",
+      "url": "chrome://iwa-dev",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "media-engagement",
+      "title": "Media engagement",
+      "url": "chrome://media-engagement",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "media-internals",
+      "title": "Media Internals",
+      "url": "chrome://media-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "metrics-internals",
+      "title": "Metrics Internals",
+      "url": "chrome://metrics-internals",
+      "group": "Diagnostics",
+      "height": 325
+    },
+    {
+      "id": "net-export",
+      "title": "NetLog export",
+      "url": "chrome://net-export",
+      "group": "Diagnostics",
+      "feature": true
+    },
+    {
+      "id": "net-internals",
+      "title": "Network Internals",
+      "url": "chrome://net-internals",
+      "group": "Diagnostics",
+      "feature": true
+    },
+    {
+      "id": "net-internals-dns",
+      "title": "DNS tools",
+      "url": "chrome://net-internals/#dns",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "net-internals-hsts",
+      "title": "Domain security policy",
+      "url": "chrome://net-internals/#hsts",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "net-internals-sockets",
+      "title": "Socket pools",
+      "url": "chrome://net-internals/#sockets",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "ntp-tiles-internals",
+      "title": "New Tab tile diagnostics",
+      "url": "chrome://ntp-tiles-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "on-device-translation-internals",
+      "title": "On-device translation diagnostics",
+      "url": "chrome://on-device-translation-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "password-manager-internals",
+      "title": "Password Manager Internals",
+      "url": "chrome://password-manager-internals",
+      "group": "Diagnostics",
+      "height": 325
+    },
+    {
+      "id": "predictors",
+      "title": "Network predictors",
+      "url": "chrome://predictors",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "process-internals",
+      "title": "Process Internals",
+      "url": "chrome://process-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "quota-internals",
+      "title": "Quota Internals",
+      "url": "chrome://quota-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "sandbox",
+      "title": "Sandbox diagnostics",
+      "url": "chrome://sandbox",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "segmentation-internals",
+      "title": "Segmentation Internals",
+      "url": "chrome://segmentation-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "serviceworker-internals",
+      "title": "Service workers",
+      "url": "chrome://serviceworker-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "site-engagement",
+      "title": "Site engagement",
+      "url": "chrome://site-engagement",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "suggest-internals",
+      "title": "Suggest Internals",
+      "url": "chrome://suggest-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "sync-internals",
+      "title": "Sync Internals",
+      "url": "chrome://sync-internals",
+      "group": "Diagnostics",
+      "height": 270
+    },
+    {
+      "id": "system",
+      "title": "System information",
+      "url": "chrome://system",
+      "group": "Diagnostics",
+      "height": 265
+    },
+    {
+      "id": "traces",
+      "title": "Local Traces",
+      "url": "chrome://traces",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "traces-internals",
+      "title": "Local Traces legacy address",
+      "url": "chrome://traces-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "translate-internals",
+      "title": "Translate Internals",
+      "url": "chrome://translate-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "updater",
+      "title": "Chrome Updater",
+      "url": "chrome://updater",
+      "group": "Diagnostics",
+      "height": 245
+    },
+    {
+      "id": "usb-internals",
+      "title": "USB Internals",
+      "url": "chrome://usb-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "web-app-internals",
+      "title": "Web App Internals",
+      "url": "chrome://web-app-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "webnn-internals",
+      "title": "WebNN Internals",
+      "url": "chrome://webnn-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "webrtc-internals",
+      "title": "WebRTC Internals",
+      "url": "chrome://webrtc-internals",
+      "group": "Diagnostics"
+    },
+    {
+      "id": "actor-internals",
+      "title": "Actor Internals",
+      "url": "chrome://actor-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "autofill-ml-internals",
+      "title": "Autofill ML Internals",
+      "url": "chrome://autofill-ml-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "color-pipeline-internals",
+      "title": "Color Pipeline Internals",
+      "url": "chrome://color-pipeline-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "commerce-internals",
+      "title": "Commerce Internals",
+      "url": "chrome://commerce-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "content-annotator-internals",
+      "title": "Content Annotator Internals",
+      "url": "chrome://content-annotator-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "content-settings",
+      "title": "Content Settings rules",
+      "url": "chrome://content-settings",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "context-hub",
+      "title": "Context Hub",
+      "url": "chrome://context-hub",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "contextual-cueing-internals",
+      "title": "Contextual Cueing Internals",
+      "url": "chrome://contextual-cueing-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "critical-actions-internals",
+      "title": "Critical Actions Internals",
+      "url": "chrome://critical-actions-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "data-sharing-internals",
+      "title": "Data Sharing Internals",
+      "url": "chrome://data-sharing-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "download-internals",
+      "title": "Download Internals",
+      "url": "chrome://download-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "family-link-user-internals",
+      "title": "Family Link User Internals",
+      "url": "chrome://family-link-user-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "history-clusters-internals",
+      "title": "History Clusters Internals",
+      "url": "chrome://history-clusters-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "indigo-internals",
+      "title": "Indigo Internals",
+      "url": "chrome://indigo-internals",
+      "group": "Internal debugging",
+      "height": 305
+    },
+    {
+      "id": "infobar-internals",
+      "title": "Infobar Internals",
+      "url": "chrome://infobar-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "interstitials",
+      "title": "Interstitial gallery",
+      "url": "chrome://interstitials",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "location-internals",
+      "title": "Location Internals",
+      "url": "chrome://location-internals",
+      "group": "Internal debugging",
+      "height": 255
+    },
+    {
+      "id": "media-router-internals",
+      "title": "Media Router Internals",
+      "url": "chrome://media-router-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "memory-internals",
+      "title": "Memory Internals",
+      "url": "chrome://memory-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "network-errors",
+      "title": "Network error gallery",
+      "url": "chrome://network-errors",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "notebooks-internals",
+      "title": "Notebooks Internals",
+      "url": "chrome://notebooks-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "omnibox",
+      "title": "Omnibox legacy diagnostic",
+      "url": "chrome://omnibox",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "omnibox-internals",
+      "title": "Omnibox Internals",
+      "url": "chrome://omnibox-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "on-device-internals",
+      "title": "On-device AI Internals",
+      "url": "chrome://on-device-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "optimization-guide-internals",
+      "title": "Optimization Guide Internals",
+      "url": "chrome://optimization-guide-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "page-action-internals",
+      "title": "Page Action Internals",
+      "url": "chrome://page-action-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "private-ai-internals",
+      "title": "Private AI Internals",
+      "url": "chrome://private-ai-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "legion-internals",
+      "title": "Legion Internals",
+      "url": "chrome://legion-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "regional-capabilities-internals",
+      "title": "Regional Capabilities Internals",
+      "url": "chrome://regional-capabilities-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "safe-browsing",
+      "title": "Safe Browsing diagnostics",
+      "url": "chrome://safe-browsing",
+      "group": "Internal debugging",
+      "height": 270
+    },
+    {
+      "id": "subresource-filter-internals",
+      "title": "Subresource Filter Internals",
+      "url": "chrome://subresource-filter-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "tab-strip-internals",
+      "title": "Tab Strip Internals",
+      "url": "chrome://tab-strip-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "tracing",
+      "title": "Trace Viewer",
+      "url": "chrome://tracing",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "ukm",
+      "title": "URL-keyed metrics",
+      "url": "chrome://ukm",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "unexportable-keys-internals",
+      "title": "Unexportable Keys Internals",
+      "url": "chrome://unexportable-keys-internals",
+      "group": "Internal debugging",
+      "height": 260,
+      "fixture": "The diagnostic exited during testing on the Mac host. A compatible test environment is needed."
+    },
+    {
+      "id": "user-actions",
+      "title": "User Action diagnostics",
+      "url": "chrome://user-actions",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "user-education-internals",
+      "title": "User Education Internals",
+      "url": "chrome://user-education-internals",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "webrtc-logs",
+      "title": "WebRTC logs",
+      "url": "chrome://webrtc-logs",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "webui-gallery",
+      "title": "WebUI component gallery",
+      "url": "chrome://webui-gallery",
+      "group": "Internal debugging"
+    },
+    {
+      "id": "about",
+      "title": "About URL alias",
+      "url": "chrome://about",
+      "group": "Historical routes",
+      "feature": true
+    },
+    {
+      "id": "attribution-internals",
+      "title": "Attribution Reporting Internals",
+      "url": "chrome://attribution-internals",
+      "group": "Historical routes"
+    },
+    {
+      "id": "browsing-topics-internals",
+      "title": "Browsing Topics Internals",
+      "url": "chrome://browsing-topics-internals",
+      "group": "Historical routes"
+    },
+    {
+      "id": "dns",
+      "title": "Browser DNS",
+      "url": "chrome://dns",
+      "group": "Historical routes"
+    },
+    {
+      "id": "flash",
+      "title": "Flash Internals",
+      "url": "chrome://flash",
+      "group": "Historical routes",
+      "height": 340
+    },
+    {
+      "id": "memory",
+      "title": "Browser memory",
+      "url": "chrome://memory",
+      "group": "Historical routes"
+    },
+    {
+      "id": "plugins",
+      "title": "Plug-ins",
+      "url": "chrome://plugins",
+      "group": "Historical routes",
+      "height": 350
+    },
+    {
+      "id": "privacy-sandbox-internals",
+      "title": "Privacy Sandbox Internals",
+      "url": "chrome://privacy-sandbox-internals",
+      "group": "Historical routes"
+    },
+    {
+      "id": "private-aggregation-internals",
+      "title": "Private Aggregation Internals",
+      "url": "chrome://private-aggregation-internals",
+      "group": "Historical routes"
+    },
+    {
+      "id": "profile-internals",
+      "title": "Profile Internals",
+      "url": "chrome://profile-internals",
+      "group": "Historical routes",
+      "height": 245
+    },
+    {
+      "id": "topics-internals",
+      "title": "Topics Internals",
+      "url": "chrome://topics-internals",
+      "group": "Historical routes"
+    },
+    {
+      "id": "view-http-cache",
+      "title": "HTTP Cache",
+      "url": "chrome://view-http-cache",
+      "group": "Historical routes"
+    },
+    {
+      "id": "chrome-urls-debug-off",
+      "title": "The internal debugging list with debugging off",
+      "url": "chrome://chrome-urls/#internal-debug-pages",
+      "group": "Browser",
+      "section": "internal-debugging",
+      "debugState": "off",
+      "height": 426,
+      "feature": true
+    },
+    {
+      "id": "chrome-urls-debug-on",
+      "title": "The internal debugging list with debugging on",
+      "url": "chrome://chrome-urls/#internal-debug-pages",
+      "group": "Browser",
+      "section": "internal-debugging",
+      "debugState": "on",
+      "height": 426
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Chrome 81
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 82 →](chrome-82.md) · [← Chrome 80](chrome-80.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 82 →](chrome-82.md) · [← Chrome 80](chrome-80.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/81.0.4044.92) · [Source inventory JSON](../../data/source/chrome-81.json).
 

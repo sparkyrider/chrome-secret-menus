@@ -1,12 +1,18 @@
 # Chrome 138
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 139 →](chrome-139.md) · [← Chrome 137](chrome-137.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 139 →](chrome-139.md) · [← Chrome 137](chrome-137.md)
 
 **Evidence** · Exact Chrome for Testing `138.0.7204.49` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-138.0.7204.49-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.49/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`d2b48fd5f7813ed477a2d68fa232b8178fa4fb1e`](https://chromium.googlesource.com/chromium/src/+/d2b48fd5f7813ed477a2d68fa232b8178fa4fb1e).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 138.0.7204.49](../screenshots/builds/chrome-for-testing-138.0.7204.49-macos-arm64.md).
+
+## Visual changes
+
+- [The GPU report lists TreesInViz](../screenshots/visual-changes.md#the-gpu-report-lists-treesinviz)
 
 ## Changes from the previous release
 

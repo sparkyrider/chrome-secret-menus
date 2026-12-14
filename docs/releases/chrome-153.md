@@ -1,12 +1,18 @@
 # Chrome 153
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 154 →](chrome-154.md) · [← Chrome 152](chrome-152.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 154 →](chrome-154.md) · [← Chrome 152](chrome-152.md)
 
 **Evidence** · Exact Chrome for Testing `153.0.8010.36` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-153.0.8010.36-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/153.0.8010.36/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`507c6ee3e2f3b2ca0e660547e5b9ea4820c67f4c`](https://chromium.googlesource.com/chromium/src/+/507c6ee3e2f3b2ca0e660547e5b9ea4820c67f4c).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 153.0.8010.36](../screenshots/builds/chrome-for-testing-153.0.8010.36-macos-arm64.md).
+
+## Visual changes
+
+- [Content Settings appears in the debugging index](../screenshots/visual-changes.md#content-settings-appears-in-the-debugging-index)
 
 ## Changes from the previous release
 

@@ -1,6 +1,6 @@
 # Chrome 89
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 90 →](chrome-90.md) · [← Chrome 88](chrome-88.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 90 →](chrome-90.md) · [← Chrome 88](chrome-88.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/89.0.4389.72) · [Source inventory JSON](../../data/source/chrome-89.json).
 

@@ -1,6 +1,6 @@
 # Chrome 11
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 12 →](chrome-12.md) · [← Chrome 10](chrome-10.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 12 →](chrome-12.md) · [← Chrome 10](chrome-10.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/11.0.696.57) · [Source inventory JSON](../../data/source/chrome-11.json).
 
@@ -69,3 +69,4 @@ Compared with [Chrome 10](chrome-10.md). Entries describe what each captured or 
 | Windows | `11.0.696.60` | 2011-04-28 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2011/04/beta-and-stable-channel-update.html) |
 | macOS | `11.0.696.57` | 2011-04-27 | `10.0.648.205` | [`18f144687d61`](https://chromium.googlesource.com/chromium/src/+/18f144687d6136e150f237c149f2e9d2d065be94) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html) |
 | Linux | `11.0.696.57` | 2011-04-27 | `10.0.648.205` | [`18f144687d61`](https://chromium.googlesource.com/chromium/src/+/18f144687d6136e150f237c149f2e9d2d065be94) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html) |
+| Windows | `11.0.696.57` | 2011-04-27 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2011/04/chrome-stable-update.html) |

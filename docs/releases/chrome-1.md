@@ -1,6 +1,6 @@
 # Chrome 1
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 2 →](chrome-2.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 2 →](chrome-2.md)
 
 **Evidence** · Contemporary source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/94558e636ae78dfaaa996fe5b02416aad67992ca) · [Source inventory JSON](../../data/source/chrome-1.json).
 
@@ -38,4 +38,11 @@ This is the first Stable milestone in the archive.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |
+| Windows | `1.0.154.65` | 2009-05-07 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/05/stable-update-bug-fix.html) |
+| Windows | `1.0.154.64` | 2009-05-05 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/05/stable-update-security-fix.html) |
+| Windows | `1.0.154.59` | 2009-04-23 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/04/stable-update-security-fix.html) |
+| Windows | `1.0.154.53` | 2009-03-23 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/03/stable-update-fix-default-browser-on.html) |
+| Windows | `1.0.154.48` | 2009-02-03 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/02/stable-and-beta-update-incognito-mode.html) |
+| Windows | `1.0.154.46` | 2009-01-28 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/01/stable-beta-update-yahoo-mail-and.html) |
+| Windows | `1.0.154.43` | 2009-01-09 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2009/01/stable-beta-update-new-gears.html) |
 | Windows | `1.0.154.36` | 2008-12-11 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2008/12/stable-release-google-chrome-is-out-of.html) |

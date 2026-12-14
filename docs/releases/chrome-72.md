@@ -1,6 +1,6 @@
 # Chrome 72
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 73 →](chrome-73.md) · [← Chrome 71](chrome-71.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 73 →](chrome-73.md) · [← Chrome 71](chrome-71.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/72.0.3626.81) · [Source inventory JSON](../../data/source/chrome-72.json).
 

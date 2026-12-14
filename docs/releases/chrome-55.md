@@ -1,6 +1,6 @@
 # Chrome 55
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 56 →](chrome-56.md) · [← Chrome 54](chrome-54.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 56 →](chrome-56.md) · [← Chrome 54](chrome-54.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/55.0.2883.75) · [Source inventory JSON](../../data/source/chrome-55.json).
 

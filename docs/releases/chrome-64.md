@@ -1,6 +1,6 @@
 # Chrome 64
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 65 →](chrome-65.md) · [← Chrome 63](chrome-63.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 65 →](chrome-65.md) · [← Chrome 63](chrome-63.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/64.0.3282.119) · [Source inventory JSON](../../data/source/chrome-64.json).
 

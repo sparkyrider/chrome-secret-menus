@@ -1,12 +1,18 @@
 # Chrome 152
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 153 →](chrome-153.md) · [← Chrome 151](chrome-151.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 153 →](chrome-153.md) · [← Chrome 151](chrome-151.md)
 
 **Evidence** · Exact Chrome for Testing `152.0.7977.64` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-152.0.7977.64-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/152.0.7977.64/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`506c834ecceaa943c5f41e6cfe7f68acb5c45346`](https://chromium.googlesource.com/chromium/src/+/506c834ecceaa943c5f41e6cfe7f68acb5c45346).
 
 The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 152.0.7977.64](../screenshots/builds/chrome-for-testing-152.0.7977.64-macos-arm64.md).
+
+## Visual changes
+
+- [NetLog export offers NDJSON](../screenshots/visual-changes.md#netlog-export-offers-ndjson)
 
 ## Changes from the previous release
 

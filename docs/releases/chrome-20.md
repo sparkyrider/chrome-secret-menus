@@ -1,6 +1,6 @@
 # Chrome 20
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 21 →](chrome-21.md) · [← Chrome 19](chrome-19.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 21 →](chrome-21.md) · [← Chrome 19](chrome-19.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/20.0.1132.43) · [Source inventory JSON](../../data/source/chrome-20.json).
 
@@ -111,3 +111,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `20.0.1132.47` | 2012-06-28 | `20.0.1132.43` | [`42f8b112d1e2`](https://chromium.googlesource.com/chromium/src/+/42f8b112d1e2b20bf497d5c041f9c8d0633d67d4) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/06/beta-and-stable-channel-update.html) |
 | macOS | `20.0.1132.43` | 2012-06-26 | `19.0.1084.54` | [`21e71e400d29`](https://chromium.googlesource.com/chromium/src/+/21e71e400d29c74a7d41bc3d7bf3b1d8be004401) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html) |
 | Linux | `20.0.1132.43` | 2012-06-26 | `19.0.1084.56` | [`21e71e400d29`](https://chromium.googlesource.com/chromium/src/+/21e71e400d29c74a7d41bc3d7bf3b1d8be004401) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html) |
+| Windows | `20.0.1132.43` | 2012-06-26 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html) |

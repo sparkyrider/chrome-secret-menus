@@ -1,6 +1,6 @@
 # Chrome 25
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 26 →](chrome-26.md) · [← Chrome 24](chrome-24.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 26 →](chrome-26.md) · [← Chrome 24](chrome-24.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/25.0.1364.97) · [Source inventory JSON](../../data/source/chrome-25.json).
 
@@ -119,3 +119,4 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | macOS | `25.0.1364.152` | 2013-03-01 | `25.0.1364.99` | [`d5390dedfaf1`](https://chromium.googlesource.com/chromium/src/+/d5390dedfaf1128030266e96cb267300a76aded0) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/03/stable-channel-update.html) |
 | macOS | `25.0.1364.99` | 2013-02-21 | `24.0.1312.57` | [`9ca669a83526`](https://chromium.googlesource.com/chromium/src/+/9ca669a83526c914aca5f0e9fd75a10004f09043) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html) |
 | Linux | `25.0.1364.97` | 2013-02-21 | `24.0.1312.70` | [`6a6730a60c8b`](https://chromium.googlesource.com/chromium/src/+/6a6730a60c8b1689850a8666005faa593dbaee86) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html) |
+| Windows | `25.0.1364.97` | 2013-02-21 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2013/02/stable-channel-update_21.html) |

@@ -1,6 +1,6 @@
 # Chrome internal menu history
 
-[Release archive](README.md) · [URL history](urls/README.md) · [Current guide](../README.md)
+[Release archive](README.md) · [URL history](urls/README.md) · [Visual changes](screenshots/visual-changes.md) · [Current guide](../README.md)
 
 ## The About handler and the URL index
 
@@ -23,12 +23,16 @@
 
 - The source lists `about:net-internals` in Chrome 6 and
   `chrome://net-internals` in Chrome 14. The source includes
-  `chrome://net-export` by Chrome 26. Chromium removed the built-in NetLog
-  Events viewer in 2018. The current `chrome://net-export` page saves
-  captures for analysis, and `chrome://net-internals` retains tools such as
-  DNS and domain security policy inspection.
+  `chrome://net-export` by Chrome 26. The Chrome 70 source includes the
+  built-in NetLog Events viewer. Chrome 71's Events panel directs readers
+  to `chrome://net-export` for capture and the external viewer for
+  analysis. `chrome://net-internals` retains tools such as DNS and domain
+  security policy inspection.
+  [Events viewer screenshots](screenshots/visual-changes.md#network-internals-moves-event-viewing-to-a-separate-tool),
   [Chrome 26](releases/chrome-26.md#chrome-url-index-hosts),
-  [Chromium NetLog design and history](https://chromium.googlesource.com/website/+/0d561e32d81e2df56b93145dfa9e9f4ec16fa756/site/developers/design-documents/network-stack/netlog/index.md).
+  [Chrome 70 Events panel source](https://chromium.googlesource.com/chromium/src/+/refs/tags/70.0.3538.67/chrome/browser/resources/net_internals/events_view.html),
+  [Chrome 71 Events panel source](https://chromium.googlesource.com/chromium/src/+/refs/tags/71.0.3578.80/chrome/browser/resources/net_internals/events_view.html),
+  [Viewer removal commit](https://chromium.googlesource.com/chromium/src/+/6d4874c7df2f10eec4c4dbe7d65ec6416b3eb14d).
 - `chrome://plugins` appears in the Chrome 56 source list under a desktop
   build condition and leaves the list in Chrome 57.
   [Chrome 57 comparison](releases/chrome-57.md#changes-from-the-previous-release),
@@ -45,3 +49,4 @@
 | `chrome://chrome-finds-internals` left the macOS index. Chrome 158 source still registers it under an Android build guard. | [Chrome 154 → 155](releases/chrome-155.md#changes-from-the-previous-release) | [Android registration](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#353) |
 | The Omnibox diagnostic was renamed to `chrome://omnibox-internals`. The older address redirects to it. | [Chrome 156 → 157](releases/chrome-157.md#changes-from-the-previous-release) | [Rename and redirect](https://chromium.googlesource.com/chromium/src/+/dc45e295ff43587775c85e7183c509f47e662bfc) |
 | The Isolated Web App developer tool went from disabled to enabled in the macOS capture. App installation and updates still require IWA developer mode. | [Chrome 156 → 157](releases/chrome-157.md#changes-from-the-previous-release) | [Chrome 157 tool documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/157.0.8103.38/chrome/browser/ui/webui/iwa_dev/README.md) |
+| The regular list still had 127 entries. `chrome://craft` appeared disabled and `chrome://sync-confirmation` left the list. | [Chrome 158 → 159](releases/chrome-159.md#changes-from-the-previous-release) · [Screenshots](screenshots/visual-changes.md#craft-appears-in-the-url-index) | [Craft registration](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/chrome_web_ui_configs.cc#377) · [Previous sync dialog](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#413) |

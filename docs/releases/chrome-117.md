@@ -1,12 +1,18 @@
 # Chrome 117
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 118 →](chrome-118.md) · [← Chrome 116](chrome-116.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 118 →](chrome-118.md) · [← Chrome 116](chrome-116.md)
 
 **Evidence** · Exact Chrome for Testing `117.0.5938.62` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-117.0.5938.62-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/117.0.5938.62/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`25a7172909a4cba7355365cf424d7d7eb35231f4`](https://chromium.googlesource.com/chromium/src/+/25a7172909a4cba7355365cf424d7d7eb35231f4).
 
 This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+
+[Screenshots from Chrome for Testing 117.0.5938.62](../screenshots/builds/chrome-for-testing-117.0.5938.62-macos-arm64.md).
+
+## Visual changes
+
+- [Network Internals adds Shared Dictionaries](../screenshots/visual-changes.md#network-internals-adds-shared-dictionaries)
 
 ## Changes from the previous release
 

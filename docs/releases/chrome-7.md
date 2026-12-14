@@ -1,6 +1,6 @@
 # Chrome 7
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 8 →](chrome-8.md) · [← Chrome 6](chrome-6.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 8 →](chrome-8.md) · [← Chrome 6](chrome-6.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/7.0.517.41) · [Source inventory JSON](../../data/source/chrome-7.json).
 
@@ -61,3 +61,4 @@ Compared with [Chrome 6](chrome-6.md). Entries describe what each captured or so
 | Linux | `7.0.517.44` | 2010-11-04 | `7.0.517.41` | [`1bd39b764e2f`](https://chromium.googlesource.com/chromium/src/+/1bd39b764e2ff2c2e8a3c01f12c31dcadba28311) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/11/stable-channel-update.html) |
 | macOS | `7.0.517.41` | 2010-10-19 | `6.0.472.63` | [`9a9057fe6ac2`](https://chromium.googlesource.com/chromium/src/+/9a9057fe6ac20056ff27d6dc5611c1483fae02f7) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/10/stable-channel-update.html) |
 | Linux | `7.0.517.41` | 2010-10-19 | `6.0.472.63` | [`9a9057fe6ac2`](https://chromium.googlesource.com/chromium/src/+/9a9057fe6ac20056ff27d6dc5611c1483fae02f7) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2010/10/stable-channel-update.html) |
+| Windows | `7.0.517.41` | 2010-10-19 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2010/10/stable-channel-update.html) |

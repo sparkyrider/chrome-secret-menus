@@ -1,6 +1,6 @@
 # Chrome 29
 
-[Release archive](../README.md) · [URL history](../urls/README.md) · [Chrome 30 →](chrome-30.md) · [← Chrome 28](chrome-28.md)
+[Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 30 →](chrome-30.md) · [← Chrome 28](chrome-28.md)
 
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/29.0.1547.57) · [Source inventory JSON](../../data/source/chrome-29.json).
 
@@ -118,7 +118,9 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | Linux | `29.0.1547.65` | 2013-09-03 | `29.0.1547.62` | [`r220622`](https://crrev.com/220622) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | Linux | `29.0.1547.62` | 2013-09-03 | `29.0.1547.57` | [`r219432`](https://crrev.com/219432) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | macOS | `29.0.1547.65` | 2013-09-02 | `29.0.1547.62` | [`r220622`](https://crrev.com/220622) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/09/stable-channel-update.html) |
+| Windows | `29.0.1547.66` | 2013-09-02 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2013/09/stable-channel-update.html) |
 | macOS | `29.0.1547.62` | 2013-08-28 | `29.0.1547.57` | [`r219432`](https://crrev.com/219432) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/08/stable-channel-update_28.html) |
 | Windows | `29.0.1547.62` | 2013-08-28 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2013/08/stable-channel-update_28.html) |
 | Linux | `29.0.1547.57` | 2013-08-21 | `28.0.1500.95` | [`r217859`](https://crrev.com/217859) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Linux&num=1000) |
 | macOS | `29.0.1547.57` | 2013-08-20 | `28.0.1500.95` | [`r217859`](https://crrev.com/217859) | [Chromium Dash](https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Mac&num=1000) · [Chrome Releases](https://chromereleases.googleblog.com/2013/08/stable-channel-update.html) |
+| Windows | `29.0.1547.57` | 2013-08-20 | — | — | [Chrome Releases](https://chromereleases.googleblog.com/2013/08/stable-channel-update.html) |

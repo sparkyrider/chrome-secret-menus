@@ -113,6 +113,27 @@ if (archive.schemaVersion !== 1 || oldest !== 1 || all.length !== newest ||
   throw new Error('The release catalog must account for each milestone in newest-first order');
 }
 
+const screenshotDirectory = 'data/screenshots';
+const screenshotFiles = await readdir(join(root, screenshotDirectory)).catch(error => {
+  if (error.code === 'ENOENT') return [];
+  throw error;
+});
+const screenshots = new Map();
+for (const name of screenshotFiles.filter(name => /^(chrome-for-testing|chromium)-.+\.json$/.test(name))) {
+  const capture = await readJson(`${screenshotDirectory}/${name}`);
+  if (!screenshots.has(capture.milestone)) screenshots.set(capture.milestone, []);
+  screenshots.get(capture.milestone).push(capture);
+}
+const visualChanges = new Map();
+if (screenshotFiles.includes('changes.json')) {
+  const {changes} = await readJson(`${screenshotDirectory}/changes.json`);
+  for (const change of changes) {
+    const milestone = Number(change.after.build.match(/-(\d+)\./)?.[1]);
+    if (!visualChanges.has(milestone)) visualChanges.set(milestone, []);
+    visualChanges.get(milestone).push(change);
+  }
+}
+
 const snapshots = new Map();
 const sourceFiles = new Set(await readdir(join(root, 'data/source')));
 for (const file of (await readdir(join(root, 'data'))).filter(name => name.endsWith('.json'))) {
@@ -301,7 +322,7 @@ const overview = [
   '',
   `Desktop milestones through Chrome ${newest}, researched ${archive.researchedOn}. The indexed build anchors each URL inventory. Release pages also list the Windows, macOS, and Linux build records available for that milestone.`,
   '',
-  `[Current guide](../README.md) · [URL history](urls/README.md) · [Menu history highlights](menu-history.md) · [How to read the evidence](#how-to-read-the-evidence) · [Release catalog JSON](../data/releases/desktop-stable.json)`,
+  `[Current guide](../README.md) · [URL history](urls/README.md) · [Menu history highlights](menu-history.md) · [Visual changes](screenshots/visual-changes.md) · [Screenshot coverage](screenshots/coverage.md) · [How to read the evidence](#how-to-read-the-evidence) · [Release catalog JSON](../data/releases/desktop-stable.json)`,
   '',
   '## How to read the evidence',
   '',
@@ -317,8 +338,12 @@ const evidenceCounts = new Map();
 for (const {kind} of evidence.values()) {
   evidenceCounts.set(kind, (evidenceCounts.get(kind) ?? 0) + 1);
 }
+const records = all.flatMap(release => release.builds ?? []);
+const versionCount = new Set(records.map(record => record.version)).size;
 overview.push(
-  `**Coverage** · ${evidence.size} shipped milestones, ${evidenceCounts.get('Runtime capture') ?? 0} runtime inventories, ${evidenceCounts.get('Release source') ?? 0} release-source inventories, and ${evidenceCounts.get('Contemporary source') ?? 0} contemporary-source inventory. The catalog contains ${all.reduce((total, {builds}) => total + (builds?.length ?? 0), 0).toLocaleString('en-US')} desktop build records.`,
+  `**Coverage** · ${evidence.size} shipped milestones, ${evidenceCounts.get('Runtime capture') ?? 0} runtime inventories, ${evidenceCounts.get('Release source') ?? 0} release-source inventories, and ${evidenceCounts.get('Contemporary source') ?? 0} contemporary-source inventory.`,
+  '',
+  `The catalog contains **${versionCount.toLocaleString('en-US')} distinct version numbers** across ${records.length.toLocaleString('en-US')} platform records. A version can appear once for each operating system. Only the indexed build anchors the menu comparison. Historical patch records are incomplete, especially for the earliest Windows releases.`,
   '',
 );
 
@@ -347,6 +372,7 @@ for (const release of all) {
   const nav = [
     link('Release archive', '../README.md'),
     link('URL history', '../urls/README.md'),
+    link('Screenshot coverage', '../screenshots/coverage.md'),
     byMilestone.has(milestone + 1) && link(`Chrome ${milestone + 1} →`, page(milestone + 1)),
     byMilestone.has(milestone - 1) && link(`← Chrome ${milestone - 1}`, page(milestone - 1)),
   ].filter(Boolean).join(' · ');
@@ -359,9 +385,20 @@ for (const release of all) {
     );
   } else {
     const selected = evidence.get(milestone);
+    const captures = screenshots.get(milestone) ?? [];
+    const reference = captures.find(capture => capture.version === release.representativeVersion &&
+      capture.family === 'chrome-for-testing') ?? captures[0];
+    const changed = visualChanges.get(milestone) ?? [];
     lines.push(
       ...evidenceSummary(selected), '',
       ...(release.inventoryNote ? [release.inventoryNote, ''] : []),
+      ...(reference ? [
+        link(`Screenshots from ${reference.family === 'chromium' ? 'archived Chromium' : 'Chrome for Testing'} ${reference.version}`,
+          `../screenshots/builds/${reference.id}.md`) + '.',
+        '',
+      ] : []),
+      ...(changed.length ? ['## Visual changes', '', ...changed.map(change =>
+        `- ${link(change.title, `../screenshots/visual-changes.md#${change.id}`)}`), ''] : []),
       '## Changes from the previous release', '',
       ...renderDiff(selected, evidence.get(previousMilestone), previousMilestone), '',
       '## URL inventory', '', ...renderInventory(selected),
@@ -419,7 +456,7 @@ for (const [url, observations] of [...history.entries()].sort(([left], [right]) 
 
 generated.set('docs/urls/README.md', [
   '# Chrome internal URL history', '',
-  `[Release archive](../README.md) · [Current guide](../../README.md) · [Full history JSON](../../data/releases/url-history.json)`, '',
+  `[Release archive](../README.md) · [Current guide](../../README.md) · [Full history JSON](../../data/releases/url-history.json) · [Screenshot timelines](../screenshots/README.md)`, '',
   `The archive contains ${history.size} distinct URLs in its browser captures and pinned source inventories. Each column shows the earliest and latest archive observations and the number of milestones observed when the range spans multiple releases. Gaps can occur. The history JSON preserves contiguous observation ranges by evidence, list and status.`,
   '',
   'Use browser Find to look up a URL. The linked release pages show its inventory group and the closest available comparison.',
