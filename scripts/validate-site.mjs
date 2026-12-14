@@ -90,6 +90,10 @@ for (const file of md) {
     refs.has(repo+'/blob/main/'+file), file + ' missing author or project links');
   if (meta.robots.startsWith('index,')) indexable.push(meta.canonical);
 }
+const homeLinks = new Set(navigation.get(base));
+for (const {milestone} of JSON.parse(read('data/releases/desktop-stable.json')).releases) {
+  assert(homeLinks.has(route(`docs/releases/chrome-${milestone}.md`)), 'Missing home link for Chrome ' + milestone);
+}
 assert.deepEqual(sitemap.sort(),indexable.sort());
 // Search results and sitemap entries are not a substitute for links in static HTML.
 const reachable = new Set([base]);

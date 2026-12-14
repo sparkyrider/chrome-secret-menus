@@ -2,25 +2,25 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 6 →](chrome-6.md) · [← Chrome 4](chrome-4.md)
 
-**Stable announcement** · [May 25, 2010](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) · Indexed build `5.0.375.55`
+**Stable announcement** · [May 25, 2010](https://chromereleases.googleblog.com/2010/05/stable-channel-update.html) · Build used `5.0.375.55`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/5.0.375.55) · [Source inventory JSON](../../data/source/chrome-5.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/5.0.375.55) · [Download URLs (JSON)](../../data/source/chrome-5.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 4](chrome-4.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 4](chrome-4.md).
 
 ### Changes in Historical About handler routes
 
-| URL | Observation | Chrome 4 | This release |
+| URL | Change | Chrome 4 | This release |
 | --- | --- | --- | --- |
-| `about:linux-proxy-config` | Entered this list | — | defined(OS_LINUX) |
-| `about:objects` | Left this list | Always listed | — |
-| `about:os-credits` | Entered this list | — | defined(OS_CHROMEOS) |
-| `about:plugins` | Left this list | Always listed | — |
-| `about:tasks` | Entered this list | — | defined(TRACK_ALL_TASK_OBJECTS) |
+| `about:linux-proxy-config` | Added to list | — | defined(OS_LINUX) |
+| `about:objects` | Removed from list | Always listed | — |
+| `about:os-credits` | Added to list | — | defined(OS_CHROMEOS) |
+| `about:plugins` | Removed from list | Always listed | — |
+| `about:tasks` | Added to list | — | defined(TRACK_ALL_TASK_OBJECTS) |
 
 ## URL inventory
 
@@ -46,7 +46,7 @@ Compared with [Chrome 4](chrome-4.md). Entries describe what each captured or so
 
 ## Desktop Stable builds
 
-**Indexed build** · `5.0.375.55`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `5.0.375.55` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

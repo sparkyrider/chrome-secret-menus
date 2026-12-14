@@ -2,22 +2,22 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 79 →](chrome-79.md) · [← Chrome 77](chrome-77.md)
 
-**Stable announcement** · [October 22, 2019](https://chromereleases.googleblog.com/2019/10/stable-channel-update-for-desktop_22.html) · Indexed build `78.0.3904.70`
+**Stable announcement** · [October 22, 2019](https://chromereleases.googleblog.com/2019/10/stable-channel-update-for-desktop_22.html) · Build used `78.0.3904.70`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/78.0.3904.70) · [Source inventory JSON](../../data/source/chrome-78.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/78.0.3904.70) · [Download URLs (JSON)](../../data/source/chrome-78.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 77](chrome-77.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 77](chrome-77.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 77 | This release |
+| URL | Change | Chrome 77 | This release |
 | --- | --- | --- | --- |
-| `chrome://chrome` | Left this list | !defined(OS_ANDROID) | — |
-| `chrome://os-settings` | Entered this list | — | defined(OS_CHROMEOS) |
+| `chrome://chrome` | Removed from list | !defined(OS_ANDROID) | — |
+| `chrome://os-settings` | Added to list | — | defined(OS_CHROMEOS) |
 
 ## URL inventory
 
@@ -146,7 +146,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `78.0.3904.70`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `78.0.3904.70` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

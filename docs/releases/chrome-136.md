@@ -2,40 +2,40 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 137 →](chrome-137.md) · [← Chrome 135](chrome-135.md)
 
-**Stable announcement** · [May 6, 2025](https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop.html) · Indexed build `136.0.7103.92`
+**Stable announcement** · [May 6, 2025](https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop.html) · Build used `136.0.7103.92`
 
-**Evidence** · Exact Chrome for Testing `136.0.7103.92` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-136.0.7103.92-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/136.0.7103.92/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `136.0.7103.92` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-136.0.7103.92-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/136.0.7103.92/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`cb81a4cc5087a8303a6c8827ee2b80b71d26e334`](https://chromium.googlesource.com/chromium/src/+/cb81a4cc5087a8303a6c8827ee2b80b71d26e334).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 136.0.7103.92](../screenshots/builds/chrome-for-testing-136.0.7103.92-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 135](chrome-135.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 135](chrome-135.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 135 | This release |
+| URL | Change | Chrome 135 | This release |
 | --- | --- | --- | --- |
 | `chrome://glic` | State changed | Disabled | Enabled |
 | `chrome://glic-fre` | State changed | Disabled | Enabled |
-| `chrome://history-side-panel.top-chrome` | Entered this list | — | Enabled |
-| `chrome://history-sync-optin` | Entered this list | — | Disabled |
+| `chrome://history-side-panel.top-chrome` | Added to list | — | Enabled |
+| `chrome://history-sync-optin` | Added to list | — | Disabled |
 
 ### Changes in Internal Debugging Page URLs
 
-| URL | Observation | Chrome 135 | This release |
+| URL | Change | Chrome 135 | This release |
 | --- | --- | --- | --- |
-| `chrome://traces` | Entered this list | — | Configuration enabled |
+| `chrome://traces` | Added to list | — | Configuration enabled |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://app-service-internals` | Enabled |
@@ -148,7 +148,7 @@ Compared with [Chrome 135](chrome-135.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://commerce-internals` | Configuration enabled |
 | `chrome://data-sharing-internals` | Configuration enabled |
@@ -181,7 +181,7 @@ Compared with [Chrome 135](chrome-135.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -204,7 +204,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `136.0.7103.92`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `136.0.7103.92` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

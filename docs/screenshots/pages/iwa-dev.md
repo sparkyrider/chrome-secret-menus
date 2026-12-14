@@ -15,15 +15,17 @@ The Isolated Web App developer page changed how it presents setup. Chrome 159 pu
 
 The Chrome 156 index marks `chrome://iwa-dev` disabled. In Chrome 157 the page opens and lists the two flags needed to use developer tools for Isolated Web Apps.
 
-Earlier evidence in the [Chrome 156 URL inventory](../../releases/chrome-156.md#url-inventory). Screenshot from [`157.0.8103.38`](../builds/chrome-for-testing-157.0.8103.38-macos-arm64.md).
+Compare the [Chrome 156 URL inventory](../../releases/chrome-156.md#url-inventory) with this screenshot from [`157.0.8103.38`](../builds/chrome-for-testing-157.0.8103.38-macos-arm64.md).
 
 ![Isolated Web App Developer Tool in Chrome for Testing 157.0.8103.38](../views/the-isolated-web-app-developer-tool-opens-after.webp)
 
 *Chrome 157. The developer page opens and names the two flags needed to use it.* · [Original capture](../images/80/8075f35956d4bb849ea001844fb6f97c27fdb5a4297e791fac76e57006f7d0f8.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

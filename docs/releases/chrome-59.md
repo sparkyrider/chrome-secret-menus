@@ -2,27 +2,27 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 60 →](chrome-60.md) · [← Chrome 58](chrome-58.md)
 
-**Stable announcement** · [June 5, 2017](https://chromereleases.googleblog.com/2017/06/stable-channel-update-for-desktop.html) · Indexed build `59.0.3071.86`
+**Stable announcement** · [June 5, 2017](https://chromereleases.googleblog.com/2017/06/stable-channel-update-for-desktop.html) · Build used `59.0.3071.86`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/59.0.3071.86) · [Source inventory JSON](../../data/source/chrome-59.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/59.0.3071.86) · [Download URLs (JSON)](../../data/source/chrome-59.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 58](chrome-58.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 58](chrome-58.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 58 | This release |
+| URL | Change | Chrome 58 | This release |
 | --- | --- | --- | --- |
 | `chrome://sandbox` | Build condition changed | defined(OS_POSIX) && !defined(OS_MACOSX) && !defined(OS_ANDROID) | defined(OS_LINUX) \|\| defined(OS_ANDROID) |
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 58 | This release |
+| URL | Change | Chrome 58 | This release |
 | --- | --- | --- | --- |
-| `chrome://inducebrowsercrashforrealz` | Entered this list | — | Always listed |
+| `chrome://inducebrowsercrashforrealz` | Added to list | — | Always listed |
 
 ## URL inventory
 
@@ -148,7 +148,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `59.0.3071.86`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `59.0.3071.86` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

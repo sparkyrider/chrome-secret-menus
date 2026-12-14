@@ -13,9 +13,11 @@ Chrome 159 lists `chrome://craft` among the regular URLs. Its own [Craft feature
 | ![Chrome URL index in Chrome for Testing 158.0.8127.36](../views/craft-appears-in-the-url-index-before.webp) | ![Chrome URL index in Chrome for Testing 159.0.8154.59](../views/craft-appears-in-the-url-index-after.webp) |
 | *Chrome 158. The list goes directly from `chrome://contextual-tasks` to `chrome://crashes`.* · [Original capture](../images/05/0556952506657f06e677e175c85e33057740032d78d231f8bf1e0095d5115814.webp) | *Chrome 159. The new `chrome://craft` row is plain text. The feature was disabled in this profile.* · [Original capture](../images/c6/c66786369120b36df8761360901fc008f69239644c28410adabecf4325983068.webp) |
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

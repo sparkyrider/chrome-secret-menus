@@ -2,11 +2,11 @@
 
 [Release archive](../README.md) · [Current guide](../../README.md) · [Full history JSON](../../data/releases/url-history.json) · [Screenshot timelines](../screenshots/README.md)
 
-The archive contains 349 distinct URLs in its browser captures and pinned source inventories. Each column shows the earliest and latest archive observations and the number of milestones observed when the range spans multiple releases. Gaps can occur. The history JSON preserves contiguous observation ranges by evidence, list and status.
+Use **Ctrl+F** or **⌘F** to search 349 addresses. Click a version number to see that release’s URL list and what changed.
 
-Use browser Find to look up a URL. The linked release pages show its inventory group and the closest available comparison.
+M11 means Chrome 11. A range like **M11 → M13 (3)** means we found the address in three versions, starting with Chrome 11 and ending with Chrome 13. Some ranges have gaps. The JSON download lists each uninterrupted run by source, list and status.
 
-| URL | Observed lists | Runtime | Release source | Contemporary source |
+| URL | List | Browser | Chromium source | Chromium (Dec 2008) |
 | --- | --- | --- | --- | --- |
 | `about:about` | About index paths | — | [M11](../releases/chrome-11.md) → [M13](../releases/chrome-13.md) (3) | — |
 | `about:appcache-internals` | About index paths | — | [M6](../releases/chrome-6.md) → [M13](../releases/chrome-13.md) (8) | — |

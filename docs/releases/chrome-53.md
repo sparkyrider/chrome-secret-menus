@@ -2,21 +2,21 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 54 →](chrome-54.md) · [← Chrome 52](chrome-52.md)
 
-**Stable announcement** · [August 31, 2016](https://chromereleases.googleblog.com/2016/08/stable-channel-update-for-desktop_31.html) · Indexed build `53.0.2785.89`
+**Stable announcement** · [August 31, 2016](https://chromereleases.googleblog.com/2016/08/stable-channel-update-for-desktop_31.html) · Build used `53.0.2785.89`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/53.0.2785.89) · [Source inventory JSON](../../data/source/chrome-53.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/53.0.2785.89) · [Download URLs (JSON)](../../data/source/chrome-53.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 52](chrome-52.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 52](chrome-52.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 52 | This release |
+| URL | Change | Chrome 52 | This release |
 | --- | --- | --- | --- |
-| `chrome://offline-internals` | Entered this list | — | defined(OS_ANDROID) |
+| `chrome://offline-internals` | Added to list | — | defined(OS_ANDROID) |
 
 ## URL inventory
 
@@ -130,7 +130,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `53.0.2785.89`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `53.0.2785.89` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

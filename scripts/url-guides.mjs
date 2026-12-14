@@ -100,7 +100,7 @@ export const details = {
   omnibox: {
     title: 'Find the renamed address bar diagnostic',
     answer: 'In Chrome 157 the old address redirects to `chrome://omnibox-internals`. The destination requires the internal debugging switch.',
-    check: 'Compare the [rename and redirect evidence](../menu-history.md#recent-retirements-renames-and-gates) with the earlier screenshot timeline. The old name can still resolve after leaving the index.',
+    check: 'Compare the [renames and redirects](../menu-history.md#recent-retirements-renames-and-gates) with the earlier screenshot timeline. The old name can still resolve after leaving the index.',
     guide: 'chrome-urls', related: ['omnibox-internals', 'chrome-urls'],
   },
   'omnibox-internals': {
@@ -126,7 +126,7 @@ export function detailForView(view) {
 export function renderGuide(host, ranges, changes, labels, latest) {
   const {title, answer, check, related, guide, timeline = host} = details[host];
   const release = n => `[Chrome ${n}](../releases/chrome-${n}.md)`;
-  const evidence = {source: 'Release source', contemporary: 'Same-era source', runtime: 'Browser capture'};
+  const evidence = {source: 'Chromium source', contemporary: 'Chromium (Dec 2008)', runtime: 'Browser test'};
   const current = ranges.filter(r => r.through === latest);
   const observations = current.map(r => `${labels[r.group]} (${r.state ?? evidence[r.evidence]})`);
   const status = observations.length ? observations.join(', ') : 'Absent from this index. Check aliases and redirects.';
@@ -141,8 +141,8 @@ export function renderGuide(host, ranges, changes, labels, latest) {
     ...matches.map(c => `- [${c.title}](../screenshots/visual-changes.md#${c.id})`),
     `- [Screenshot timeline for \`chrome://${timeline}\`](../screenshots/pages/${timeline}.md)`, '',
     '## Where this address appears', '',
-    'Each range covers consecutive observations. Follow a version for its build and source. A registration alone cannot confirm that a page opens. The archive records observations, so the first one may be later than the actual introduction.', '',
-    '| Milestones | Evidence | List | Observed state |', '| --- | --- | --- | --- |',
+    'Select a version to see the build and source. Each row covers consecutive releases that list this address. It may have existed earlier, and some builds list pages that won’t open.', '',
+    '| Versions | Source | List | Status |', '| --- | --- | --- | --- |',
     ...ranges.toReversed().map(r => {
       const span = r.from === r.through ? release(r.from) : `${release(r.from)} – ${release(r.through)}`;
       return `| ${span} | ${evidence[r.evidence]} | ${labels[r.group]} | ${r.state ?? 'Source registration'} |`;

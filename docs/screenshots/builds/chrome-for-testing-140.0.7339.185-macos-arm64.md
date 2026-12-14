@@ -4,9 +4,9 @@
 
 Chrome for Testing · `140.0.7339.185` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/eeea00e459e8b6cd69698eda5b236a0d4cb3234d) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/mac-arm64/chrome-mac-arm64.zip).
 
-The capture used a 960 × 640 viewport on kernel `27.2.0`.
+Viewport 960 × 640 · Kernel `27.2.0`.
 
-This build was captured for the featured page timelines.
+The page timelines use screenshots from this build.
 
 ## All capture results
 

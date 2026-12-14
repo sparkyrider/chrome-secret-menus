@@ -2,26 +2,26 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 103 →](chrome-103.md) · [← Chrome 101](chrome-101.md)
 
-**Stable announcement** · [May 24, 2022](https://chromereleases.googleblog.com/2022/05/stable-channel-update-for-desktop_24.html) · Indexed build `102.0.5005.61`
+**Stable announcement** · [May 24, 2022](https://chromereleases.googleblog.com/2022/05/stable-channel-update-for-desktop_24.html) · Build used `102.0.5005.61`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/102.0.5005.61) · [Source inventory JSON](../../data/source/chrome-102.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/102.0.5005.61) · [Download URLs (JSON)](../../data/source/chrome-102.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 [Screenshots from archived Chromium 102.0.5005.0](../screenshots/builds/chromium-102.0.5005.0-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 101](chrome-101.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 101](chrome-101.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 101 | This release |
+| URL | Change | Chrome 101 | This release |
 | --- | --- | --- | --- |
-| `chrome://history-clusters-internals` | Entered this list | — | BUILDFLAG(BUILD_WITH_ON_DEVICE_CLUSTERING_BACKEND) |
-| `chrome://hps-internals` | Entered this list | — | BUILDFLAG(IS_CHROMEOS_ASH) |
-| `chrome://optimization-guide-internals` | Entered this list | — | Always listed |
-| `chrome://profile-internals` | Entered this list | — | Always listed |
+| `chrome://history-clusters-internals` | Added to list | — | BUILDFLAG(BUILD_WITH_ON_DEVICE_CLUSTERING_BACKEND) |
+| `chrome://hps-internals` | Added to list | — | BUILDFLAG(IS_CHROMEOS_ASH) |
+| `chrome://optimization-guide-internals` | Added to list | — | Always listed |
+| `chrome://profile-internals` | Added to list | — | Always listed |
 
 ## URL inventory
 
@@ -171,7 +171,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `102.0.5005.61`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `102.0.5005.61` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

@@ -2,7 +2,9 @@
 
 `chrome://indexeddb-internals` · [Screenshot gallery](../README.md) · [Milestone coverage](../coverage.md)
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `121.0.6167.85` · Linux x64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/3f98d690ad7e59242ef110144c757b2ac4eef1a2) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/121.0.6167.85/linux64/chrome-linux64.zip).
 
@@ -10,9 +12,11 @@ Chrome for Testing · `121.0.6167.85` · Linux x64 · captured 2026-11-23 · [Ch
 
 *Chrome 121. IndexedDB Internals at `chrome://indexeddb-internals/`.*
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

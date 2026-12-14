@@ -2,44 +2,44 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 151 →](chrome-151.md) · [← Chrome 149](chrome-149.md)
 
-**Stable announcement** · [June 30, 2026](https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html) · Indexed build `150.0.7871.46`
+**Stable announcement** · [June 30, 2026](https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0175352312.html) · Build used `150.0.7871.46`
 
-**Evidence** · Exact Chrome for Testing `150.0.7871.46` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-150.0.7871.46-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.46/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `150.0.7871.46` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-150.0.7871.46-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.46/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`5b586c06e0d27582900f17e2d59c5370d8d6e0bb`](https://chromium.googlesource.com/chromium/src/+/5b586c06e0d27582900f17e2d59c5370d8d6e0bb).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 150.0.7871.46](../screenshots/builds/chrome-for-testing-150.0.7871.46-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 149](chrome-149.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 149](chrome-149.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 149 | This release |
+| URL | Change | Chrome 149 | This release |
 | --- | --- | --- | --- |
 | `chrome-untrusted://drive-picker-host` | State changed | Disabled | Enabled |
-| `chrome://accessibility-annotator-info` | Left this list | Enabled | — |
+| `chrome://accessibility-annotator-info` | Removed from list | Enabled | — |
 | `chrome://drive-picker-host` | State changed | Disabled | Enabled |
-| `chrome://glic-experimental-opt-in` | Entered this list | — | Disabled |
-| `chrome://personal-context-notice` | Entered this list | — | Enabled |
+| `chrome://glic-experimental-opt-in` | Added to list | — | Disabled |
+| `chrome://personal-context-notice` | Added to list | — | Enabled |
 
 ### Changes in Internal Debugging Page URLs
 
-| URL | Observation | Chrome 149 | This release |
+| URL | Change | Chrome 149 | This release |
 | --- | --- | --- | --- |
-| `chrome://accessibility-annotator-internals` | Left this list | Configuration enabled | — |
-| `chrome://context-hub` | Entered this list | — | Configuration enabled |
-| `chrome://multistep-filter-internals` | Entered this list | — | Configuration disabled |
-| `chrome://personal-context-internals` | Entered this list | — | Configuration enabled |
+| `chrome://accessibility-annotator-internals` | Removed from list | Configuration enabled | — |
+| `chrome://context-hub` | Added to list | — | Configuration enabled |
+| `chrome://multistep-filter-internals` | Added to list | — | Configuration disabled |
+| `chrome://personal-context-internals` | Added to list | — | Configuration enabled |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://actor-overlay` | Enabled |
@@ -172,7 +172,7 @@ Compared with [Chrome 149](chrome-149.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://actor-internals` | Configuration enabled |
 | `chrome://autofill-ml-internals` | Configuration enabled |
@@ -218,7 +218,7 @@ Compared with [Chrome 149](chrome-149.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -241,7 +241,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `150.0.7871.46`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `150.0.7871.46` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

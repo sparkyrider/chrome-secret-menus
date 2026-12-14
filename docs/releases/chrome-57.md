@@ -2,31 +2,31 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 58 →](chrome-58.md) · [← Chrome 56](chrome-56.md)
 
-**Stable announcement** · [March 9, 2017](https://chromereleases.googleblog.com/2017/03/stable-channel-update-for-desktop.html) · Indexed build `57.0.2987.98`
+**Stable announcement** · [March 9, 2017](https://chromereleases.googleblog.com/2017/03/stable-channel-update-for-desktop.html) · Build used `57.0.2987.98`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/57.0.2987.98) · [Source inventory JSON](../../data/source/chrome-57.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/57.0.2987.98) · [Download URLs (JSON)](../../data/source/chrome-57.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 56](chrome-56.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 56](chrome-56.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 56 | This release |
+| URL | Change | Chrome 56 | This release |
 | --- | --- | --- | --- |
-| `chrome://about` | Entered this list | — | Always listed |
-| `chrome://ntp-tiles-internals` | Entered this list | — | Always listed |
-| `chrome://plugins` | Left this list | !defined(OS_ANDROID) | — |
-| `chrome://site-engagement` | Entered this list | — | Always listed |
+| `chrome://about` | Added to list | — | Always listed |
+| `chrome://ntp-tiles-internals` | Added to list | — | Always listed |
+| `chrome://plugins` | Removed from list | !defined(OS_ANDROID) | — |
+| `chrome://site-engagement` | Added to list | — | Always listed |
 | `chrome://webrtc-logs` | Build condition changed | defined(ENABLE_WEBRTC) | BUILDFLAG(ENABLE_WEBRTC) |
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 56 | This release |
+| URL | Change | Chrome 56 | This release |
 | --- | --- | --- | --- |
-| `chrome://java-crash` | Entered this list | — | defined(OS_ANDROID) |
+| `chrome://java-crash` | Added to list | — | defined(OS_ANDROID) |
 
 ## URL inventory
 
@@ -149,7 +149,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `57.0.2987.98`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `57.0.2987.98` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

@@ -2,33 +2,33 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 135 →](chrome-135.md) · [← Chrome 133](chrome-133.md)
 
-**Stable announcement** · [March 4, 2025](https://chromereleases.googleblog.com/2025/03/stable-channel-update-for-desktop.html) · Indexed build `134.0.6998.35`
+**Stable announcement** · [March 4, 2025](https://chromereleases.googleblog.com/2025/03/stable-channel-update-for-desktop.html) · Build used `134.0.6998.35`
 
-**Evidence** · Exact Chrome for Testing `134.0.6998.35` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-134.0.6998.35-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/134.0.6998.35/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `134.0.6998.35` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-134.0.6998.35-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/134.0.6998.35/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`ea6ef4c2ac15ae95d2cfd65682da62c093415099`](https://chromium.googlesource.com/chromium/src/+/ea6ef4c2ac15ae95d2cfd65682da62c093415099).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 134.0.6998.35](../screenshots/builds/chrome-for-testing-134.0.6998.35-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 133](chrome-133.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 133](chrome-133.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 133 | This release |
+| URL | Change | Chrome 133 | This release |
 | --- | --- | --- | --- |
-| `chrome://saved-tab-groups-unsupported` | Entered this list | — | Listed |
-| `chrome://signin-reauth` | Left this list | Listed | — |
-| `chrome://signout-confirmation` | Entered this list | — | Listed |
+| `chrome://saved-tab-groups-unsupported` | Added to list | — | Listed |
+| `chrome://signin-reauth` | Removed from list | Listed | — |
+| `chrome://signout-confirmation` | Added to list | — | Listed |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://access-code-cast` | Listed |
@@ -168,7 +168,7 @@ Compared with [Chrome 133](chrome-133.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -191,7 +191,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `134.0.6998.35`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `134.0.6998.35` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

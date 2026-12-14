@@ -10,7 +10,7 @@ Open `chrome://gpu` and start with **Graphics Feature Status**. Read the specifi
 
 | Symptom | Fields to compare |
 | --- | --- |
-| Video playback consumes more CPU than expected | **Video Decode** in Graphics Feature Status. During playback, the relevant player entry in `chrome://media-internals` provides session-specific evidence. |
+| Video playback consumes more CPU than expected | **Video Decode** in Graphics Feature Status. While the video plays, open `chrome://media-internals` and select its player to see which decoder it uses. |
 | A WebGL or WebGPU application fails to initialize | **WebGL**, **WebGL2**, or **WebGPU**, as appropriate. Check **Problems Detected** and the graphics details farther down the page. |
 | Graphics stopped working after a browser or driver update | Compare Chrome version, OS, driver details, and feature status on the same device. Record whether the test runs on the physical GPU or in a VM. |
 

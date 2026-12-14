@@ -20,7 +20,9 @@ The Chromium 98 snapshot shows a blue toolbar with a rectangular search box. The
 | ![Downloads in Chromium 98.0.4758.0](../views/chromium-redesigns-the-downloads-toolbar-before.webp) | ![Downloads in Chromium 99.0.4844.0](../views/chromium-redesigns-the-downloads-toolbar-after.webp) |
 | *Chromium 98. A blue toolbar contains a rectangular search box.* · [Original capture](../images/6f/6fa62757a64379955294bc4e25a75c6dd965cbb9a8d2442b6f9e7984ec8a24ab.webp) | *Chromium 99. A neutral toolbar adds a Chromium icon and a rounded search box.* · [Original capture](../images/0c/0c832f1574987d49a94707530885f762daff023202748d27637ef169bc0ab322.webp) |
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -28,9 +30,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. Downloads at `chrome://downloads/`.*
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

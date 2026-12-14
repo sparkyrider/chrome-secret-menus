@@ -111,9 +111,9 @@ const status = guide.replace(/\s+/g, ' ');
 for (const expected of [
   `Verified ${calendarDate(verifiedOn)} · Chrome ${latest.milestone} Stable`, snapshot,
   `Announced ${calendarDate(latest.announcement.date)}`,
-  `Chrome 1–${latest.milestone}`, `${shipped.length} shipped milestones`,
-  `**${runtime.length} inventories** come from running`,
-  `**${matchedSource.length} inventories** come from matching release source`,
+  `Chrome 1–${latest.milestone}`, `${shipped.length} major versions`,
+  `We ran **${runtime.length} versions**`,
+  `matching Chromium source for **${matchedSource.length} versions**`,
   `**${counts.webui} Chrome URLs** (${counts.webuiEnabled} enabled, ${counts.webuiDisabled} disabled)`,
   `**${counts.internalDebugging} internal debugging entries** (${counts.internalDebuggingConfigEnabled} configuration-enabled, ${counts.internalDebuggingConfigDisabled} disabled)`,
   `**${counts.commands} debug commands**`,

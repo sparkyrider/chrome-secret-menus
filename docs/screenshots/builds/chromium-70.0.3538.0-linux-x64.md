@@ -4,11 +4,11 @@
 
 Chromium · `70.0.3538.0` · Linux x64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/79f7c91a2b2a2932cd447fa6f865cb6662fa8fa6) · [Official binary](https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/587811/chrome-linux.zip).
 
-The capture used a 960 × 626 viewport on kernel `6.1.0-56-cloud-amd64` in an isolated Debian x86-64 VM with an offline browser network namespace.
+Viewport 960 × 626 · Kernel `6.1.0-56-cloud-amd64` in an isolated Debian x86-64 VM with an offline browser network namespace.
 
-This archived Chromium build gives a same-milestone reference. The Chrome release archive indexes `70.0.3538.67`.
+These screenshots show Chromium. The menu list for this Chrome version uses `70.0.3538.67`.
 
-This build was captured for a specific page comparison.
+We ran this build to compare specific pages.
 
 ## All capture results
 

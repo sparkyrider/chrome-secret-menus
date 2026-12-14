@@ -2,13 +2,13 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [← Chrome 158](chrome-158.md)
 
-**Stable announcement** · [December 8, 2026](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) · Indexed build `159.0.8154.59`
+**Stable announcement** · [December 8, 2026](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) · Build used `159.0.8154.59`
 
-**Evidence** · Exact Chrome for Testing `159.0.8154.59` · macOS arm64 · Verified December 14, 2026 · [Snapshot JSON](../../data/chrome-159.0.8154.59-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `159.0.8154.59` · macOS arm64 · Verified December 14, 2026 · [Snapshot JSON](../../data/chrome-159.0.8154.59-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`feb46ee808abee961e9321277b70b55697d3f8ad`](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 159.0.8154.59](../screenshots/builds/chrome-for-testing-159.0.8154.59-macos-arm64.md).
 
@@ -23,20 +23,20 @@ Related guides · [`chrome://chrome-urls`](../urls/chrome-urls.md) · [`chrome:/
 
 ## Changes from the previous release
 
-Compared with [Chrome 158](chrome-158.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 158](chrome-158.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 158 | This release |
+| URL | Change | Chrome 158 | This release |
 | --- | --- | --- | --- |
-| `chrome://craft` | Entered this list | — | Disabled |
-| `chrome://sync-confirmation` | Left this list | Enabled | — |
+| `chrome://craft` | Added to list | — | Disabled |
+| `chrome://sync-confirmation` | Removed from list | Enabled | — |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://actor-overlay` | Enabled |
@@ -168,7 +168,7 @@ Compared with [Chrome 158](chrome-158.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://actor-internals` | Configuration enabled |
 | `chrome://autofill-ml-internals` | Configuration enabled |
@@ -216,7 +216,7 @@ Compared with [Chrome 158](chrome-158.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -255,7 +255,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `159.0.8154.59`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `159.0.8154.59` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

@@ -29,7 +29,9 @@ The Chrome 115 capture adds a Skia Graphite row to Graphics Feature Status. The 
 | ![GPU Internals in Chrome for Testing 114.0.5735.90](../views/the-gpu-report-lists-skia-graphite-before.webp) | ![GPU Internals in Chrome for Testing 115.0.5790.98](../views/the-gpu-report-lists-skia-graphite-after.webp) |
 | *Chrome 114. Graphics Feature Status shows the existing acceleration rows.* · [Original capture](../images/72/7262281272457116856fe18ee88b680aeac114466ecdc566fed9476c94ac9f63.webp) | *Chrome 115. Graphics Feature Status adds Skia Graphite, shown as Disabled on the test machine.* · [Original capture](../images/ce/cebe8d869da3734ed985fc646f38dbcc524d6c942f4bcb4ab75e3c50608e68e6.webp) |
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -37,9 +39,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. Graphics Feature Status reports graphics acceleration, and Download Report to File saves the diagnostic report.* · [Original capture](../images/59/594d695bcaafb6d9d3d790bc9e4feabfd5853ef7148ac4332326ae610e561747.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

@@ -2,25 +2,25 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 130 →](chrome-130.md) · [← Chrome 128](chrome-128.md)
 
-**Stable announcement** · [September 17, 2024](https://chromereleases.googleblog.com/2024/09/stable-channel-update-for-desktop_17.html) · Indexed build `129.0.6668.58`
+**Stable announcement** · [September 17, 2024](https://chromereleases.googleblog.com/2024/09/stable-channel-update-for-desktop_17.html) · Build used `129.0.6668.58`
 
-**Evidence** · Exact Chrome for Testing `129.0.6668.58` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-129.0.6668.58-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/129.0.6668.58/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `129.0.6668.58` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-129.0.6668.58-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/129.0.6668.58/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`81a06fb873a9b386848719cf9f93e59579fb5d4b`](https://chromium.googlesource.com/chromium/src/+/81a06fb873a9b386848719cf9f93e59579fb5d4b).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 129.0.6668.58](../screenshots/builds/chrome-for-testing-129.0.6668.58-macos-arm64.md).
 
 ## Changes from the previous release
 
-Comparable inventories match [Chrome 128](chrome-128.md).
+The URL lists match those in [Chrome 128](chrome-128.md).
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://accessibility` | Listed |
@@ -125,7 +125,7 @@ Comparable inventories match [Chrome 128](chrome-128.md).
 
 ### Subpages under chrome://internals
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://internals/session-service` | Listed |
 
@@ -133,7 +133,7 @@ Comparable inventories match [Chrome 128](chrome-128.md).
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -155,7 +155,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `129.0.6668.58`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `129.0.6668.58` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

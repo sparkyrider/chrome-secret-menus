@@ -29,7 +29,9 @@ The Chromium 70 snapshot shows the built-in Events viewer with a filter and a li
 | ![Network Internals in Chromium 70.0.3538.0](../views/network-internals-moves-event-viewing-to-a-separate-tool-before.webp) | ![Network Internals in Chromium 71.0.3578.0](../views/network-internals-moves-event-viewing-to-a-separate-tool-after.webp) |
 | *Chromium 70. The Events viewer has a search filter and a live table of network events.* · [Original capture](../images/b3/b342f2324c8777d694c940bb1c84e9dc069b38ebdb4aa44a5c695ecdd3278a3b.webp) | *Chromium 71. The Events panel points to NetLog export for capture and an external viewer for analysis.* · [Original capture](../images/e8/e8221b050660a9e5a1364817963d2a4e72e3c2c831ed42d7efc45483efd36025.webp) |
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -37,9 +39,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. The Events panel points to NetLog export and the navigation retains DNS, Sockets, and other network tools.* · [Original capture](../images/ab/ab2592ca75438841b6c628c8e6cf9e04b3c8fc465ca0b84350b44249c62ad630.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

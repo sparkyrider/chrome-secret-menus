@@ -2,13 +2,13 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 126 →](chrome-126.md) · [← Chrome 124](chrome-124.md)
 
-**Stable announcement** · [May 15, 2024](https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html) · Indexed build `125.0.6422.60`
+**Stable announcement** · [May 15, 2024](https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html) · Build used `125.0.6422.60`
 
-**Evidence** · Exact Chrome for Testing `125.0.6422.60` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-125.0.6422.60-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/125.0.6422.60/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `125.0.6422.60` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-125.0.6422.60-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/125.0.6422.60/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`3ac3319bff9f3e139d632e3d195e3d2d43d86e37`](https://chromium.googlesource.com/chromium/src/+/3ac3319bff9f3e139d632e3d195e3d2d43d86e37).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 125.0.6422.60](../screenshots/builds/chrome-for-testing-125.0.6422.60-macos-arm64.md).
 
@@ -20,21 +20,21 @@ Related guides · [`chrome://downloads`](../urls/downloads.md)
 
 ## Changes from the previous release
 
-Compared with [Chrome 124](chrome-124.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 124](chrome-124.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 124 | This release |
+| URL | Change | Chrome 124 | This release |
 | --- | --- | --- | --- |
-| `chrome://data-sharing-internals` | Entered this list | — | Listed |
-| `chrome://feedback` | Entered this list | — | Listed |
-| `chrome://lens-search-bubble` | Entered this list | — | Listed |
+| `chrome://data-sharing-internals` | Added to list | — | Listed |
+| `chrome://feedback` | Added to list | — | Listed |
+| `chrome://lens-search-bubble` | Added to list | — | Listed |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://accessibility` | Listed |
@@ -130,7 +130,7 @@ Compared with [Chrome 124](chrome-124.md). Entries describe what each captured o
 
 ### Subpages under chrome://internals
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://internals/session-service` | Listed |
 
@@ -138,7 +138,7 @@ Compared with [Chrome 124](chrome-124.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -160,7 +160,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `125.0.6422.60`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `125.0.6422.60` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

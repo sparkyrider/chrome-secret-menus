@@ -2,19 +2,19 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 7 →](chrome-7.md) · [← Chrome 5](chrome-5.md)
 
-**Stable announcement** · [September 2, 2010](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) · Indexed build `6.0.472.53`
+**Stable announcement** · [September 2, 2010](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) · Build used `6.0.472.53`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/6.0.472.53) · [Source inventory JSON](../../data/source/chrome-6.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/6.0.472.53) · [Download URLs (JSON)](../../data/source/chrome-6.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 5](chrome-5.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 5](chrome-5.md).
 
-**Historical About handler routes** is absent as a separate section in this inventory.
+**Historical About handler routes** no longer has its own section.
 
-**About index paths** appears as a separate section in this inventory.
+**About index paths** now has its own section.
 
 ## URL inventory
 
@@ -47,7 +47,7 @@ Compared with [Chrome 5](chrome-5.md). Entries describe what each captured or so
 
 ## Desktop Stable builds
 
-**Indexed build** · `6.0.472.53`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `6.0.472.53` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

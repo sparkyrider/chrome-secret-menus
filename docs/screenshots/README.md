@@ -1,12 +1,12 @@
 # Chrome internal page screenshots
 
-[See what changed between builds](visual-changes.md) for reviewed comparisons of controls, layouts, and diagnostic sections.
+[Compare screenshots side by side](visual-changes.md) to see which settings moved, changed or disappeared.
 
 [Screenshot coverage by milestone](coverage.md) · [Coverage by URL](url-coverage.md) · [Visual troubleshooting guides](../guides/README.md) · [Release archive](../README.md) · [Current guide](../../README.md)
 
-The archive has 8,350 observations across 253 browser builds and 125 page views. Each image comes from a real browser with a temporary profile. The build pages record its product, exact version, revision, platform, viewport, and capture date. Some images show only part of the page to exclude local paths and machine-specific values.
+We took 8,350 screenshots of 125 page views across 253 browser builds using temporary profiles. Some images are cropped to hide local paths and device details. Click a build number for the browser, version, revision, platform, window size and date.
 
-Each timeline starts with the newest milestone captured for that page. We feature the indexed build when available. The evidence table lists the other patches and links identical captures together.
+Pick a page to see its latest screenshot and older versions. Where possible, we show the build used for the menu list. Identical screenshots share a row.
 
 ## Browser
 

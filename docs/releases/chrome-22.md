@@ -2,23 +2,23 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 23 →](chrome-23.md) · [← Chrome 21](chrome-21.md)
 
-**Stable announcement** · [September 25, 2012](https://chromereleases.googleblog.com/2012/09/stable-channel-update_25.html) · Indexed build `22.0.1229.79`
+**Stable announcement** · [September 25, 2012](https://chromereleases.googleblog.com/2012/09/stable-channel-update_25.html) · Build used `22.0.1229.79`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/22.0.1229.79) · [Source inventory JSON](../../data/source/chrome-22.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/22.0.1229.79) · [Download URLs (JSON)](../../data/source/chrome-22.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 21](chrome-21.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 21](chrome-21.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 21 | This release |
+| URL | Change | Chrome 21 | This release |
 | --- | --- | --- | --- |
-| `chrome://diagnostics` | Entered this list | — | defined(OS_CHROMEOS) |
-| `chrome://drive-internals` | Entered this list | — | defined(OS_CHROMEOS) |
-| `chrome://histograms` | Left this list | Always listed | — |
+| `chrome://diagnostics` | Added to list | — | defined(OS_CHROMEOS) |
+| `chrome://drive-internals` | Added to list | — | defined(OS_CHROMEOS) |
+| `chrome://histograms` | Removed from list | Always listed | — |
 | `chrome://tasks` | Build condition changed | Always listed | defined(OS_CHROMEOS) |
 
 ## URL inventory
@@ -100,7 +100,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `22.0.1229.79`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `22.0.1229.79` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

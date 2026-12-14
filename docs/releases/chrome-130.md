@@ -2,35 +2,35 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 131 →](chrome-131.md) · [← Chrome 129](chrome-129.md)
 
-**Stable announcement** · [October 15, 2024](https://chromereleases.googleblog.com/2024/10/stable-channel-update-for-desktop_15.html) · Indexed build `130.0.6723.58`
+**Stable announcement** · [October 15, 2024](https://chromereleases.googleblog.com/2024/10/stable-channel-update-for-desktop_15.html) · Build used `130.0.6723.58`
 
-**Evidence** · Exact Chrome for Testing `130.0.6723.58` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-130.0.6723.58-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/130.0.6723.58/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `130.0.6723.58` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-130.0.6723.58-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/130.0.6723.58/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`3a50e012e4c9b8a410a4e2b12bf577e69ee8f755`](https://chromium.googlesource.com/chromium/src/+/3a50e012e4c9b8a410a4e2b12bf577e69ee8f755).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 130.0.6723.58](../screenshots/builds/chrome-for-testing-130.0.6723.58-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 129](chrome-129.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 129](chrome-129.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 129 | This release |
+| URL | Change | Chrome 129 | This release |
 | --- | --- | --- | --- |
-| `chrome-untrusted://lens-overlay` | Entered this list | — | Listed |
-| `chrome-untrusted://privacy-sandbox-dialog` | Entered this list | — | Listed |
-| `chrome://batch-upload` | Entered this list | — | Listed |
-| `chrome://segmentation-internals` | Entered this list | — | Listed |
-| `chrome://webui-gallery` | Entered this list | — | Listed |
+| `chrome-untrusted://lens-overlay` | Added to list | — | Listed |
+| `chrome-untrusted://privacy-sandbox-dialog` | Added to list | — | Listed |
+| `chrome://batch-upload` | Added to list | — | Listed |
+| `chrome://segmentation-internals` | Added to list | — | Listed |
+| `chrome://webui-gallery` | Added to list | — | Listed |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://accessibility` | Listed |
@@ -140,7 +140,7 @@ Compared with [Chrome 129](chrome-129.md). Entries describe what each captured o
 
 ### Subpages under chrome://internals
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://internals/session-service` | Listed |
 
@@ -148,7 +148,7 @@ Compared with [Chrome 129](chrome-129.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -170,7 +170,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `130.0.6723.58`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `130.0.6723.58` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

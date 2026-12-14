@@ -11,9 +11,11 @@ The expanded Allow third-party cookies option now explains what happens in Incog
 | ![Third-party cookies in Chrome for Testing 158.0.8127.36](../views/cookie-settings-explain-incognito-blocking-before.webp) | ![Third-party cookies in Chrome for Testing 159.0.8154.59](../views/cookie-settings-explain-incognito-blocking-after.webp) |
 | *Chrome 158. The expanded option explains how sites use cookies and which features depend on them.* · [Original capture](../images/87/87cba955919c6636cf6d505103aa3f62f96c0a41db221ba8da272d050cd1da85.webp) | *Chrome 159. An extra line says that Incognito blocks third-party cookies even when the regular profile allows them.* · [Original capture](../images/78/78f2b39169dc100fdcafd20d85b6d39467022600993c418042f5c79359f8697b.webp) |
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

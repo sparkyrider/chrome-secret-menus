@@ -2,15 +2,15 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 40 →](chrome-40.md) · [← Chrome 38](chrome-38.md)
 
-**Stable announcement** · [November 18, 2014](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) · Indexed build `39.0.2171.65`
+**Stable announcement** · [November 18, 2014](https://chromereleases.googleblog.com/2014/11/stable-channel-update_18.html) · Build used `39.0.2171.65`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/39.0.2171.65) · [Source inventory JSON](../../data/source/chrome-39.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/39.0.2171.65) · [Download URLs (JSON)](../../data/source/chrome-39.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Comparable inventories match [Chrome 38](chrome-38.md).
+The URL lists match those in [Chrome 38](chrome-38.md).
 
 ## URL inventory
 
@@ -121,7 +121,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `39.0.2171.65`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `39.0.2171.65` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

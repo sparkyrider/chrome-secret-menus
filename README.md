@@ -20,7 +20,7 @@ Created and maintained by [@sparkyrider](https://github.com/sparkyrider) · [Sea
 
 Use **Ctrl+F** or **⌘F** to find an address. Check its [status](#status-terms) before opening it.
 
-[Diagnostics by area](#current-diagnostic-pages-by-area) · [Other registered pages](#other-registered-pages-and-embedded-menus) · [Internal debugging](#complete-internal-debugging-url-set) · [Aliases](#special-routes-aliases-and-embedded-surfaces) · [Retired URLs](#removed-renamed-and-easily-misunderstood-pages) · [Debug commands and warnings](#command-urls-for-debug) · [Find an answer](#find-an-answer)
+[Browse by Version](#browse-chrome-secret-menus-by-version) · [Diagnostics by area](#current-diagnostic-pages-by-area) · [Other registered pages](#other-registered-pages-and-embedded-menus) · [Internal debugging](#complete-internal-debugging-url-set) · [Aliases](#special-routes-aliases-and-embedded-surfaces) · [Retired URLs](#removed-renamed-and-easily-misunderstood-pages) · [Debug commands and warnings](#command-urls-for-debug) · [Find an answer](#find-an-answer)
 
 > [!CAUTION]
 > Internal pages can expose account details, browsing history, local paths,
@@ -344,6 +344,42 @@ own set under **Command URLs for Debug**.
 - [Which experiments did I change?](docs/guides/flags.md)
 - [Which exact version of Chrome am I running?](docs/guides/version.md)
 
+## Browse Chrome Secret Menus by Version
+
+Check `chrome://version` and pick the first number. If you see `159.0.8154.59`,
+choose **159** to see the menu list, changes since Chrome 158 and any screenshots.
+
+<!-- BEGIN version index -->
+
+### Recent Chrome releases
+
+[Chrome 159](docs/releases/chrome-159.md) · [Chrome 158](docs/releases/chrome-158.md) · [Chrome 157](docs/releases/chrome-157.md) · [Chrome 156](docs/releases/chrome-156.md) · [Chrome 155](docs/releases/chrome-155.md)
+
+### All Chrome versions
+
+| Range | Chrome version |
+| --- | --- |
+| 150–159 | [159](docs/releases/chrome-159.md) · [158](docs/releases/chrome-158.md) · [157](docs/releases/chrome-157.md) · [156](docs/releases/chrome-156.md) · [155](docs/releases/chrome-155.md) · [154](docs/releases/chrome-154.md) · [153](docs/releases/chrome-153.md) · [152](docs/releases/chrome-152.md) · [151](docs/releases/chrome-151.md) · [150](docs/releases/chrome-150.md) |
+| 140–149 | [149](docs/releases/chrome-149.md) · [148](docs/releases/chrome-148.md) · [147](docs/releases/chrome-147.md) · [146](docs/releases/chrome-146.md) · [145](docs/releases/chrome-145.md) · [144](docs/releases/chrome-144.md) · [143](docs/releases/chrome-143.md) · [142](docs/releases/chrome-142.md) · [141](docs/releases/chrome-141.md) · [140](docs/releases/chrome-140.md) |
+| 130–139 | [139](docs/releases/chrome-139.md) · [138](docs/releases/chrome-138.md) · [137](docs/releases/chrome-137.md) · [136](docs/releases/chrome-136.md) · [135](docs/releases/chrome-135.md) · [134](docs/releases/chrome-134.md) · [133](docs/releases/chrome-133.md) · [132](docs/releases/chrome-132.md) · [131](docs/releases/chrome-131.md) · [130](docs/releases/chrome-130.md) |
+| 120–129 | [129](docs/releases/chrome-129.md) · [128](docs/releases/chrome-128.md) · [127](docs/releases/chrome-127.md) · [126](docs/releases/chrome-126.md) · [125](docs/releases/chrome-125.md) · [124](docs/releases/chrome-124.md) · [123](docs/releases/chrome-123.md) · [122](docs/releases/chrome-122.md) · [121](docs/releases/chrome-121.md) · [120](docs/releases/chrome-120.md) |
+| 110–119 | [119](docs/releases/chrome-119.md) · [118](docs/releases/chrome-118.md) · [117](docs/releases/chrome-117.md) · [116](docs/releases/chrome-116.md) · [115](docs/releases/chrome-115.md) · [114](docs/releases/chrome-114.md) · [113](docs/releases/chrome-113.md) · [112](docs/releases/chrome-112.md) · [111](docs/releases/chrome-111.md) · [110](docs/releases/chrome-110.md) |
+| 100–109 | [109](docs/releases/chrome-109.md) · [108](docs/releases/chrome-108.md) · [107](docs/releases/chrome-107.md) · [106](docs/releases/chrome-106.md) · [105](docs/releases/chrome-105.md) · [104](docs/releases/chrome-104.md) · [103](docs/releases/chrome-103.md) · [102](docs/releases/chrome-102.md) · [101](docs/releases/chrome-101.md) · [100](docs/releases/chrome-100.md) |
+| 90–99 | [99](docs/releases/chrome-99.md) · [98](docs/releases/chrome-98.md) · [97](docs/releases/chrome-97.md) · [96](docs/releases/chrome-96.md) · [95](docs/releases/chrome-95.md) · [94](docs/releases/chrome-94.md) · [93](docs/releases/chrome-93.md) · [92](docs/releases/chrome-92.md) · [91](docs/releases/chrome-91.md) · [90](docs/releases/chrome-90.md) |
+| 80–89 | [89](docs/releases/chrome-89.md) · [88](docs/releases/chrome-88.md) · [87](docs/releases/chrome-87.md) · [86](docs/releases/chrome-86.md) · [85](docs/releases/chrome-85.md) · [84](docs/releases/chrome-84.md) · [83](docs/releases/chrome-83.md) · [82†](docs/releases/chrome-82.md) · [81](docs/releases/chrome-81.md) · [80](docs/releases/chrome-80.md) |
+| 70–79 | [79](docs/releases/chrome-79.md) · [78](docs/releases/chrome-78.md) · [77](docs/releases/chrome-77.md) · [76](docs/releases/chrome-76.md) · [75](docs/releases/chrome-75.md) · [74](docs/releases/chrome-74.md) · [73](docs/releases/chrome-73.md) · [72](docs/releases/chrome-72.md) · [71](docs/releases/chrome-71.md) · [70](docs/releases/chrome-70.md) |
+| 60–69 | [69](docs/releases/chrome-69.md) · [68](docs/releases/chrome-68.md) · [67](docs/releases/chrome-67.md) · [66](docs/releases/chrome-66.md) · [65](docs/releases/chrome-65.md) · [64](docs/releases/chrome-64.md) · [63](docs/releases/chrome-63.md) · [62](docs/releases/chrome-62.md) · [61](docs/releases/chrome-61.md) · [60](docs/releases/chrome-60.md) |
+| 50–59 | [59](docs/releases/chrome-59.md) · [58](docs/releases/chrome-58.md) · [57](docs/releases/chrome-57.md) · [56](docs/releases/chrome-56.md) · [55](docs/releases/chrome-55.md) · [54](docs/releases/chrome-54.md) · [53](docs/releases/chrome-53.md) · [52](docs/releases/chrome-52.md) · [51](docs/releases/chrome-51.md) · [50](docs/releases/chrome-50.md) |
+| 40–49 | [49](docs/releases/chrome-49.md) · [48](docs/releases/chrome-48.md) · [47](docs/releases/chrome-47.md) · [46](docs/releases/chrome-46.md) · [45](docs/releases/chrome-45.md) · [44](docs/releases/chrome-44.md) · [43](docs/releases/chrome-43.md) · [42](docs/releases/chrome-42.md) · [41](docs/releases/chrome-41.md) · [40](docs/releases/chrome-40.md) |
+| 30–39 | [39](docs/releases/chrome-39.md) · [38](docs/releases/chrome-38.md) · [37](docs/releases/chrome-37.md) · [36](docs/releases/chrome-36.md) · [35](docs/releases/chrome-35.md) · [34](docs/releases/chrome-34.md) · [33](docs/releases/chrome-33.md) · [32](docs/releases/chrome-32.md) · [31](docs/releases/chrome-31.md) · [30](docs/releases/chrome-30.md) |
+| 20–29 | [29](docs/releases/chrome-29.md) · [28](docs/releases/chrome-28.md) · [27](docs/releases/chrome-27.md) · [26](docs/releases/chrome-26.md) · [25](docs/releases/chrome-25.md) · [24](docs/releases/chrome-24.md) · [23](docs/releases/chrome-23.md) · [22](docs/releases/chrome-22.md) · [21](docs/releases/chrome-21.md) · [20](docs/releases/chrome-20.md) |
+| 10–19 | [19](docs/releases/chrome-19.md) · [18](docs/releases/chrome-18.md) · [17](docs/releases/chrome-17.md) · [16](docs/releases/chrome-16.md) · [15](docs/releases/chrome-15.md) · [14](docs/releases/chrome-14.md) · [13](docs/releases/chrome-13.md) · [12](docs/releases/chrome-12.md) · [11](docs/releases/chrome-11.md) · [10](docs/releases/chrome-10.md) |
+| 1–9 | [9](docs/releases/chrome-9.md) · [8](docs/releases/chrome-8.md) · [7](docs/releases/chrome-7.md) · [6](docs/releases/chrome-6.md) · [5](docs/releases/chrome-5.md) · [4](docs/releases/chrome-4.md) · [3](docs/releases/chrome-3.md) · [2](docs/releases/chrome-2.md) · [1](docs/releases/chrome-1.md) |
+
+† Google skipped [Chrome 82](docs/releases/chrome-82.md). The page explains why.
+
+<!-- END version index -->
+
 ## Latest changes
 
 - **December 8, 2026** · Google [announced Chrome 159 Stable](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) for Windows and macOS (**159.0.8154.58** and **159.0.8154.59**) and Linux (**159.0.8154.58**).
@@ -365,15 +401,15 @@ to tab settings, third-party cookie guidance, and the Isolated Web App tool.
 
 ## Browse previous Chrome releases
 
-The [desktop Stable archive](docs/README.md) covers **Chrome 1–159**. It has
-one page for each of the 158 shipped milestones plus a note explaining
-[why Chrome 82 was skipped](docs/releases/chrome-82.md). Each shipped milestone
-has one indexed build. The tables also list known Windows, macOS, and Linux
-builds. A build record alone does not mean the browser was run.
+The [desktop Stable archive](docs/README.md) covers **Chrome 1–159**.
+Google shipped **158 major versions** and [skipped Chrome 82](docs/releases/chrome-82.md).
+Each release page lists the Windows, macOS and Linux builds we found.
+We used one build per version to compare menus.
 
-- **45 inventories** come from running Chrome for Testing on macOS arm64.
-- **112 inventories** come from matching release source. For [Chrome 1](docs/releases/chrome-1.md), only a same-era Chromium revision was available.
-- [Screenshot coverage](docs/screenshots/coverage.md) identifies the specific builds and platforms photographed. Archived Chromium images are labeled separately.
+- We ran **45 versions** of Chrome for Testing on macOS arm64.
+- We checked the matching Chromium source for **112 versions**.
+- For [Chrome 1](docs/releases/chrome-1.md), we used Chromium code from the release date. We couldn’t verify an exact match.
+- [Screenshot coverage](docs/screenshots/coverage.md) lists the builds and platforms we photographed, including older Chromium builds.
 
 Browse the [URL history](docs/urls/README.md) by address or follow
 [major menu changes](docs/menu-history.md) across releases.
@@ -420,8 +456,8 @@ features it has enabled. Chrome 159 groups entries under three headings.
 
 ## Platform and build differences
 
-The runtime inventories cover macOS arm64. The Chrome 159 source also identifies
-pages compiled for other operating systems and builds.
+We tested the URL lists on macOS arm64. The Chrome 159 source shows which pages
+Chrome includes on other platforms.
 
 | URL | Where/when |
 | --- | --- |
@@ -489,5 +525,6 @@ the matching Chromium tag establish which menus it lists.
   and [network diagnostics](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/net_internals/net_internals_ui.cc)
   document the special routes in this guide.
 
-Contributions should include reproducible version, platform, runtime-group, and
-source evidence. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Found a change? Include your Chrome version, operating system, where the URL
+appears in `chrome://chrome-urls` and a source or steps to reproduce it.
+See [CONTRIBUTING.md](CONTRIBUTING.md).

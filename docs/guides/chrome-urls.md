@@ -4,12 +4,12 @@
 
 A disabled address is registered but unavailable in this profile. A missing one may have moved, been retired or be available only on another platform. Check the [address history](../urls/README.md) and the version in `chrome://version` before changing a setting.
 
-Enter `chrome://chrome-urls` in the address bar. The index reflects the running browser and profile. In the current guide's tested build, the ordinary section shows enabled pages as links and disabled entries as plain text. Open **Internal Debugging Page URLs** to see the separate debugging switch. [Current guide](../../README.md#start-with-chromes-own-list)
+Enter `chrome://chrome-urls` in the address bar. Chrome builds the list for your profile. In recent versions, enabled pages are links and disabled pages appear as plain text. Open **Internal Debugging Page URLs** to see the separate debugging switch. [Current guide](../../README.md#start-with-chromes-own-list)
 
-The legacy index, visible in Chrome 113 and 134, used a static list of links. Chrome 135's capture shows the WebUI index. It adds a distinct internal debugging list and includes states such as disabled entries. The historical comparisons record both list membership and movement between sections. [Chrome 134 to 135](../releases/chrome-135.md#changes-from-the-previous-release)
+Chrome 113 and 134 showed a static list of links. In Chrome 135, the page also shows disabled entries and groups internal debugging pages separately. [Chrome 134 to 135](../releases/chrome-135.md#changes-from-the-previous-release)
 
 - **Find a page in your build.** Search the index for its host name, then compare the screenshot timeline with the relevant milestone if the layout looks different.
-- **Find a page that seems missing.** Check the [current status and aliases](../../README.md#removed-renamed-and-easily-misunderstood-pages), then check the historical inventory for its latest observation. A direct alias can resolve even when the index uses a different label.
+- **Find a page that seems missing.** Check the [current status and aliases](../../README.md#removed-renamed-and-easily-misunderstood-pages), then look up the last version that listed it. A direct alias can resolve even when the index uses a different label.
 - **See the debugging switch in action.** The gallery shows the same section with the toggle off and on. Some entries have their own configuration requirements. [Switch off](../screenshots/pages/chrome-urls-debug-off.md) · [Switch on](../screenshots/pages/chrome-urls-debug-on.md)
 
 These two captures show the switch and its effect on the same list in Chrome for Testing 158.

@@ -2,47 +2,47 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 134 →](chrome-134.md) · [← Chrome 132](chrome-132.md)
 
-**Stable announcement** · [February 4, 2025](https://chromereleases.googleblog.com/2025/02/stable-channel-update-for-desktop.html) · Indexed build `133.0.6943.53`
+**Stable announcement** · [February 4, 2025](https://chromereleases.googleblog.com/2025/02/stable-channel-update-for-desktop.html) · Build used `133.0.6943.53`
 
-**Evidence** · Exact Chrome for Testing `133.0.6943.53` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-133.0.6943.53-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/133.0.6943.53/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `133.0.6943.53` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-133.0.6943.53-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/133.0.6943.53/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`9a80935019b0925b01cc21d254da203bc3986f04`](https://chromium.googlesource.com/chromium/src/+/9a80935019b0925b01cc21d254da203bc3986f04).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 133.0.6943.53](../screenshots/builds/chrome-for-testing-133.0.6943.53-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 132](chrome-132.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 132](chrome-132.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 132 | This release |
+| URL | Change | Chrome 132 | This release |
 | --- | --- | --- | --- |
-| `chrome-untrusted://hats` | Left this list | Listed | — |
-| `chrome-untrusted://ntp-microsoft-auth` | Entered this list | — | Listed |
-| `chrome://glic` | Entered this list | — | Listed |
-| `chrome://identity-internals` | Left this list | Listed | — |
-| `chrome://internals/session-service` | Entered this list | — | Listed |
-| `chrome://lens-search-bubble` | Left this list | Listed | — |
-| `chrome://user-education-internals` | Entered this list | — | Listed |
-| `chrome://webuijserror` | Entered this list | — | Listed |
-| `chrome://welcome` | Left this list | Listed | — |
+| `chrome-untrusted://hats` | Removed from list | Listed | — |
+| `chrome-untrusted://ntp-microsoft-auth` | Added to list | — | Listed |
+| `chrome://glic` | Added to list | — | Listed |
+| `chrome://identity-internals` | Removed from list | Listed | — |
+| `chrome://internals/session-service` | Added to list | — | Listed |
+| `chrome://lens-search-bubble` | Removed from list | Listed | — |
+| `chrome://user-education-internals` | Added to list | — | Listed |
+| `chrome://webuijserror` | Added to list | — | Listed |
+| `chrome://welcome` | Removed from list | Listed | — |
 
-**Subpages under chrome://internals** is absent as a separate section in this inventory.
+**Subpages under chrome://internals** no longer has its own section.
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 132 | This release |
+| URL | Change | Chrome 132 | This release |
 | --- | --- | --- | --- |
-| `chrome://webuijserror` | Entered this list | — | Listed command |
+| `chrome://webuijserror` | Added to list | — | Listed command |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://access-code-cast` | Listed |
@@ -181,7 +181,7 @@ Compared with [Chrome 132](chrome-132.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -204,7 +204,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `133.0.6943.53`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `133.0.6943.53` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

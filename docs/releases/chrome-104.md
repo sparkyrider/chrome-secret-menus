@@ -2,23 +2,23 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 105 →](chrome-105.md) · [← Chrome 103](chrome-103.md)
 
-**Stable announcement** · [August 2, 2022](https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop.html) · Indexed build `104.0.5112.79`
+**Stable announcement** · [August 2, 2022](https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop.html) · Build used `104.0.5112.79`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/104.0.5112.79) · [Source inventory JSON](../../data/source/chrome-104.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/104.0.5112.79) · [Download URLs (JSON)](../../data/source/chrome-104.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 [Screenshots from archived Chromium 104.0.5112.0](../screenshots/builds/chromium-104.0.5112.0-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 103](chrome-103.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 103](chrome-103.md).
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 103 | This release |
+| URL | Change | Chrome 103 | This release |
 | --- | --- | --- | --- |
-| `chrome://inducebrowserdcheckforrealz` | Entered this list | — | Always listed |
+| `chrome://inducebrowserdcheckforrealz` | Added to list | — | Always listed |
 
 ## URL inventory
 
@@ -170,7 +170,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `104.0.5112.79`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `104.0.5112.79` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |
