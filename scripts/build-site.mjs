@@ -13,6 +13,7 @@ process.chdir(fileURLToPath(new URL('..', import.meta.url)));
 const read = path => readFileSync(path, 'utf8');
 const catalog = JSON.parse(read('data/releases/desktop-stable.json')).releases;
 const ledger = JSON.parse(read('data/releases/url-history.json')).urls;
+const screenshotPages = new Map(JSON.parse(read('data/screenshots/pages.json')).pages.map(page => [page.id, page]));
 const output = '_site' + base;
 rmSync(output, {recursive:true, force:true});
 mkdirSync(output, {recursive:true});
@@ -133,18 +134,20 @@ for (const file of files) {
   assert(first.startsWith('# '), file);
   let title = plain(first.slice(2));
   let intro = '';
-  let heading = md.renderInline(first.slice(2));
+  const heading = md.renderInline(first.slice(2));
   const release = file.match(/releases\/chrome-(\d+)\.md$/);
   const build = file.includes('screenshots/builds/');
-  const timeline = file.includes('screenshots/pages/');
+  const timeline = file.startsWith('docs/screenshots/pages/');
   const indexable = !build && file !== 'CONTRIBUTING.md';
   let summary = summaries[file];
   if (file === 'README.md') {
-    heading = name;
+    // Keep GitHub's longstanding H1 and fragment independent of the Pages title.
+    title = name + ' — Search internal URLs and release history';
     const start = paragraphs.findIndex(p => p.startsWith('Paste '));
-    assert(start >= 0 && paragraphs[start+1].startsWith('> **Verified'));
+    const verified = paragraphs.findIndex(p => p.startsWith('> **Verified'));
+    assert(start >= 0 && verified > start, 'Missing README introduction or release summary');
     intro = render(file, paragraphs[start]);
-    paragraphs.splice(0, start+1);
+    paragraphs.splice(0, verified);
   } else if (release) {
     const r = catalog.find(r => r.milestone === Number(release[1]));
     title += r.status === 'skipped' ? ' was skipped' : ' internal URLs and changes';
@@ -152,10 +155,13 @@ for (const file of files) {
     summary = r.status === 'skipped' ? `Cancellation announced ${date}. ${r.inventoryNote}` :
       `Explore Chrome ${r.milestone} internal URLs, changes and desktop builds.${date ? ` ${r.announcement.scope === 'milestone' ? 'Milestone' : 'Stable'} announcement on ${date}.` : ''} Indexed build ${r.representativeVersion}.`;
   } else if (timeline) {
-    const address = paragraphs[0].split(' · ')[0].replaceAll('`','');
-    title += ' screenshots for ' + address;
-    search.push({label:title, href:path, section:'Timeline', terms:'visual history'});
-    summary = 'Compare ' + title + ' across browser builds. Each capture identifies the version, platform and Chromium revision.';
+    const page = screenshotPages.get(posix.basename(file, '.md'));
+    assert(page, 'Missing screenshot metadata for ' + file);
+    title = page.debugState
+      ? `${page.url.split("/#")[0]} screenshots with debugging ${page.debugState}`
+      : `${page.url} screenshots`;
+    search.push({label:title, href:path, section:'Timeline', terms:`${page.title} ${page.url} visual history`});
+    summary = `View screenshots of ${page.url} (${page.title}). Each capture identifies the build, platform and Chromium revision.`;
   } else if (build) {
     summary = title + ' of internal browser pages with the capture environment and links to the original images.';
   }

@@ -1,13 +1,14 @@
-# Chrome Secret Menus — Hidden menus, internal URLs and troubleshooting
+# Chrome Secret Menus
 
 [![GitHub stars](https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus?style=social)](https://github.com/sparkyrider/chrome-secret-menus)
 [![GitHub forks](https://img.shields.io/github/forks/sparkyrider/chrome-secret-menus?style=social)](https://github.com/sparkyrider/chrome-secret-menus/network/members)
 [![License](https://img.shields.io/github/license/sparkyrider/chrome-secret-menus)](LICENSE)
 
-Created and maintained by [@sparkyrider](https://github.com/sparkyrider) · [Search this guide](https://sparkyrider.github.io/chrome-secret-menus/) · [About the project](docs/about.md)
-
 Paste `chrome://chrome-urls` into Google Chrome's address bar to see its hidden
-menus. `chrome://about` opens the same list.
+menus. `chrome://about` opens the same list. This guide explains which pages
+help you check settings, troubleshoot a problem, or inspect how Chrome works.
+
+Created and maintained by [@sparkyrider](https://github.com/sparkyrider) · [Search this guide](https://sparkyrider.github.io/chrome-secret-menus/) · [About the project](docs/about.md)
 
 > **Verified December 14, 2026 · Chrome 159 Stable.**
 > Announced December 8, 2026. Tested on macOS arm64. [Latest changes](#latest-changes) · [Release archive](docs/README.md)

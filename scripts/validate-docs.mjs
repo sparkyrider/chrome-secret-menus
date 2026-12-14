@@ -32,6 +32,41 @@ for (const path of files) {
   headings.set(path, ids);
 }
 
+// External links and bookmarks can reference these sections even when the
+// Markdown in this repository does not. Captured from GitHub at b76e106.
+const publishedSections = {
+  'README.md': [
+    'chrome-secret-menus',
+    'start-with-chromes-own-list',
+    'status-terms',
+    'high-value-menus',
+    'current-diagnostic-pages-by-area',
+    'browser-profiles-metrics-and-policy',
+    'performance-storage-and-rendering',
+    'network-media-and-hardware',
+    'apps-accounts-and-content',
+    'ai-ml-suggestions-and-experiments',
+    'complete-internal-debugging-url-set',
+    'special-routes-aliases-and-embedded-surfaces',
+    'platform-and-build-differences',
+    'removed-renamed-and-easily-misunderstood-pages',
+    'command-urls-for-debug',
+    'chromium-development-preview',
+    'edge-and-brave',
+    'verification-and-primary-sources',
+  ],
+  'CONTRIBUTING.md': [
+    'contributing',
+    'what-a-useful-change-includes',
+    'verification-workflow',
+    'safety-rules',
+    'snapshot-conventions',
+  ],
+};
+for (const [file, ids] of Object.entries(publishedSections)) {
+  for (const id of ids) assert(headings.get(file).has(id), `Broken public section link: ${file}#${id}`);
+}
+
 let links = 0;
 let photos = 0;
 const referenced = new Set();
