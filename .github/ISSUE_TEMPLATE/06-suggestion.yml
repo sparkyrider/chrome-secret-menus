@@ -1,0 +1,23 @@
+name: Suggest an improvement
+description: Describe the problem and how the proposed change would help someone using the guide.
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: Reports are public. Remove account details, browsing history, local paths, tokens and device identifiers
+      from text and images.
+- type: input
+  id: location
+  attributes:
+    label: Page or section
+    description: Link to the relevant guide or identify the section.
+  validations:
+    required: false
+- type: textarea
+  id: details
+  attributes:
+    label: What would help readers?
+    description: Describe the problem and how the proposed change would help someone using the guide.
+  validations:
+    required: true

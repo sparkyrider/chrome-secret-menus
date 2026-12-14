@@ -3,6 +3,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus?style=social)](https://github.com/sparkyrider/chrome-secret-menus)
 [![GitHub forks](https://img.shields.io/github/forks/sparkyrider/chrome-secret-menus?style=social)](https://github.com/sparkyrider/chrome-secret-menus/network/members)
 [![License](https://img.shields.io/github/license/sparkyrider/chrome-secret-menus)](LICENSE)
+[![Latest guide release](https://img.shields.io/github/v/release/sparkyrider/chrome-secret-menus?label=guide%20release)](https://github.com/sparkyrider/chrome-secret-menus/releases/latest)
 
 Paste `chrome://chrome-urls` into Google Chrome's address bar to see its hidden
 menus. `chrome://about` opens the same list. This guide explains which pages

@@ -1,0 +1,45 @@
+name: Report a newly discovered menu
+description: Describe how Chrome opened the page, what it shows and whether it appears in chrome://chrome-urls.
+labels:
+- new menu
+body:
+- type: markdown
+  attributes:
+    value: Reports are public. Remove account details, browsing history, local paths, tokens and device identifiers
+      from text and images.
+- type: input
+  id: location
+  attributes:
+    label: Chrome address
+    description: For example, chrome://gpu. Include the full address or the name of the dialog.
+  validations:
+    required: true
+- type: input
+  id: build
+  attributes:
+    label: Browser and full version
+    description: Copy only the product, channel and build number from chrome://version.
+  validations:
+    required: true
+- type: input
+  id: platform
+  attributes:
+    label: Operating system and architecture
+    description: For example, Windows 11 x64 or macOS arm64.
+  validations:
+    required: true
+- type: textarea
+  id: details
+  attributes:
+    label: Where did you find it?
+    description: Describe how Chrome opened the page, what it shows and whether it appears in chrome://chrome-urls.
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Supporting evidence
+    description: Attach a cropped, redacted image or paste a link. Only share images you have permission to
+      publish.
+  validations:
+    required: false
