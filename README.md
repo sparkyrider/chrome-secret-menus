@@ -12,6 +12,8 @@ Created and maintained by [@sparkyrider](https://github.com/sparkyrider) · [Sea
 
 > **Verified December 14, 2026 · Chrome 159 Stable.**
 > Announced December 8, 2026. Tested on macOS arm64. [Latest changes](#latest-changes) · [Release archive](docs/README.md)
+>
+> **127 Chrome URLs** · **41 internal debugging entries** · **34 debug commands**
 
 ## Updated Master List
 

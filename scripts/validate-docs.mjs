@@ -104,6 +104,9 @@ const matchedSource = shipped.filter(r => {
 });
 const snapshot = 'data/chrome-' + latest.representativeVersion + '-macos-arm64.json';
 const {counts, webui, internalDebugging, commands, verifiedOn} = JSON.parse(read(snapshot));
+const inventory = `**${counts.webui} Chrome URLs** · **${counts.internalDebugging} internal debugging entries** · **${counts.commands} debug commands**`;
+assert(guide.split('## Updated Master List\n')[0].includes(inventory),
+  'Update the inventory summary above the README master list to match ' + snapshot);
 const status = guide.replace(/\s+/g, ' ');
 for (const expected of [
   `Verified ${calendarDate(verifiedOn)} · Chrome ${latest.milestone} Stable`, snapshot,
