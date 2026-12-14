@@ -92,6 +92,22 @@ td:last-child { min-width: 10em }
 tr:hover { background: #f6f9fe }
 .home td:first-child { width: 32% }
 .home td:nth-child(2):not(:last-child) { width: 17%; min-width: 8em }
+#all-chrome-versions + .table-wrap td:first-child { font-weight: 650; vertical-align: middle }
+#all-chrome-versions + .table-wrap td:last-child {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  text-align: center;
+}
+@media (min-width: 850px) {
+  #all-chrome-versions + .table-wrap td:last-child { grid-template-columns: repeat(10, minmax(0, 1fr)) }
+}
+#recent-chrome-releases + p { display: flex; flex-wrap: wrap; gap: 4px 12px }
+#all-chrome-versions + .table-wrap a, #recent-chrome-releases + p a {
+  display: inline-block;
+  overflow-wrap: normal;
+  padding: 7px 0;
+  font-variant-numeric: tabular-nums;
+}
 article img { display: block; max-width: 100%; height: auto; background: #f5f8fb }
 article > p img { border: 1px solid var(--line); border-radius: 9px }
 article em { font-size: .93em; color: var(--muted) }

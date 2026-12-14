@@ -148,6 +148,12 @@ for (const file of files) {
     assert(start >= 0 && verified > start, 'Missing README introduction or release summary');
     intro = render(file, paragraphs[start]);
     paragraphs.splice(0, verified);
+    // The site spaces version links with CSS so separators never wrap onto a new line.
+    const indexStart = paragraphs.indexOf('<!-- BEGIN version index -->');
+    const indexEnd = paragraphs.indexOf('<!-- END version index -->');
+    assert(indexStart >= 0 && indexEnd > indexStart, 'Missing version index');
+    const index = paragraphs.slice(indexStart + 1, indexEnd).map(part => part.replaceAll(' · ', ' '));
+    paragraphs.splice(indexStart, indexEnd - indexStart + 1, ...index);
   } else if (release) {
     const r = catalog.find(r => r.milestone === Number(release[1]));
     title += r.status === 'skipped' ? ' was skipped' : ' internal URLs and changes';

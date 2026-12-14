@@ -325,6 +325,34 @@ function renderBuilds(release) {
   return lines;
 }
 
+// Only the marked index is generated. Keep the rest of the README hand-written.
+const readme = await readFile(join(root, 'README.md'), 'utf8');
+const start = '<!-- BEGIN version index -->';
+const end = '<!-- END version index -->';
+if (readme.split(start).length !== 2 || readme.split(end).length !== 2 ||
+    readme.indexOf(start) >= readme.indexOf(end)) {
+  throw new Error('Expected one marked version index in README.md');
+}
+const milestoneLink = ({milestone, status}, prefix = '') =>
+  link(prefix + milestone + (status === 'skipped' ? '†' : ''), 'docs/releases/' + page(milestone));
+const recent = all.filter(r => r.status === 'released').slice(0, 5);
+const ranges = Map.groupBy(all, r => Math.floor(r.milestone / 10));
+const rows = [...ranges.values()].map(group => {
+  const low = group.at(-1).milestone;
+  const high = group[0].milestone;
+  return [low === high ? low : `${low}–${high}`, group.map(r => milestoneLink(r)).join(' · ')];
+});
+const index = [
+  '### Recent Chrome releases', '',
+  recent.map(r => milestoneLink(r, 'Chrome ')).join(' · '), '',
+  '### All Chrome versions', '',
+  ...table(['Range', 'Chrome version'], rows),
+  ...all.filter(r => r.status === 'skipped').flatMap(({milestone}) =>
+    ['', `† Google skipped ${link('Chrome ' + milestone, 'docs/releases/' + page(milestone))}. The page explains why.`]),
+].join('\n');
+generated.set('README.md', readme.slice(0, readme.indexOf(start) + start.length) +
+  '\n\n' + index + '\n\n' + readme.slice(readme.indexOf(end)));
+
 const overview = [
   '# Chrome Stable release archive',
   '',

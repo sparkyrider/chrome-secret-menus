@@ -158,6 +158,8 @@ a same-era source fallback, pin the commit, use `--contemporaneous`, and
 describe the exact relationship to the Stable version in the archive.
 
 Rebuild the release pages and URL history after updating the evidence.
+The archive generator also refreshes the five recent releases and the full
+version table in the root README. Keep edits outside the version index markers.
 
 ```sh
 node scripts/validate-snapshots.mjs
