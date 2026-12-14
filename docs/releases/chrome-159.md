@@ -17,6 +17,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 - [Cookie settings explain Incognito blocking](../screenshots/visual-changes.md#cookie-settings-explain-incognito-blocking)
 - [The developer tool gains a Developer mode switch](../screenshots/visual-changes.md#the-developer-tool-gains-a-developer-mode-switch)
 
+Related guides · [`chrome://chrome-urls`](../urls/chrome-urls.md) · [`chrome://settings`](../urls/settings.md) · [`chrome://iwa-dev`](../urls/iwa-dev.md) · [`chrome://craft`](../urls/craft.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 158](chrome-158.md). Entries describe what each captured or source-defined list contains.

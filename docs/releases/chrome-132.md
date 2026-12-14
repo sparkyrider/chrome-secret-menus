@@ -15,6 +15,8 @@ This build displayed the legacy index. It reported list membership for linked pa
 - [Site settings brings permission categories higher](../screenshots/visual-changes.md#site-settings-brings-permission-categories-higher)
 - [Discards separates freeze and discard eligibility](../screenshots/visual-changes.md#discards-separates-freeze-and-discard-eligibility)
 
+Related guides · [`chrome://settings`](../urls/settings.md) · [`chrome://discards`](../urls/discards.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 131](chrome-131.md). Entries describe what each captured or source-defined list contains.

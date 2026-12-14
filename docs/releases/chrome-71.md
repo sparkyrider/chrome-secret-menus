@@ -12,6 +12,8 @@ The inventory records what the pinned Chromium source lists or dispatches. Condi
 
 - [Network Internals moves event viewing to a separate tool](../screenshots/visual-changes.md#network-internals-moves-event-viewing-to-a-separate-tool)
 
+Related guides · [`chrome://net-internals`](../urls/net-internals.md)
+
 ## Changes from the previous release
 
 Comparable inventories match [Chrome 70](chrome-70.md).

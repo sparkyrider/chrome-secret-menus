@@ -67,7 +67,7 @@ const matchedSource = shipped.filter(r => {
   return !runtime.includes(r) && files.has(file) && JSON.parse(read(file)).correspondence === 'release';
 });
 const snapshot = 'data/chrome-' + latest.representativeVersion + '-macos-arm64.json';
-const {counts, internalDebugging, commands} = JSON.parse(read(snapshot));
+const {counts, webui, internalDebugging, commands} = JSON.parse(read(snapshot));
 const status = guide.replace(/\s+/g, ' ');
 for (const expected of [
   'Chrome ' + latest.milestone + ' Stable', snapshot, latest.announcement.url,
@@ -80,6 +80,22 @@ for (const expected of [
 ]) assert(status.includes(expected), 'README is missing current release information: ' + expected);
 
 const section = name => guide.split('## ' + name + '\n')[1].split('\n## ')[0];
+// Readers must be able to look up every current address in the root README.
+const master = guide.split('## Updated Master List\n')[1].split('## Complete Internal Debugging URL set')[0];
+assert(guide.indexOf('## Updated Master List') < guide.indexOf('## Browse previous Chrome releases'));
+const regular = new Map([...master.matchAll(/^\| `([^`]+)` \| ([^|]+) \| (.+) \|$/gm)]
+  .map(([, url, status, purpose]) => [url, {status, purpose}]));
+for (const [state, urls] of Object.entries(webui)) {
+  for (const url of urls) {
+    const item = regular.get(url);
+    assert(item?.purpose.trim(), `Updated Master List is missing ${url}`);
+    assert.equal(item.status === 'Disabled', state === 'disabled', `Incorrect status for ${url}`);
+  }
+}
+for (const [url, {status}] of regular) {
+  if (status === 'Disabled') assert(webui.disabled.includes(url), `Unexpected disabled URL ${url}`);
+  if (status === 'Enabled') assert(webui.enabled.includes(url), `Unexpected enabled URL ${url}`);
+}
 const internal = section('Complete Internal Debugging URL set');
 const rows = [...internal.matchAll(/^\| `([^`]+)` \| Internal toggle( \+ feature)? \|/gm)];
 for (const [state, entries] of Object.entries(internalDebugging)) {

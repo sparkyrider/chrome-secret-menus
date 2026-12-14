@@ -1,4 +1,4 @@
-# Identify your Chrome build
+# How to find your exact Chrome build with `chrome://version`
 
 [All guides](README.md) · [Version screenshot timeline](../screenshots/pages/version.md) · [Release archive](../README.md)
 

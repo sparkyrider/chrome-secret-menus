@@ -14,6 +14,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 
 - [The Isolated Web App developer tool opens](../screenshots/visual-changes.md#the-isolated-web-app-developer-tool-opens)
 
+Related guides · [`chrome://iwa-dev`](../urls/iwa-dev.md) · [`chrome://omnibox`](../urls/omnibox.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 156](chrome-156.md). Entries describe what each captured or source-defined list contains.

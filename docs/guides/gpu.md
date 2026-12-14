@@ -1,12 +1,12 @@
-# GPU diagnostics
+# How to check hardware acceleration and video decoding in `chrome://gpu`
 
 [All guides](README.md) · [GPU screenshot timeline](../screenshots/pages/gpu.md)
+
+Open `chrome://gpu` and start with **Graphics Feature Status**. Read the specific feature that matches the problem. A status for video decoding can differ from the status for compositing or WebGL.
 
 ![Graphics Feature Status from Chrome for Testing 158 on macOS arm64.](../screenshots/views/page-gpu.webp)
 
 *Chrome 158. Graphics Feature Status shows which features use hardware acceleration on the test Mac. Download Report to File saves the diagnostic report.* · [Original capture](../screenshots/images/59/594d695bcaafb6d9d3d790bc9e4feabfd5853ef7148ac4332326ae610e561747.webp)
-
-Open `chrome://gpu` and start with **Graphics Feature Status**. Read the specific feature that matches the problem. A status for video decoding can differ from the status for compositing or WebGL.
 
 | Symptom | Fields to compare |
 | --- | --- |

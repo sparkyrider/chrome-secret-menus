@@ -53,7 +53,7 @@ visited origins, local paths, tokens, policy values, and diagnostic data.
    links. Check that each row in the complete table matches an entry and
    feature state in the new snapshot. Add the milestone and its records to
    the [release archive](#update-the-release-archive).
-9. Run the repository checks with Node.js 22 or later.
+9. Run the repository checks with Node.js 22.14 or later. For the Pages build, follow the [site instructions](#preview-the-documentation-site).
 
    ```sh
    node scripts/validate-snapshots.mjs
@@ -67,8 +67,9 @@ visited origins, local paths, tokens, policy values, and diagnostic data.
     opening a pull request. For a large archive update, review the branch's
     rendered README and linked pages. [GitHub limits the files and images
     shown in a diff](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits#diff-limits).
-11. When the refresh reaches `main`, update the month and year in the GitHub
-    repository description to match the published verification date.
+11. Keep the owner's GitHub description intact. Put the verified date and
+    Stable milestone at the top of the [Updated Master List](README.md#updated-master-list).
+    Include the descriptions of embedded and disabled entries in the README itself.
 
 ## Safety rules
 
@@ -229,3 +230,61 @@ node scripts/render-screenshots.mjs --check
 node scripts/render-archive.mjs --check
 node scripts/validate-docs.mjs
 ```
+
+## Preview the documentation site
+
+The Markdown files are the source for both GitHub and the site. Edit the
+README, About page and troubleshooting guides directly. To change an address
+guide, edit `scripts/url-guides.mjs` and run `node scripts/render-archive.mjs`.
+This also updates links from the release pages and URL history. Keep the
+latest complete list in the README even when a dedicated guide exists.
+
+Use Node.js 24 and npm for the same build as GitHub Actions.
+
+```sh
+npm ci --ignore-scripts
+npm test
+npm run preview
+```
+
+Open `http://127.0.0.1:4173/chrome-secret-menus/`. The server stays on the
+loopback interface. Run `npm run build` after edits and refresh the browser.
+The generated `_site/` directory stays out of Git. The checks compare the
+master list with the latest snapshot and verify generated Markdown, HTML,
+attribution, local links, screenshots, captions, search and the sitemap.
+
+The search index loads on demand and runs locally in the browser. All guide
+content is available as static HTML. The star count uses the same Shields.io
+badge as the README. The site includes no visitor tracking script.
+
+## Publish from the reviewed main branch
+
+1. In [Pages settings](https://github.com/sparkyrider/chrome-secret-menus/settings/pages),
+   choose **GitHub Actions** as the publishing source before the first deployment.
+   [GitHub's publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+   describes the required permissions.
+2. Pull requests run checks only. After review, a push to `main` runs the
+   checks again, packages only `_site/chrome-secret-menus/` and deploys it
+   to the `github-pages` environment. A manual run on `main` can retry a deployment.
+3. Check the [public site](https://sparkyrider.github.io/chrome-secret-menus/),
+   an address guide, a comparison, a screenshot and the
+   [sitemap](https://sparkyrider.github.io/chrome-secret-menus/sitemap.xml).
+   Confirm the links back to GitHub point to the right source files.
+   Set the repository Website field to the published site and retain the
+   existing description and topics when adding relevant topics.
+4. For [Google Search Console verification](https://support.google.com/webmasters/answer/9008080),
+   use the exact site URL including the project path as a URL-prefix property.
+   If using the HTML tag method, put only its public `content` value in the
+   Actions repository variable `GOOGLE_SITE_VERIFICATION` and redeploy
+   `main`. Verify ownership, inspect representative URLs and submit
+   `sitemap.xml`. Keep the value in place after verification.
+5. The sitemap includes the guides, releases, comparisons and timelines.
+   Individual build galleries and the contribution guide remain linked but
+   request `noindex`. Check the rules at `https://sparkyrider.github.io/robots.txt`
+   if search access changes. The [root of the host controls crawler policy](https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt).
+   A file in the project subdirectory cannot grant access for the host.
+
+When comparing search results, record the date, query, landing page and
+whether the cited evidence actually answers the question. Try a direct
+address, a symptom such as “Why do Chrome tabs reload?” and a version
+comparison such as “Where did Copy Report go in Chrome 118?”.

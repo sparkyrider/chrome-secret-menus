@@ -14,6 +14,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 
 - [The URL index adds an internal debugging switch](../screenshots/visual-changes.md#the-url-index-adds-an-internal-debugging-switch)
 
+Related guides · [`chrome://chrome-urls`](../urls/chrome-urls.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 134](chrome-134.md). Entries describe what each captured or source-defined list contains.

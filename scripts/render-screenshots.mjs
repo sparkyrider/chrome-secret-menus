@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+import {dimensions} from './webp.mjs';
 import {createHash} from 'node:crypto';
 import {mkdir, readFile, readdir, unlink, writeFile} from 'node:fs/promises';
 import {dirname, join, relative} from 'node:path';
@@ -96,11 +97,8 @@ function newestFirst(left, right) {
 async function validateWebp(asset, width, height, sha) {
   const file = await readFile(join(repository, asset));
   assert(!sha || createHash('sha256').update(file).digest('hex') === sha, `Hash mismatch for ${asset}`);
-  assert(file.length >= 350 && file.toString('ascii', 0, 4) === 'RIFF' &&
-    file.toString('ascii', 8, 16) === 'WEBPVP8L' && file[20] === 0x2f,
-  `Expected lossless WebP for ${asset}`);
-  const packed = file.readUInt32LE(21);
-  assert((packed & 0x3fff) + 1 === width && ((packed >>> 14) & 0x3fff) + 1 === height,
+  const [w, h] = dimensions(file, asset);
+  assert(w === width && h === height,
     `Dimensions do not match for ${asset}`);
   return [width, height];
 }

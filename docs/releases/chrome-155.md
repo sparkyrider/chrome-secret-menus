@@ -15,6 +15,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 - [Discards adds a Memory tab](../screenshots/visual-changes.md#discards-adds-a-memory-tab)
 - [Two addresses appear in the debugging index](../screenshots/visual-changes.md#two-addresses-appear-in-the-debugging-index)
 
+Related guides · [`chrome://discards`](../urls/discards.md) · [`chrome://chrome-urls`](../urls/chrome-urls.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 154](chrome-154.md). Entries describe what each captured or source-defined list contains.

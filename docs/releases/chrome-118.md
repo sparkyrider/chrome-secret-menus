@@ -14,6 +14,8 @@ This build displayed the legacy index. It reported list membership for linked pa
 
 - [The GPU report switches to a file download](../screenshots/visual-changes.md#the-gpu-report-switches-to-a-file-download)
 
+Related guides · [`chrome://gpu`](../urls/gpu.md)
+
 ## Changes from the previous release
 
 Comparable inventories match [Chrome 117](chrome-117.md).

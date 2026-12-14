@@ -14,6 +14,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 
 - [Network Internals adds Utilities](../screenshots/visual-changes.md#network-internals-adds-utilities)
 
+Related guides · [`chrome://net-internals`](../urls/net-internals.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 148](chrome-148.md). Entries describe what each captured or source-defined list contains.

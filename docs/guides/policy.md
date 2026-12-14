@@ -1,4 +1,4 @@
-# Inspect Chrome policies and management
+# How to identify managed settings with `chrome://policy`
 
 [All guides](README.md) · [Policy timeline](../screenshots/pages/policy.md) · [Management timeline](../screenshots/pages/management.md)
 

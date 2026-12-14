@@ -1,0 +1,19 @@
+{
+  "name": "chrome-secret-menus",
+  "private": true,
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/preview-site.mjs",
+    "check:docs": "node scripts/validate-snapshots.mjs && node scripts/render-archive.mjs --check && node scripts/render-screenshots.mjs --check && node scripts/validate-docs.mjs",
+    "check:site": "node scripts/validate-site.mjs",
+    "test": "npm run check:docs && npm run build && npm run check:site"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "markdown-it": "15.0.3",
+    "parse5": "8.1.1"
+  }
+}

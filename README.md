@@ -1,18 +1,345 @@
-# Chrome Secret Menus
+# Chrome Secret Menus — Hidden menus, internal URLs and troubleshooting
 
 [![GitHub stars](https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus?style=social)](https://github.com/sparkyrider/chrome-secret-menus)
 [![GitHub forks](https://img.shields.io/github/forks/sparkyrider/chrome-secret-menus?style=social)](https://github.com/sparkyrider/chrome-secret-menus/network/members)
 [![License](https://img.shields.io/github/license/sparkyrider/chrome-secret-menus)](LICENSE)
 
-Paste `chrome://chrome-urls` into Google Chrome's address bar to see its hidden
-menus. `chrome://about` opens the same list. This guide explains which pages
-help you check settings, troubleshoot a problem, or inspect how Chrome works.
+Created and maintained by [@sparkyrider](https://github.com/sparkyrider) · [Search this guide](https://sparkyrider.github.io/chrome-secret-menus/) · [About the project](docs/about.md)
 
-> **Verified December 14, 2026 · Chrome 159 Stable.** Google announced
-> **159.0.8154.58/.59** for Windows and macOS and **159.0.8154.58** for Linux.
-> Check your installed version at `chrome://version`.
-> [Desktop Stable announcement](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) ·
-> [Chrome 160 Early Stable for a limited Windows and Mac rollout](https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html).
+Paste `chrome://chrome-urls` into Google Chrome's address bar to see its hidden
+menus. `chrome://about` opens the same list.
+
+> **Verified December 14, 2026 · Chrome 159 Stable.**
+> Tested on macOS arm64. [Latest changes](#latest-changes) · [Release archive](docs/README.md)
+
+## Updated Master List
+
+Use **Ctrl+F** or **⌘F** to find an address. Check its [status](#status-terms) before opening it.
+
+[Diagnostics by area](#current-diagnostic-pages-by-area) · [Other registered pages](#other-registered-pages-and-embedded-menus) · [Internal debugging](#complete-internal-debugging-url-set) · [Aliases](#special-routes-aliases-and-embedded-surfaces) · [Retired URLs](#removed-renamed-and-easily-misunderstood-pages) · [Debug commands and warnings](#command-urls-for-debug) · [Find an answer](#find-an-answer)
+
+> [!CAUTION]
+> Internal pages can expose account details, browsing history, local paths,
+> tokens, policies and device data. Redact screenshots and exports before
+> sharing. Never try debug commands in a normal browsing session.
+
+### High-value menus
+
+| URL | Status | What it is for |
+| --- | --- | --- |
+| `chrome://chrome-urls` | Available | The installation's dynamically generated master list. [History](docs/urls/chrome-urls.md) · [Guide](docs/guides/chrome-urls.md) |
+| `chrome://version` | Available | Version, revision, OS, user agent, executable/profile paths, and command line. [History](docs/urls/version.md) · [Guide](docs/guides/version.md) |
+| `chrome://settings` | Available | Main settings UI. [History](docs/urls/settings.md) · [Guide](docs/guides/site-permissions.md) |
+| `chrome://settings/help` | Available | About Chrome. Shows the installed version and, in regular Google Chrome, checks for updates. |
+| `chrome://settings/performance` | Available | Memory Saver, Energy Saver, performance alerts, and site exceptions, subject to device support and policy. |
+| `chrome://settings/content` | Available | View and change site permissions. Use `chrome://settings/content/all` to look up one site's permissions and stored data. |
+| `chrome://flags` | Available | Temporary experiments. Flags change or disappear without notice and are not production configuration. [History](docs/urls/flags.md) · [Guide](docs/guides/flags.md) |
+| `chrome://components` | Available | Installed component versions and update controls. |
+| `chrome://policy` | Available | Loaded enterprise policies, their sources, scope, and status. [History](docs/urls/policy.md) · [Guide](docs/guides/policy.md) |
+| `chrome://management` | Available | Whether Chrome/profile is managed and which management capabilities are active. [History](docs/urls/management.md) · [Guide](docs/guides/policy.md) |
+| `chrome://system` | Available | Browser and operating-system diagnostic data. |
+| `chrome://support-tool` | Feature/profile | Guided collection of selected diagnostic data for support cases. Review and redact any export. |
+| `chrome://crashes` | Available | Local crash records; upload information depends on crash-reporting settings. [History](docs/urls/crashes.md) · [Guide](docs/guides/tabs.md) |
+| `chrome://gpu` | Available | Graphics feature status, driver information, workarounds, and diagnostics. [History](docs/urls/gpu.md) · [Guide](docs/guides/gpu.md) |
+| `chrome://traces` | Available | Current Local Traces UI for scenarios, reports, and trace recording. |
+| `chrome://net-export` | Available | Capture a NetLog for later analysis. Captures can contain sensitive browsing data. [History](docs/urls/net-export.md) · [Guide](docs/guides/network.md) |
+| `chrome://webrtc-internals` | Available | Live WebRTC peer-connection, media, and `getUserMedia` diagnostics. |
+| `chrome://media-internals` | Available | Media pipeline players, events, properties, and errors. [History](docs/urls/media-internals.md) · [Guide](docs/guides/gpu.md) |
+| `chrome://inspect` | Available | Inspect pages, extensions, workers, and configured remote targets. |
+| `chrome://extensions` | Available | Extension management UI. |
+| `chrome://extensions-internals` | Available | Extension registry and service diagnostics. |
+| `chrome://certificate-manager` | Available | Certificate management backed by Chrome's certificate stack and platform integration. |
+| `chrome://password-manager` | Available | Password Manager UI. |
+| `chrome://sync-internals` | Available | Sync transport, data types, events, and errors. |
+| `chrome://autofill-internals` | Available | Autofill event log and form-filling diagnostics. |
+| `chrome://serviceworker-internals` | Available | Service-worker registrations and state. |
+| `chrome://web-app-internals` | Available | Installed web-app/PWA configuration and diagnostics. |
+| `chrome://dino` | Available | The offline T-Rex game. |
+
+## Current diagnostic pages by area
+
+### Browser, profiles, metrics, and policy
+
+| URL | Status | What it is for |
+| --- | --- | --- |
+| `chrome://accessibility` | Available | Inspect accessibility trees, active assistive technology, and Chrome's accessibility mode. |
+| `chrome://app-service-internals` | Available | Inspect App Service registrations and publishers. The results depend on the OS and installed apps. |
+| `chrome://connectors-internals` | Available | Inspect enterprise connector status, including Device Trust and managed client certificates. |
+| `chrome://credits` | Available | Open-source notices and licenses. |
+| `chrome://device-log` | Available | Events from Bluetooth, USB, networking, and other device subsystems. |
+| `chrome://histograms` | Available | In-memory UMA histogram samples. |
+| `chrome://metrics-internals` | Available | Metrics-service state and logs. |
+| `chrome://prefs-internals` | Available | Effective preference values and stores. Treat the output as sensitive. |
+| `chrome://process-internals` | Available | Site-isolation and process-model diagnostics. |
+| `chrome://profile-internals` | Internal toggle | Profile attributes and state. It appears in both URL lists, but opening it with debugging turned off displays Chrome's disabled-pages notice. |
+| `chrome://signin-internals` | Available | Sign-in, account, token, and identity diagnostics. |
+| `chrome://updater` | Available | Chrome updater state on supported desktop installations. |
+| `chrome://user-actions` | Internal toggle | Live user-action metric names. |
+| `chrome://ukm` | Internal toggle | URL-keyed metrics state and recorded entries. |
+
+### Performance, storage, and rendering
+
+| URL | Status | What it is for |
+| --- | --- | --- |
+| `chrome://blob-internals` | Available | Active blob objects and backing storage. |
+| `chrome://discards` | Internal toggle | Tab lifecycle and manual discard controls. [See the Chrome 159 capture warning](docs/guides/tabs.md). [History](docs/urls/discards.md) |
+| `chrome://indexeddb-internals` | Available | IndexedDB origins, paths, and metadata. |
+| `chrome://quota-internals` | Available | Storage quota usage and buckets by origin. |
+| `chrome://tracing` | Internal toggle | Low-level tracing UI; separate from the newer Local Traces page. |
+| `chrome://traces-internals` | Legacy alias | Temporary compatibility alias for `chrome://traces`. |
+| `chrome://webnn-internals` | Available | Inspect active WebNN contexts and recorded machine-learning graphs. |
+
+### Network, media, and hardware
+
+| URL | Status | What it is for |
+| --- | --- | --- |
+| `chrome://bluetooth-internals` | Available | Bluetooth adapters, devices, services, and GATT inspection. |
+| `chrome://gcm-internals` | Available | Chrome messaging/registration diagnostics used by push and extensions. The historical GCM name remains in Chrome source. |
+| `chrome://media-engagement` | Available | Per-origin media engagement scores used by browser heuristics. |
+| `chrome://net-internals` | Partially legacy | Proxy, DNS, sockets, HSTS/domain-security policy, shared-dictionary, and utility tools remain. The old live Events/NetLog viewer was removed; use `chrome://net-export`. [History](docs/urls/net-internals.md) · [Guide](docs/guides/network.md) |
+| `chrome://predictors` | Available | Navigation, preconnect, and resource-prediction state. |
+| `chrome://site-engagement` | Available | Per-origin site engagement scores. |
+| `chrome://translate-internals` | Available | Translate decisions, events, language state, and errors. |
+| `chrome://usb-internals` | Available | USB devices, descriptors, permissions, and testing controls. |
+
+### Apps, accounts, and content
+
+| URL | Status | What it is for |
+| --- | --- | --- |
+| `chrome://apps` | Available | Chrome's app home for installed web apps and, where applicable, legacy Chrome Apps. The page itself is not obsolete. |
+| `chrome://app-settings` | Flow/embedded | Per-app settings surface, normally opened with an app identifier. |
+| `chrome://bookmarks` | Available | Bookmark Manager. |
+| `chrome://craft` | Disabled | Listed but disabled in the Chrome 159 capture. Its [Craft feature check](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/craft/craft_ui.cc#22) is independent of the debugging switch. [History](docs/urls/craft.md) · [Guide](docs/guides/chrome-urls.md) |
+| `chrome://downloads` | Available | Downloads UI. [History](docs/urls/downloads.md) |
+| `chrome://history` | Available | Browsing History UI. [History](docs/urls/history.md) |
+| `chrome://iwa-dev` | Available / Feature/profile | Isolated Web App Developer Tool. The page opens in a regular profile. Installing or updating development apps requires IWA developer mode. [Chromium's IWA tool documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/iwa_dev/README.md). [History](docs/urls/iwa-dev.md) |
+| `chrome://ntp-tiles-internals` | Available | See which sites supply the shortcut tiles on the New Tab Page and where Chrome got them. |
+| `chrome://password-manager-internals` | Available | Password-manager event diagnostics. Output can be sensitive. |
+| `chrome://print` | Platform/build | Print Preview in builds that include it; normally opened as part of a print flow. |
+| `chrome://view-cert` | Platform/build / Flow/embedded | Certificate viewer host used from certificate-related UI; direct navigation may be empty or unsupported. |
+
+### AI, ML, suggestions, and experiments
+
+These surfaces are especially volatile. “Available” means the WebUI was
+enabled in the clean test build, not that every underlying model or service was
+eligible.
+
+| URL | Status | What it is for |
+| --- | --- | --- |
+| `chrome://on-device-translation-internals` | Available | On-device Translation API language-pack status and install/uninstall controls. |
+| `chrome://skills` | Feature/profile | Chrome Skills UI; functionality can depend on account, region, rollout, and feature configuration. |
+| `chrome://suggest-internals` | Available | Suggest service configuration, requests, and responses. |
+| `chrome://actor-internals` | Internal toggle | Actor/task execution events and trace export for experimental agentic features. |
+| `chrome://autofill-ml-internals` | Internal toggle | Autofill machine-learning model diagnostics. |
+| `chrome://context-hub` | Internal toggle | Experimental Context Hub diagnostics. |
+| `chrome://contextual-cueing-internals` | Internal toggle | Generated contextual cues, decisions, and debug feedback. |
+| `chrome://on-device-internals` | Internal toggle | Built-in AI model-service status, model state, and diagnostic tools. |
+| `chrome://optimization-guide-internals` | Internal toggle | Optimization Guide hints, models, downloads, and decisions. |
+| `chrome://notebooks-internals` | Internal toggle | Shows Notebooks eligibility and feature configuration for the current profile. |
+| `chrome://private-ai-internals` | Internal toggle | Private AI service diagnostics; this replaced the former `chrome://legion-internals` name. |
+| `chrome://indigo-internals` | Internal toggle | Shows Indigo service status, Gemini in Chrome integration, and loaded prompts. Its configuration was enabled in the test profile. |
+
+## Other registered pages and embedded menus
+
+Chrome lists these entries alongside standalone pages. **Enabled** and
+**Disabled** describe the link in the captured index. Many panels and frames
+only work when Chrome opens them as part of a specific task.
+
+| URL | Index status | What it is for |
+| --- | --- | --- |
+| `chrome://actor-overlay` | Enabled | Overlay for browser actions. |
+| `chrome://batch-upload` | Enabled | Dialog for moving local browsing data to an account. |
+| `chrome://bookmarks-side-panel.top-chrome` | Enabled | Bookmarks side panel. |
+| `chrome://browser-switch` | Enabled | Browser switching for managed sites. |
+| `chrome://connection-help` | Enabled | Help for connection errors. |
+| `chrome://connection-monitoring-detected` | Enabled | Notice about software monitoring the connection. |
+| `chrome://constrained-test` | Enabled | Test surface for a browser-owned dialog. |
+| `chrome://contextual-tasks` | Enabled | Contextual tasks interface. |
+| `chrome://cross-device-signin-qr-bubble` | Enabled | QR code for signing in across devices. |
+| `chrome://customize-chrome-side-panel.top-chrome` | Enabled | Customize Chrome side panel. |
+| `chrome://debug-webuis-disabled` | Enabled | Notice shown when internal debugging pages are turned off. |
+| `chrome://default-browser-modal` | Enabled | Prompt to make Chrome the default browser. |
+| `chrome://drive-picker-host` | Enabled | Container for the Google Drive file picker. |
+| `chrome://extensions-zero-state` | Enabled | Extensions view when no extensions are present. |
+| `chrome://feedback` | Enabled | Send feedback about Chrome. |
+| `chrome://glic` | Enabled | Browser interface for Gemini in Chrome. |
+| `chrome://glic-experimental-opt-in` | Enabled | Opt-in flow for experimental Gemini features. |
+| `chrome://history-clusters-side-panel.top-chrome` | Enabled | Grouped browsing history in a side panel. |
+| `chrome://history-side-panel.top-chrome` | Enabled | History side panel. |
+| `chrome://history-sync-optin` | Enabled | Prompt to sync browsing history. |
+| `chrome://internals` | Enabled | Container for diagnostic routes. Use `chrome://internals/session-service` for session data. |
+| `chrome://intro` | Enabled | Welcome screen for profile setup. |
+| `chrome://managed-user-profile-notice` | Enabled | Notice about management of a Chrome profile. |
+| `chrome://new-tab-page` | Enabled | Chrome’s built-in New Tab Page. |
+| `chrome://new-tab-page-third-party` | Enabled | New Tab Page for third-party providers. |
+| `chrome://newtab-footer` | Enabled | Footer in the New Tab Page. |
+| `chrome://omnibox-everywhere.top-chrome` | Enabled | Browser-owned address bar surface. |
+| `chrome://omnibox-popup.top-chrome` | Enabled | Address bar suggestions popup. |
+| `chrome://organizer-panel.top-chrome` | Enabled | Chrome’s organizer panel. |
+| `chrome://profile-customization` | Enabled | Customize the profile name and appearance. |
+| `chrome://profile-picker` | Enabled | Choose or create a Chrome profile. |
+| `chrome://read-later.top-chrome` | Enabled | Reading List side panel. |
+| `chrome://reset-password` | Enabled | Password reset prompt. |
+| `chrome://saved-tab-groups-unsupported` | Enabled | Notice when a saved tab group is unsupported. |
+| `chrome://segmentation-internals` | Enabled | Segmentation platform diagnostics. |
+| `chrome://shopping-insights-side-panel.top-chrome` | Enabled | Shopping insights side panel. |
+| `chrome://signin-dice-web-intercept.top-chrome` | Enabled | Profile prompt triggered by a web sign-in. |
+| `chrome://signin-email-confirmation` | Enabled | Confirm the email address for sign-in. |
+| `chrome://signin-error` | Enabled | Error details during sign-in. |
+| `chrome://signout-confirmation` | Enabled | Confirm signing out. |
+| `chrome://tab-search.top-chrome` | Enabled | Tab search panel. |
+| `chrome://terms` | Enabled | Chrome terms of service. |
+| `chrome://watermark` | Enabled | Enterprise watermark display. |
+| `chrome://webui-toolbar.top-chrome` | Enabled | Browser toolbar surface. |
+| `chrome-untrusted://data-sharing` | Enabled | Embedded data sharing interface. |
+| `chrome-untrusted://drive-picker-host` | Enabled | Embedded Google Drive picker. |
+| `chrome-untrusted://glic` | Enabled | Isolated content for Gemini in Chrome. |
+| `chrome-untrusted://lens` | Enabled | Embedded Google Lens content. |
+| `chrome-untrusted://lens-overlay` | Enabled | Google Lens overlay content. |
+| `chrome-untrusted://print` | Enabled | Isolated print preview content. |
+| `chrome-untrusted://read-anything-side-panel.top-chrome` | Enabled | Reading mode side panel content. |
+| `chrome://access-code-cast` | Disabled | Connect to a Cast device with an access code. |
+| `chrome://comments-side-panel.top-chrome` | Disabled | Comments side panel. |
+| `chrome://feature-showcase` | Disabled | Feature introduction screen. |
+| `chrome://newtab` | Disabled | Special New Tab route. A new tab can work even with this index entry disabled. |
+| `chrome://search-engine-choice` | Disabled | Search engine selection screen. |
+| `chrome://tab-group-home` | Disabled | Tab group home screen. |
+| `chrome://tabs-from-other-devices.top-chrome` | Disabled | Panel for tabs from other devices. |
+| `chrome://webui-browser` | Disabled | WebUI browser interface. |
+| `chrome://whats-new` | Disabled | What’s New in Chrome. |
+| `chrome-untrusted://ai-overlay-dialog` | Disabled | Embedded AI overlay dialog. |
+| `chrome-untrusted://compose` | Disabled | Embedded writing assistance interface. |
+| `chrome-untrusted://ntp-microsoft-auth` | Disabled | Microsoft authentication frame for the New Tab Page. |
+
+## Complete Internal Debugging URL set
+
+The Chrome 159 macOS capture started with the master toggle off. Turning it on
+made 39 of these 41 entries clickable. The two marked “+ feature” still had
+an unmet feature check.
+
+| URL | Gate | Purpose |
+| --- | --- | --- |
+| `chrome://actor-internals` | Internal toggle | Actor/task event diagnostics and trace export. |
+| `chrome://autofill-ml-internals` | Internal toggle | Autofill ML diagnostics. |
+| `chrome://browser-actuator-internals` | Internal toggle + feature | Browser Actuator diagnostics. Both the actuator and its internal UI have separate feature checks. |
+| `chrome://color-pipeline-internals` | Internal toggle | Color-pipeline configuration and experiments. |
+| `chrome://commerce-internals` | Internal toggle | Shopping and commerce service state. |
+| `chrome://content-settings` | Internal toggle | Inspect Chrome's content-setting rules, patterns, and sources. Use `chrome://settings/content` to change site permissions. [History](docs/urls/content-settings.md) · [Guide](docs/guides/site-permissions.md) |
+| `chrome://context-hub` | Internal toggle | Experimental Context Hub diagnostics. |
+| `chrome://contextual-cueing-internals` | Internal toggle | Contextual cue generation and feedback. |
+| `chrome://critical-actions-internals` | Internal toggle | Inspect recorded critical actions. The page opens even when action logging is inactive. [Chromium's page documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/critical_actions/README.md). |
+| `chrome://data-sharing-internals` | Internal toggle | Data-sharing and shared-tab-group service state. |
+| `chrome://discards` | Internal toggle | Tab lifecycle and discard controls. |
+| `chrome://download-internals` | Internal toggle | Download service tasks and state. |
+| `chrome://family-link-user-internals` | Internal toggle | Supervised-user and Family Link state. |
+| `chrome://history-clusters-internals` | Internal toggle | History clustering/Journeys diagnostics. |
+| `chrome://indigo-internals` | Internal toggle | Indigo service status and integration diagnostics. |
+| `chrome://infobar-internals` | Internal toggle | Infobar creation and state diagnostics. |
+| `chrome://interstitials` | Internal toggle | Test and preview security/warning interstitials. |
+| `chrome://local-state` | Internal toggle | Browser-wide Local State preference viewer. |
+| `chrome://location-internals` | Internal toggle | Location service state. |
+| `chrome://media-router-internals` | Internal toggle | Cast/media-router diagnostics. |
+| `chrome://multistep-filter-internals` | Internal toggle + feature | Multi-step filtering diagnostics. |
+| `chrome://network-errors` | Internal toggle | Catalog and preview of network error pages. |
+| `chrome://notebooks-internals` | Internal toggle | Notebooks eligibility and configuration. |
+| `chrome://omnibox-internals` | Internal toggle | Inspect address-bar autocomplete providers, suggestions, and scores. The old `chrome://omnibox` address redirects here. [History](docs/urls/omnibox-internals.md) · [Guide](docs/guides/chrome-urls.md) |
+| `chrome://on-device-internals` | Internal toggle | On-device AI model-service diagnostics. |
+| `chrome://optimization-guide-internals` | Internal toggle | Hints, model downloads, and optimization decisions. |
+| `chrome://page-action-internals` | Internal toggle | Preview address-bar action icons, chips, and their anchored messages. |
+| `chrome://private-ai-internals` | Internal toggle | Private AI service diagnostics. |
+| `chrome://profile-internals` | Internal toggle | Profile attributes and state. |
+| `chrome://regional-capabilities-internals` | Internal toggle | Region-dependent capability state. |
+| `chrome://safe-browsing` | Internal toggle | Safe Browsing databases, logs, and diagnostics. |
+| `chrome://subresource-filter-internals` | Internal toggle | Subresource-filter rules and activation state. |
+| `chrome://tab-strip-internals` | Internal toggle | Tab-strip implementation and state diagnostics. |
+| `chrome://tracing` | Internal toggle | Low-level trace recording/viewing UI. |
+| `chrome://ukm` | Internal toggle | URL-keyed metrics state. |
+| `chrome://unexportable-keys-internals` | Internal toggle | Hardware-backed/unexportable key service state. |
+| `chrome://user-actions` | Internal toggle | Live user-action metric events. |
+| `chrome://user-education-internals` | Internal toggle | Feature promos, tutorials, and user-education state. |
+| `chrome://webrtc-logs` | Internal toggle | Stored WebRTC diagnostic logs. |
+| `chrome://webui-gallery` | Internal toggle | Chrome WebUI component gallery. |
+| `chrome://webuijserror` | Internal toggle | Intentionally raises a WebUI JavaScript error for testing. |
+
+## Special routes, aliases, and embedded surfaces
+
+| URL | Status | Note |
+| --- | --- | --- |
+| `chrome://about` | Legacy alias | Alias for `chrome://chrome-urls`. |
+| `chrome://help` | Settings route | Opens About Chrome/update UI through Settings. |
+| `chrome://internals/session-service` | Available | The implemented Session Service diagnostic page. The bare `chrome://internals` host is registered but is not a general-purpose hub. |
+| `chrome://newtab` | Special route | The New Tab Page is selected by Chrome configuration; the runtime registration can appear disabled even though opening a new tab works. |
+| `chrome://organizer-panel.top-chrome` | Flow/embedded | Chrome's organizer panel. The host appears in the Stable list as a browser-owned panel. |
+| `chrome://traces-internals` | Legacy alias | Compatibility alias for `chrome://traces`. |
+| `*.top-chrome` hosts | Flow/embedded | Side panels, toolbar surfaces, bubbles, and other browser-owned UI. |
+| `chrome-untrusted://...` hosts | Flow/embedded | Isolated subframes used by trusted Chrome UI. They are captured in the snapshot but generally are not standalone menus. |
+
+## Removed, renamed, and easily misunderstood pages
+
+The July guide listed `chrome://iwa-dev`, `chrome://notebooks-internals`, and
+`chrome://organizer-panel.top-chrome` as development-only. All three appear in
+Chrome 159 Stable. The table tracks older addresses that changed or often cause
+confusion. [July Chrome 151 snapshot](data/chrome-151.0.7922.71-macos-arm64.json).
+
+| URL or area | Chrome 159 status | Current guidance |
+| --- | --- | --- |
+| `chrome://sync-confirmation` | **Removed** | Chrome 158 [registered this sign-in dialog](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#413). It left the [Chrome 159 desktop list](docs/releases/chrome-159.md#changes-from-the-previous-release). Use Settings to manage sync. |
+| `chrome://omnibox` | **Legacy alias** | Redirects to `chrome://omnibox-internals`, which requires the internal debugging toggle. Paths, queries, and fragments survive the redirect. [Chromium rename](https://chromium.googlesource.com/chromium/src/+/dc45e295ff43587775c85e7183c509f47e662bfc). [History](docs/urls/omnibox.md) · [Guide](docs/guides/chrome-urls.md) |
+| `chrome://memory-internals` | **Removed** | Chromium retired its old heap-profiling UI. For trace recording, use `chrome://traces`. [Heap-profiler removal](https://chromium.googlesource.com/chromium/src/+/a96d6bdf29f85803872faee47f723d7ff48bda58). |
+| `chrome://content-annotator-internals` | **Removed** | The content-annotation diagnostic page and its logging backend were deleted. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/b097414df3afcaab1a7a24a3c3768a568b050f34). |
+| `chrome://personal-context-internals` | **Removed** | Chromium deleted this unused personal-context diagnostic page. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/6e9684ef2b63a6073ba4a94b0d741e617f5fc006). |
+| `chrome://personal-context-notice`, `chrome://signin-qrcode-bar` | **Removed** | These embedded desktop surfaces were retired. See the [personal-context notice cleanup](https://chromium.googlesource.com/chromium/src/+/c7d83e95379913d05e8ca54c899bf728ae193144) and [sign-in QR banner removal](https://chromium.googlesource.com/chromium/src/+/9430be7e664e9b20e752cd331fa7bf49d166c914). |
+| `chrome://privacy-sandbox-internals` | **Removed** | The page and its subpages were retired before the July capture. [WebUI removal](https://chromium.googlesource.com/chromium/src/+/cd4f2ebcd9198ca2dbbd799906b4706b23a46424). |
+| `chrome://topics-internals`, `chrome://attribution-internals`, `chrome://private-aggregation-internals` | **Removed** | July's snapshot still listed these Privacy Sandbox diagnostics. Chromium removed the [Topics](https://chromium.googlesource.com/chromium/src/+/a99ca4de8389ef68b9c8acd247517c4fa659738a), [Attribution Reporting](https://chromium.googlesource.com/chromium/src/+/de212a08955ad79b0d64edfb9cb2edf6ad5428d0), and [Private Aggregation](https://chromium.googlesource.com/chromium/src/+/063a5015ed40740a35d8bc1d726eaeaf86f74247) pages. |
+| `chrome://net-internals/#events` | **Live viewer retired** | The Events tab shows a removal notice. Other `net-internals` tabs remain available. Use `chrome://net-export` to capture a NetLog. |
+| `chrome://internals` | **Not a hub** | Use the implemented `chrome://internals/session-service` subpath. |
+| `chrome://traces-internals` | **Legacy alias** | Prefer `chrome://traces`; `chrome://tracing` remains a separate internal-debug UI. |
+| `chrome://legion-internals` | **Renamed** | Current name: `chrome://private-ai-internals` ([rename change](https://chromium.googlesource.com/chromium/src/+/302fb77ae999a6cc3fa256d88d005f55402852bb)). |
+
+`chrome://apps` remains an app-home WebUI. Legacy packaged Chrome Apps have a
+separate, phased ChromeOS retirement schedule; see Google's
+[Chrome Apps support timeline](https://support.google.com/chrome/a/answer/15950395)
+instead of treating the whole page as removed.
+
+## Command URLs for Debug
+
+> [!WARNING]
+> The commands below deliberately crash, kill, hang, restart, or apply memory
+> pressure to Chrome processes. This repository records the strings for audit
+> purposes. It does not test them.
+
+| Commands | Effect |
+| --- | --- |
+| `chrome://badcastcrash`, `chrome://inducebrowsercrashforrealz`, `chrome://inducebrowserdcheckforrealz` | Force browser-process crash/check paths. |
+| `chrome://uithreadhang` | Hang the browser UI thread. |
+| `chrome://crash`, `chrome://crash/rust`, `chrome://crashdump`, `chrome://kill` | Crash/kill the current renderer or request a crash dump. |
+| `chrome://crash/browser/member-dereference-after-free`, `chrome://crash/browser/heap-overflow`, `chrome://crash/browser/use-after-free`, `chrome://crash/browser/heap-underflow` | Inject specific browser-process memory faults. |
+| `chrome://crash/gpu/member-dereference-after-free`, `chrome://crash/gpu/heap-overflow`, `chrome://crash/gpu/use-after-free`, `chrome://crash/gpu/heap-underflow` | Inject specific GPU-process memory faults. |
+| `chrome://crash/renderer/member-dereference-after-free`, `chrome://crash/renderer/heap-overflow`, `chrome://crash/renderer/use-after-free`, `chrome://crash/renderer/heap-underflow` | Inject specific renderer-process memory faults. |
+| `chrome://hang`, `chrome://shorthang` | Induce renderer hangs. |
+| `chrome://gpuclean`, `chrome://gpucrash`, `chrome://gpuhang` | Exercise GPU reset/crash/hang paths. |
+| `chrome://memory-exhaust`, `chrome://memory-pressure-critical`, `chrome://memory-pressure-moderate` | Exhaust memory or simulate memory-pressure levels. |
+| `chrome://blink-oom`, `chrome://blink-oom/worker`, `chrome://v8-oom` | Out-of-memory diagnostics listed for Blink and V8. |
+| `chrome://webuijserror` | Raise a WebUI JavaScript error. |
+| `chrome://quit`, `chrome://restart` | Quit or restart the entire browser. |
+
+The command list varies by platform and build. Your installation shows its
+own set under **Command URLs for Debug**.
+
+## Find an answer
+
+- [Why is an internal page missing or disabled?](docs/guides/chrome-urls.md)
+- [How do I check graphics acceleration and video decoding?](docs/guides/gpu.md)
+- [Why do my tabs keep reloading?](docs/guides/tabs.md)
+- [Where did the Events viewer in `chrome://net-internals` go?](docs/guides/network.md)
+- [Which settings does my organization manage?](docs/guides/policy.md)
+- [Where are site permissions and stored data?](docs/guides/site-permissions.md)
+- [Which experiments did I change?](docs/guides/flags.md)
+- [Which exact version of Chrome am I running?](docs/guides/version.md)
+
+## Latest changes
+
+Google announced **159.0.8154.58/.59** for Windows and macOS and **159.0.8154.58** for Linux. Check your installed version at `chrome://version`. [Desktop Stable announcement](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) · [Chrome 160 Early Stable for a limited Windows and Mac rollout](https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html).
 
 In a fresh **Chrome for Testing 159.0.8154.59** profile on macOS arm64, Chrome
 listed **127 Chrome URLs** (114 enabled, 13 disabled), **41 internal debugging
@@ -72,6 +399,7 @@ features it has enabled. Chrome 159 groups entries under three headings.
 
 | Status | Meaning |
 | --- | --- |
+| **Disabled** | Listed without a working link in the captured index. |
 | **Available** | Enabled in the Chrome 159 macOS capture, or directly verified for a subpage. |
 | **Internal toggle** | Requires the master toggle under Internal Debugging Page URLs. |
 | **Feature/profile** | Registered, but usefulness or availability depends on a feature, account, region, policy, or profile state. |
@@ -81,199 +409,6 @@ features it has enabled. Chrome 159 groups entries under three headings.
 | **Legacy alias** | Still resolves, but another host is canonical. |
 | **Removed** | No longer registered in the stated Chrome release. |
 | **Upstream only** | Found in the pinned Chromium development source and absent from the Chrome 159 release source. |
-
-> [!CAUTION]
-> Internal pages can reveal visited origins, account identifiers, device
-> details, local paths, policy values, tokens, model state, and diagnostic
-> logs. Redact exports and screenshots before sharing them. Never try the
-> debug commands in a normal browsing session.
-
-## High-value menus
-
-These are the pages most likely to be useful for routine inspection and
-troubleshooting.
-
-| URL | Status | What it is for |
-| --- | --- | --- |
-| `chrome://chrome-urls` | Available | The installation's dynamically generated master list. |
-| `chrome://version` | Available | Version, revision, OS, user agent, executable/profile paths, and command line. |
-| `chrome://settings` | Available | Main settings UI. |
-| `chrome://settings/help` | Available | About Chrome. Shows the installed version and, in regular Google Chrome, checks for updates. |
-| `chrome://settings/performance` | Available | Memory Saver, Energy Saver, performance alerts, and site exceptions, subject to device support and policy. |
-| `chrome://settings/content` | Available | View and change site permissions. Use `chrome://settings/content/all` to look up one site's permissions and stored data. |
-| `chrome://flags` | Available | Temporary experiments. Flags change or disappear without notice and are not production configuration. |
-| `chrome://components` | Available | Installed component versions and update controls. |
-| `chrome://policy` | Available | Loaded enterprise policies, their sources, scope, and status. |
-| `chrome://management` | Available | Whether Chrome/profile is managed and which management capabilities are active. |
-| `chrome://system` | Available | Browser and operating-system diagnostic data. |
-| `chrome://support-tool` | Feature/profile | Guided collection of selected diagnostic data for support cases. Review and redact any export. |
-| `chrome://crashes` | Available | Local crash records; upload information depends on crash-reporting settings. |
-| `chrome://gpu` | Available | Graphics feature status, driver information, workarounds, and diagnostics. |
-| `chrome://traces` | Available | Current Local Traces UI for scenarios, reports, and trace recording. |
-| `chrome://net-export` | Available | Capture a NetLog for later analysis. Captures can contain sensitive browsing data. |
-| `chrome://webrtc-internals` | Available | Live WebRTC peer-connection, media, and `getUserMedia` diagnostics. |
-| `chrome://media-internals` | Available | Media pipeline players, events, properties, and errors. |
-| `chrome://inspect` | Available | Inspect pages, extensions, workers, and configured remote targets. |
-| `chrome://extensions` | Available | Extension management UI. |
-| `chrome://extensions-internals` | Available | Extension registry and service diagnostics. |
-| `chrome://certificate-manager` | Available | Certificate management backed by Chrome's certificate stack and platform integration. |
-| `chrome://password-manager` | Available | Password Manager UI. |
-| `chrome://sync-internals` | Available | Sync transport, data types, events, and errors. |
-| `chrome://autofill-internals` | Available | Autofill event log and form-filling diagnostics. |
-| `chrome://serviceworker-internals` | Available | Service-worker registrations and state. |
-| `chrome://web-app-internals` | Available | Installed web-app/PWA configuration and diagnostics. |
-| `chrome://dino` | Available | The offline T-Rex game. |
-
-## Current diagnostic pages by area
-
-### Browser, profiles, metrics, and policy
-
-| URL | Status | What it is for |
-| --- | --- | --- |
-| `chrome://accessibility` | Available | Inspect accessibility trees, active assistive technology, and Chrome's accessibility mode. |
-| `chrome://app-service-internals` | Available | Inspect App Service registrations and publishers. The results depend on the OS and installed apps. |
-| `chrome://connectors-internals` | Available | Inspect enterprise connector status, including Device Trust and managed client certificates. |
-| `chrome://credits` | Available | Open-source notices and licenses. |
-| `chrome://device-log` | Available | Events from Bluetooth, USB, networking, and other device subsystems. |
-| `chrome://histograms` | Available | In-memory UMA histogram samples. |
-| `chrome://metrics-internals` | Available | Metrics-service state and logs. |
-| `chrome://prefs-internals` | Available | Effective preference values and stores. Treat the output as sensitive. |
-| `chrome://process-internals` | Available | Site-isolation and process-model diagnostics. |
-| `chrome://profile-internals` | Internal toggle | Profile attributes and state. It appears in both URL lists, but opening it with debugging turned off displays Chrome's disabled-pages notice. |
-| `chrome://signin-internals` | Available | Sign-in, account, token, and identity diagnostics. |
-| `chrome://updater` | Available | Chrome updater state on supported desktop installations. |
-| `chrome://user-actions` | Internal toggle | Live user-action metric names. |
-| `chrome://ukm` | Internal toggle | URL-keyed metrics state and recorded entries. |
-
-### Performance, storage, and rendering
-
-| URL | Status | What it is for |
-| --- | --- | --- |
-| `chrome://blob-internals` | Available | Active blob objects and backing storage. |
-| `chrome://discards` | Internal toggle | Tab lifecycle and manual discard controls. [See the Chrome 159 capture warning](docs/guides/tabs.md). |
-| `chrome://indexeddb-internals` | Available | IndexedDB origins, paths, and metadata. |
-| `chrome://quota-internals` | Available | Storage quota usage and buckets by origin. |
-| `chrome://tracing` | Internal toggle | Low-level tracing UI; separate from the newer Local Traces page. |
-| `chrome://traces-internals` | Legacy alias | Temporary compatibility alias for `chrome://traces`. |
-| `chrome://webnn-internals` | Available | Inspect active WebNN contexts and recorded machine-learning graphs. |
-
-### Network, media, and hardware
-
-| URL | Status | What it is for |
-| --- | --- | --- |
-| `chrome://bluetooth-internals` | Available | Bluetooth adapters, devices, services, and GATT inspection. |
-| `chrome://gcm-internals` | Available | Chrome messaging/registration diagnostics used by push and extensions. The historical GCM name remains in Chrome source. |
-| `chrome://media-engagement` | Available | Per-origin media engagement scores used by browser heuristics. |
-| `chrome://net-internals` | Partially legacy | Proxy, DNS, sockets, HSTS/domain-security policy, shared-dictionary, and utility tools remain. The old live Events/NetLog viewer was removed; use `chrome://net-export`. |
-| `chrome://predictors` | Available | Navigation, preconnect, and resource-prediction state. |
-| `chrome://site-engagement` | Available | Per-origin site engagement scores. |
-| `chrome://translate-internals` | Available | Translate decisions, events, language state, and errors. |
-| `chrome://usb-internals` | Available | USB devices, descriptors, permissions, and testing controls. |
-
-### Apps, accounts, and content
-
-| URL | Status | What it is for |
-| --- | --- | --- |
-| `chrome://apps` | Available | Chrome's app home for installed web apps and, where applicable, legacy Chrome Apps. The page itself is not obsolete. |
-| `chrome://app-settings` | Flow/embedded | Per-app settings surface, normally opened with an app identifier. |
-| `chrome://bookmarks` | Available | Bookmark Manager. |
-| `chrome://craft` | Feature/profile | Listed but disabled in the Chrome 159 capture. Its [Craft feature check](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/craft/craft_ui.cc#22) is independent of the debugging switch. |
-| `chrome://downloads` | Available | Downloads UI. |
-| `chrome://history` | Available | Browsing History UI. |
-| `chrome://iwa-dev` | Available / Feature/profile | Isolated Web App Developer Tool. The page opens in a regular profile. Installing or updating development apps requires IWA developer mode. [Chromium's IWA tool documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/iwa_dev/README.md). |
-| `chrome://ntp-tiles-internals` | Available | See which sites supply the shortcut tiles on the New Tab Page and where Chrome got them. |
-| `chrome://password-manager-internals` | Available | Password-manager event diagnostics. Output can be sensitive. |
-| `chrome://print` | Platform/build | Print Preview in builds that include it; normally opened as part of a print flow. |
-| `chrome://view-cert` | Platform/build / Flow/embedded | Certificate viewer host used from certificate-related UI; direct navigation may be empty or unsupported. |
-
-### AI, ML, suggestions, and experiments
-
-These surfaces are especially volatile. “Available” means the WebUI was
-enabled in the clean test build, not that every underlying model or service was
-eligible.
-
-| URL | Status | What it is for |
-| --- | --- | --- |
-| `chrome://on-device-translation-internals` | Available | On-device Translation API language-pack status and install/uninstall controls. |
-| `chrome://skills` | Feature/profile | Chrome Skills UI; functionality can depend on account, region, rollout, and feature configuration. |
-| `chrome://suggest-internals` | Available | Suggest service configuration, requests, and responses. |
-| `chrome://actor-internals` | Internal toggle | Actor/task execution events and trace export for experimental agentic features. |
-| `chrome://autofill-ml-internals` | Internal toggle | Autofill machine-learning model diagnostics. |
-| `chrome://context-hub` | Internal toggle | Experimental Context Hub diagnostics. |
-| `chrome://contextual-cueing-internals` | Internal toggle | Generated contextual cues, decisions, and debug feedback. |
-| `chrome://on-device-internals` | Internal toggle | Built-in AI model-service status, model state, and diagnostic tools. |
-| `chrome://optimization-guide-internals` | Internal toggle | Optimization Guide hints, models, downloads, and decisions. |
-| `chrome://notebooks-internals` | Internal toggle | Shows Notebooks eligibility and feature configuration for the current profile. |
-| `chrome://private-ai-internals` | Internal toggle | Private AI service diagnostics; this replaced the former `chrome://legion-internals` name. |
-| `chrome://indigo-internals` | Internal toggle | Shows Indigo service status, Gemini in Chrome integration, and loaded prompts. Its configuration was enabled in the test profile. |
-
-## Complete Internal Debugging URL set
-
-The Chrome 159 macOS capture started with the master toggle off. Turning it on
-made 39 of these 41 entries clickable. The two marked “+ feature” still had
-an unmet feature check.
-
-| URL | Gate | Purpose |
-| --- | --- | --- |
-| `chrome://actor-internals` | Internal toggle | Actor/task event diagnostics and trace export. |
-| `chrome://autofill-ml-internals` | Internal toggle | Autofill ML diagnostics. |
-| `chrome://browser-actuator-internals` | Internal toggle + feature | Browser Actuator diagnostics. Both the actuator and its internal UI have separate feature checks. |
-| `chrome://color-pipeline-internals` | Internal toggle | Color-pipeline configuration and experiments. |
-| `chrome://commerce-internals` | Internal toggle | Shopping and commerce service state. |
-| `chrome://content-settings` | Internal toggle | Inspect Chrome's content-setting rules, patterns, and sources. Use `chrome://settings/content` to change site permissions. |
-| `chrome://context-hub` | Internal toggle | Experimental Context Hub diagnostics. |
-| `chrome://contextual-cueing-internals` | Internal toggle | Contextual cue generation and feedback. |
-| `chrome://critical-actions-internals` | Internal toggle | Inspect recorded critical actions. The page opens even when action logging is inactive. [Chromium's page documentation](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/critical_actions/README.md). |
-| `chrome://data-sharing-internals` | Internal toggle | Data-sharing and shared-tab-group service state. |
-| `chrome://discards` | Internal toggle | Tab lifecycle and discard controls. |
-| `chrome://download-internals` | Internal toggle | Download service tasks and state. |
-| `chrome://family-link-user-internals` | Internal toggle | Supervised-user and Family Link state. |
-| `chrome://history-clusters-internals` | Internal toggle | History clustering/Journeys diagnostics. |
-| `chrome://indigo-internals` | Internal toggle | Indigo service status and integration diagnostics. |
-| `chrome://infobar-internals` | Internal toggle | Infobar creation and state diagnostics. |
-| `chrome://interstitials` | Internal toggle | Test and preview security/warning interstitials. |
-| `chrome://local-state` | Internal toggle | Browser-wide Local State preference viewer. |
-| `chrome://location-internals` | Internal toggle | Location service state. |
-| `chrome://media-router-internals` | Internal toggle | Cast/media-router diagnostics. |
-| `chrome://multistep-filter-internals` | Internal toggle + feature | Multi-step filtering diagnostics. |
-| `chrome://network-errors` | Internal toggle | Catalog and preview of network error pages. |
-| `chrome://notebooks-internals` | Internal toggle | Notebooks eligibility and configuration. |
-| `chrome://omnibox-internals` | Internal toggle | Inspect address-bar autocomplete providers, suggestions, and scores. The old `chrome://omnibox` address redirects here. |
-| `chrome://on-device-internals` | Internal toggle | On-device AI model-service diagnostics. |
-| `chrome://optimization-guide-internals` | Internal toggle | Hints, model downloads, and optimization decisions. |
-| `chrome://page-action-internals` | Internal toggle | Preview address-bar action icons, chips, and their anchored messages. |
-| `chrome://private-ai-internals` | Internal toggle | Private AI service diagnostics. |
-| `chrome://profile-internals` | Internal toggle | Profile attributes and state. |
-| `chrome://regional-capabilities-internals` | Internal toggle | Region-dependent capability state. |
-| `chrome://safe-browsing` | Internal toggle | Safe Browsing databases, logs, and diagnostics. |
-| `chrome://subresource-filter-internals` | Internal toggle | Subresource-filter rules and activation state. |
-| `chrome://tab-strip-internals` | Internal toggle | Tab-strip implementation and state diagnostics. |
-| `chrome://tracing` | Internal toggle | Low-level trace recording/viewing UI. |
-| `chrome://ukm` | Internal toggle | URL-keyed metrics state. |
-| `chrome://unexportable-keys-internals` | Internal toggle | Hardware-backed/unexportable key service state. |
-| `chrome://user-actions` | Internal toggle | Live user-action metric events. |
-| `chrome://user-education-internals` | Internal toggle | Feature promos, tutorials, and user-education state. |
-| `chrome://webrtc-logs` | Internal toggle | Stored WebRTC diagnostic logs. |
-| `chrome://webui-gallery` | Internal toggle | Chrome WebUI component gallery. |
-| `chrome://webuijserror` | Internal toggle | Intentionally raises a WebUI JavaScript error for testing. |
-
-## Special routes, aliases, and embedded surfaces
-
-| URL | Status | Note |
-| --- | --- | --- |
-| `chrome://about` | Legacy alias | Alias for `chrome://chrome-urls`. |
-| `chrome://help` | Settings route | Opens About Chrome/update UI through Settings. |
-| `chrome://internals/session-service` | Available | The implemented Session Service diagnostic page. The bare `chrome://internals` host is registered but is not a general-purpose hub. |
-| `chrome://newtab` | Special route | The New Tab Page is selected by Chrome configuration; the runtime registration can appear disabled even though opening a new tab works. |
-| `chrome://organizer-panel.top-chrome` | Flow/embedded | Chrome's organizer panel. The host appears in the Stable list as a browser-owned panel. |
-| `chrome://traces-internals` | Legacy alias | Compatibility alias for `chrome://traces`. |
-| `*.top-chrome` hosts | Flow/embedded | Side panels, toolbar surfaces, bubbles, and other browser-owned UI. |
-| `chrome-untrusted://...` hosts | Flow/embedded | Isolated subframes used by trusted Chrome UI. They are captured in the snapshot but generally are not standalone menus. |
-
-The snapshot preserves all registered flow and embedded hosts, including sign-in
-dialogs, profile setup, tab/search surfaces, Lens, print, data sharing, and GLIC.
-They are not duplicated into the main guide because direct navigation often
-produces an empty or incomplete surface.
 
 ## Platform and build differences
 
@@ -293,58 +428,6 @@ pages compiled for other operating systems and builds.
 Android and ChromeOS have substantial additional host sets. Always use the
 device's own master list instead of mechanically replacing `chrome://` in this
 desktop inventory.
-
-## Removed, renamed, and easily misunderstood pages
-
-The July guide listed `chrome://iwa-dev`, `chrome://notebooks-internals`, and
-`chrome://organizer-panel.top-chrome` as development-only. All three appear in
-Chrome 159 Stable. The table tracks older addresses that changed or often cause
-confusion. [July Chrome 151 snapshot](data/chrome-151.0.7922.71-macos-arm64.json).
-
-| URL or area | Chrome 159 status | Current guidance |
-| --- | --- | --- |
-| `chrome://sync-confirmation` | **Removed** | Chrome 158 [registered this sign-in dialog](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#413). It left the [Chrome 159 desktop list](docs/releases/chrome-159.md#changes-from-the-previous-release). Use Settings to manage sync. |
-| `chrome://omnibox` | **Legacy alias** | Redirects to `chrome://omnibox-internals`, which requires the internal debugging toggle. Paths, queries, and fragments survive the redirect. [Chromium rename](https://chromium.googlesource.com/chromium/src/+/dc45e295ff43587775c85e7183c509f47e662bfc). |
-| `chrome://memory-internals` | **Removed** | Chromium retired its old heap-profiling UI. For trace recording, use `chrome://traces`. [Heap-profiler removal](https://chromium.googlesource.com/chromium/src/+/a96d6bdf29f85803872faee47f723d7ff48bda58). |
-| `chrome://content-annotator-internals` | **Removed** | The content-annotation diagnostic page and its logging backend were deleted. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/b097414df3afcaab1a7a24a3c3768a568b050f34). |
-| `chrome://personal-context-internals` | **Removed** | Chromium deleted this unused personal-context diagnostic page. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/6e9684ef2b63a6073ba4a94b0d741e617f5fc006). |
-| `chrome://personal-context-notice`, `chrome://signin-qrcode-bar` | **Removed** | These embedded desktop surfaces were retired. See the [personal-context notice cleanup](https://chromium.googlesource.com/chromium/src/+/c7d83e95379913d05e8ca54c899bf728ae193144) and [sign-in QR banner removal](https://chromium.googlesource.com/chromium/src/+/9430be7e664e9b20e752cd331fa7bf49d166c914). |
-| `chrome://privacy-sandbox-internals` | **Removed** | The page and its subpages were retired before the July capture. [WebUI removal](https://chromium.googlesource.com/chromium/src/+/cd4f2ebcd9198ca2dbbd799906b4706b23a46424). |
-| `chrome://topics-internals`, `chrome://attribution-internals`, `chrome://private-aggregation-internals` | **Removed** | July's snapshot still listed these Privacy Sandbox diagnostics. Chromium removed the [Topics](https://chromium.googlesource.com/chromium/src/+/a99ca4de8389ef68b9c8acd247517c4fa659738a), [Attribution Reporting](https://chromium.googlesource.com/chromium/src/+/de212a08955ad79b0d64edfb9cb2edf6ad5428d0), and [Private Aggregation](https://chromium.googlesource.com/chromium/src/+/063a5015ed40740a35d8bc1d726eaeaf86f74247) pages. |
-| `chrome://net-internals/#events` | **Live viewer retired** | The Events tab shows a removal notice. Other `net-internals` tabs remain available. Use `chrome://net-export` to capture a NetLog. |
-| `chrome://internals` | **Not a hub** | Use the implemented `chrome://internals/session-service` subpath. |
-| `chrome://traces-internals` | **Legacy alias** | Prefer `chrome://traces`; `chrome://tracing` remains a separate internal-debug UI. |
-| `chrome://legion-internals` | **Renamed** | Current name: `chrome://private-ai-internals` ([rename change](https://chromium.googlesource.com/chromium/src/+/302fb77ae999a6cc3fa256d88d005f55402852bb)). |
-
-`chrome://apps` remains an app-home WebUI. Legacy packaged Chrome Apps have a
-separate, phased ChromeOS retirement schedule; see Google's
-[Chrome Apps support timeline](https://support.google.com/chrome/a/answer/15950395)
-instead of treating the whole page as removed.
-
-## Command URLs for Debug
-
-> [!WARNING]
-> The commands below deliberately crash, kill, hang, restart, or apply memory
-> pressure to Chrome processes. This repository records the strings for audit
-> purposes. It does not test them.
-
-| Commands | Effect |
-| --- | --- |
-| `chrome://badcastcrash`, `chrome://inducebrowsercrashforrealz`, `chrome://inducebrowserdcheckforrealz` | Force browser-process crash/check paths. |
-| `chrome://uithreadhang` | Hang the browser UI thread. |
-| `chrome://crash`, `chrome://crash/rust`, `chrome://crashdump`, `chrome://kill` | Crash/kill the current renderer or request a crash dump. |
-| `chrome://crash/browser/member-dereference-after-free`, `chrome://crash/browser/heap-overflow`, `chrome://crash/browser/use-after-free`, `chrome://crash/browser/heap-underflow` | Inject specific browser-process memory faults. |
-| `chrome://crash/gpu/member-dereference-after-free`, `chrome://crash/gpu/heap-overflow`, `chrome://crash/gpu/use-after-free`, `chrome://crash/gpu/heap-underflow` | Inject specific GPU-process memory faults. |
-| `chrome://crash/renderer/member-dereference-after-free`, `chrome://crash/renderer/heap-overflow`, `chrome://crash/renderer/use-after-free`, `chrome://crash/renderer/heap-underflow` | Inject specific renderer-process memory faults. |
-| `chrome://hang`, `chrome://shorthang` | Induce renderer hangs. |
-| `chrome://gpuclean`, `chrome://gpucrash`, `chrome://gpuhang` | Exercise GPU reset/crash/hang paths. |
-| `chrome://memory-exhaust`, `chrome://memory-pressure-critical`, `chrome://memory-pressure-moderate` | Exhaust memory or simulate memory-pressure levels. |
-| `chrome://blink-oom`, `chrome://blink-oom/worker`, `chrome://v8-oom` | Out-of-memory diagnostics listed for Blink and V8. |
-| `chrome://webuijserror` | Raise a WebUI JavaScript error. |
-| `chrome://quit`, `chrome://restart` | Quit or restart the entire browser. |
-
-The command list varies by platform and build. Your installation shows its
-own set under **Command URLs for Debug**.
 
 ## Chromium development preview
 

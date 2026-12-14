@@ -1,6 +1,8 @@
-# Diagnose tabs that reload
+# Why Chrome tabs reload and how to check Memory Saver and tab discards
 
 [All guides](README.md) · [Tab discards timeline](../screenshots/pages/discards.md) · [Performance settings timeline](../screenshots/pages/settings-performance.md)
+
+Chrome may reload a tab after Memory Saver has freed its memory. Start with **Settings → Performance** and check whether Memory Saver is enabled and whether the site has an exception. A renderer crash can look similar.
 
 > [!CAUTION]
 > On macOS arm64, our [Chrome for Testing 159.0.8154.59 run](../screenshots/builds/chrome-for-testing-159.0.8154.59-macos-arm64.md) closed when the collector opened `chrome://discards` in a temporary profile. We could not verify the page in that build. Start with **Settings → Performance** and the [Chrome 158 capture](../screenshots/pages/discards.md) if you have work open.

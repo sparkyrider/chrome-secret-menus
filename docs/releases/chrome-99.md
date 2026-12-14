@@ -12,6 +12,8 @@ The inventory records what the pinned Chromium source lists or dispatches. Condi
 
 - [Chromium redesigns the Downloads toolbar](../screenshots/visual-changes.md#chromium-redesigns-the-downloads-toolbar)
 
+Related guides · [`chrome://downloads`](../urls/downloads.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 98](chrome-98.md). Entries describe what each captured or source-defined list contains.

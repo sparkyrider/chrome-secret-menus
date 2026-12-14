@@ -14,6 +14,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 
 - [The GPU report lists TreesInViz](../screenshots/visual-changes.md#the-gpu-report-lists-treesinviz)
 
+Related guides · [`chrome://gpu`](../urls/gpu.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 137](chrome-137.md). Entries describe what each captured or source-defined list contains.

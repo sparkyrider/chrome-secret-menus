@@ -1,0 +1,5 @@
+node_modules/
+_site/
+output/playwright/
+.playwright-cli/
+.DS_Store

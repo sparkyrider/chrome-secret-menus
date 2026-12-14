@@ -16,6 +16,8 @@ The test binary reports a different Chromium revision than the desktop Stable fe
 
 - [The GPU report lists Skia Graphite](../screenshots/visual-changes.md#the-gpu-report-lists-skia-graphite)
 
+Related guides · [`chrome://gpu`](../urls/gpu.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 114](chrome-114.md). Entries describe what each captured or source-defined list contains.

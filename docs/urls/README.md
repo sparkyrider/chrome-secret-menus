@@ -88,7 +88,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://chrome` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M145](../releases/chrome-145.md) (15) | [M32](../releases/chrome-32.md) → [M77](../releases/chrome-77.md) (46) | — |
 | `chrome://chrome-finds-internals` | Internal Debugging Page URLs | [M147](../releases/chrome-147.md) → [M154](../releases/chrome-154.md) (8) | — | — |
 | `chrome://chrome-signin` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M145](../releases/chrome-145.md) (15) | — | — |
-| `chrome://chrome-urls` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://chrome-urls`](chrome-urls.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://color-pipeline-internals` | Internal Debugging Page URLs | [M140](../releases/chrome-140.md) → [M159](../releases/chrome-159.md) (20) | — | — |
 | `chrome://comments-side-panel.top-chrome` | Chrome URL index hosts | [M140](../releases/chrome-140.md) → [M159](../releases/chrome-159.md) (20) | — | — |
 | `chrome://commerce-internals` | Chrome URL index hosts · Internal Debugging Page URLs | [M115](../releases/chrome-115.md) → [M159](../releases/chrome-159.md) (43) | [M120](../releases/chrome-120.md) → [M121](../releases/chrome-121.md) (2) | — |
@@ -100,13 +100,13 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://connectors-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M96](../releases/chrome-96.md) → [M121](../releases/chrome-121.md) (19) | — |
 | `chrome://constrained-test` | Chrome URL index hosts | [M146](../releases/chrome-146.md) → [M159](../releases/chrome-159.md) (14) | — | — |
 | `chrome://content-annotator-internals` | Internal Debugging Page URLs | [M147](../releases/chrome-147.md) → [M153](../releases/chrome-153.md) (7) | — | — |
-| `chrome://content-settings` | Internal Debugging Page URLs | [M153](../releases/chrome-153.md) → [M159](../releases/chrome-159.md) (7) | — | — |
+| [`chrome://content-settings`](content-settings.md) | Internal Debugging Page URLs | [M153](../releases/chrome-153.md) → [M159](../releases/chrome-159.md) (7) | — | — |
 | `chrome://context-hub` | Internal Debugging Page URLs | [M150](../releases/chrome-150.md) → [M159](../releases/chrome-159.md) (10) | — | — |
 | `chrome://contextual-cueing-internals` | Internal Debugging Page URLs | [M151](../releases/chrome-151.md) → [M159](../releases/chrome-159.md) (9) | — | — |
 | `chrome://contextual-tasks` | Chrome URL index hosts | [M142](../releases/chrome-142.md) → [M159](../releases/chrome-159.md) (18) | — | — |
 | `chrome://conversion-internals` | Chrome URL index hosts | — | [M84](../releases/chrome-84.md) → [M99](../releases/chrome-99.md) (16) | — |
 | `chrome://copresence` | Chrome URL index hosts | — | [M41](../releases/chrome-41.md) → [M53](../releases/chrome-53.md) (13) | — |
-| `chrome://craft` | Chrome URL index hosts | [M159](../releases/chrome-159.md) | — | — |
+| [`chrome://craft`](craft.md) | Chrome URL index hosts | [M159](../releases/chrome-159.md) | — | — |
 | `chrome://crash` | Commands listed for debugging | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://crash/browser/heap-overflow` | Commands listed for debugging | [M151](../releases/chrome-151.md) → [M159](../releases/chrome-159.md) (9) | — | — |
 | `chrome://crash/browser/heap-underflow` | Commands listed for debugging | [M151](../releases/chrome-151.md) → [M159](../releases/chrome-159.md) (9) | — | — |
@@ -124,7 +124,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://crash/rust` | Commands listed for debugging | [M117](../releases/chrome-117.md) → [M159](../releases/chrome-159.md) (41) | [M112](../releases/chrome-112.md) → [M121](../releases/chrome-121.md) (3) | — |
 | `chrome://crash/rust-overflow` | Commands listed for debugging | — | [M112](../releases/chrome-112.md) → [M121](../releases/chrome-121.md) (3) | — |
 | `chrome://crashdump` | Commands listed for debugging | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M37](../releases/chrome-37.md) → [M121](../releases/chrome-121.md) (77) | — |
-| `chrome://crashes` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://crashes`](crashes.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://credits` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://critical-actions-internals` | Internal Debugging Page URLs | [M155](../releases/chrome-155.md) → [M159](../releases/chrome-159.md) (5) | — | — |
 | `chrome://cross-device-signin-qr-bubble` | Chrome URL index hosts | [M151](../releases/chrome-151.md) → [M159](../releases/chrome-159.md) (9) | — | — |
@@ -139,11 +139,11 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://devices` | Chrome URL index hosts | — | [M32](../releases/chrome-32.md) → [M96](../releases/chrome-96.md) (64) | — |
 | `chrome://diagnostics` | Chrome URL index hosts | — | [M22](../releases/chrome-22.md) → [M32](../releases/chrome-32.md) (11) | — |
 | `chrome://dino` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M56](../releases/chrome-56.md) → [M121](../releases/chrome-121.md) (58) | — |
-| `chrome://discards` | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M16](../releases/chrome-16.md) → [M121](../releases/chrome-121.md) (98) | — |
+| [`chrome://discards`](discards.md) | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M16](../releases/chrome-16.md) → [M121](../releases/chrome-121.md) (98) | — |
 | `chrome://dlp-internals` | Chrome URL index hosts | — | [M120](../releases/chrome-120.md) → [M121](../releases/chrome-121.md) (2) | — |
 | `chrome://dns` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M68](../releases/chrome-68.md) (55) | — |
 | `chrome://download-internals` | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M63](../releases/chrome-63.md) → [M121](../releases/chrome-121.md) (51) | — |
-| `chrome://downloads` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://downloads`](downloads.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://drive-internals` | Chrome URL index hosts | — | [M22](../releases/chrome-22.md) → [M121](../releases/chrome-121.md) (92) | — |
 | `chrome://drive-picker-host` | Chrome URL index hosts | [M149](../releases/chrome-149.md) → [M159](../releases/chrome-159.md) (11) | — | — |
 | `chrome://eoc-internals` | Chrome URL index hosts | — | [M69](../releases/chrome-69.md) → [M75](../releases/chrome-75.md) (7) | — |
@@ -155,14 +155,14 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://feature-showcase` | Chrome URL index hosts | [M149](../releases/chrome-149.md) → [M159](../releases/chrome-159.md) (11) | — | — |
 | `chrome://feedback` | Chrome URL index hosts | [M125](../releases/chrome-125.md) → [M159](../releases/chrome-159.md) (35) | — | — |
 | `chrome://first-run` | Chrome URL index hosts | — | [M31](../releases/chrome-31.md) → [M88](../releases/chrome-88.md) (57) | — |
-| `chrome://flags` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://flags`](flags.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://flash` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M72](../releases/chrome-72.md) (59) | — |
 | `chrome://floc-internals` | Chrome URL index hosts | — | [M93](../releases/chrome-93.md) → [M99](../releases/chrome-99.md) (7) | — |
 | `chrome://gcm-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M34](../releases/chrome-34.md) → [M121](../releases/chrome-121.md) (80) | — |
 | `chrome://glic` | Chrome URL index hosts | [M133](../releases/chrome-133.md) → [M159](../releases/chrome-159.md) (27) | — | — |
 | `chrome://glic-experimental-opt-in` | Chrome URL index hosts | [M150](../releases/chrome-150.md) → [M159](../releases/chrome-159.md) (10) | — | — |
 | `chrome://glic-fre` | Chrome URL index hosts | [M135](../releases/chrome-135.md) → [M148](../releases/chrome-148.md) (14) | — | — |
-| `chrome://gpu` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M26](../releases/chrome-26.md) → [M121](../releases/chrome-121.md) (88) | — |
+| [`chrome://gpu`](gpu.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M26](../releases/chrome-26.md) → [M121](../releases/chrome-121.md) (88) | — |
 | `chrome://gpu-internals` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M25](../releases/chrome-25.md) (12) | — |
 | `chrome://gpu-java-crash` | Commands listed for debugging | — | [M58](../releases/chrome-58.md) → [M121](../releases/chrome-121.md) (56) | — |
 | `chrome://gpuclean` | Commands listed for debugging | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
@@ -172,7 +172,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://heapcorruptioncrash` | Commands listed for debugging | — | [M70](../releases/chrome-70.md) → [M121](../releases/chrome-121.md) (44) | — |
 | `chrome://help` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M134](../releases/chrome-134.md) (20) | [M32](../releases/chrome-32.md) → [M121](../releases/chrome-121.md) (82) | — |
 | `chrome://histograms` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (94) | — |
-| `chrome://history` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://history`](history.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://history-clusters-internals` | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M102](../releases/chrome-102.md) → [M121](../releases/chrome-121.md) (13) | — |
 | `chrome://history-clusters-side-panel.top-chrome` | Chrome URL index hosts | [M128](../releases/chrome-128.md) → [M159](../releases/chrome-159.md) (32) | — | — |
 | `chrome://history-side-panel.top-chrome` | Chrome URL index hosts | [M136](../releases/chrome-136.md) → [M159](../releases/chrome-159.md) (24) | — | — |
@@ -198,7 +198,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://intro` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
 | `chrome://invalidations` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M118](../releases/chrome-118.md) (6) | [M34](../releases/chrome-34.md) → [M112](../releases/chrome-112.md) (78) | — |
 | `chrome://ipc` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M40](../releases/chrome-40.md) (27) | — |
-| `chrome://iwa-dev` | Chrome URL index hosts | [M152](../releases/chrome-152.md) → [M159](../releases/chrome-159.md) (8) | — | — |
+| [`chrome://iwa-dev`](iwa-dev.md) | Chrome URL index hosts | [M152](../releases/chrome-152.md) → [M159](../releases/chrome-159.md) (8) | — | — |
 | `chrome://java-crash` | Commands listed for debugging | — | [M57](../releases/chrome-57.md) → [M121](../releases/chrome-121.md) (57) | — |
 | `chrome://keyboardoverlay` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M71](../releases/chrome-71.md) (58) | — |
 | `chrome://kill` | Commands listed for debugging | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
@@ -212,9 +212,9 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://login` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M63](../releases/chrome-63.md) (50) | — |
 | `chrome://machine-learning-internals` | Chrome URL index hosts | — | [M76](../releases/chrome-76.md) → [M91](../releases/chrome-91.md) (15) | — |
 | `chrome://managed-user-profile-notice` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
-| `chrome://management` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M75](../releases/chrome-75.md) → [M121](../releases/chrome-121.md) (39) | — |
+| [`chrome://management`](management.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M75](../releases/chrome-75.md) → [M121](../releases/chrome-121.md) (39) | — |
 | `chrome://media-engagement` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M61](../releases/chrome-61.md) → [M121](../releases/chrome-121.md) (53) | — |
-| `chrome://media-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M15](../releases/chrome-15.md) → [M121](../releases/chrome-121.md) (99) | — |
+| [`chrome://media-internals`](media-internals.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M15](../releases/chrome-15.md) → [M121](../releases/chrome-121.md) (99) | — |
 | `chrome://media-router-internals` | Chrome URL index hosts · Internal Debugging Page URLs | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
 | `chrome://memories` | Chrome URL index hosts | — | [M90](../releases/chrome-90.md) → [M93](../releases/chrome-93.md) (4) | — |
 | `chrome://memory` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M50](../releases/chrome-50.md) (37) | — |
@@ -225,8 +225,8 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://metrics-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M110](../releases/chrome-110.md) → [M121](../releases/chrome-121.md) (5) | — |
 | `chrome://multistep-filter-internals` | Internal Debugging Page URLs | [M150](../releases/chrome-150.md) → [M159](../releases/chrome-159.md) (10) | — | — |
 | `chrome://nacl` | Chrome URL index hosts | — | [M23](../releases/chrome-23.md) → [M121](../releases/chrome-121.md) (91) | — |
-| `chrome://net-export` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M26](../releases/chrome-26.md) → [M121](../releases/chrome-121.md) (88) | — |
-| `chrome://net-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://net-export`](net-export.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M26](../releases/chrome-26.md) → [M121](../releases/chrome-121.md) (88) | — |
+| [`chrome://net-internals`](net-internals.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://network` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://network-action-predictor` | Chrome URL index hosts | — | [M18](../releases/chrome-18.md) → [M19](../releases/chrome-19.md) (2) | — |
 | `chrome://network-error` | Chrome URL index hosts | — | [M49](../releases/chrome-49.md) → [M96](../releases/chrome-96.md) (47) | — |
@@ -238,9 +238,9 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://notebooks-internals` | Internal Debugging Page URLs | [M152](../releases/chrome-152.md) → [M159](../releases/chrome-159.md) (8) | — | — |
 | `chrome://ntp-tiles-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M57](../releases/chrome-57.md) → [M121](../releases/chrome-121.md) (57) | — |
 | `chrome://offline-internals` | Chrome URL index hosts | — | [M53](../releases/chrome-53.md) → [M121](../releases/chrome-121.md) (61) | — |
-| `chrome://omnibox` | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M156](../releases/chrome-156.md) (42) | [M18](../releases/chrome-18.md) → [M121](../releases/chrome-121.md) (96) | — |
+| [`chrome://omnibox`](omnibox.md) | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M156](../releases/chrome-156.md) (42) | [M18](../releases/chrome-18.md) → [M121](../releases/chrome-121.md) (96) | — |
 | `chrome://omnibox-everywhere.top-chrome` | Chrome URL index hosts | [M151](../releases/chrome-151.md) → [M159](../releases/chrome-159.md) (9) | — | — |
-| `chrome://omnibox-internals` | Internal Debugging Page URLs | [M157](../releases/chrome-157.md) → [M159](../releases/chrome-159.md) (3) | — | — |
+| [`chrome://omnibox-internals`](omnibox-internals.md) | Internal Debugging Page URLs | [M157](../releases/chrome-157.md) → [M159](../releases/chrome-159.md) (3) | — | — |
 | `chrome://omnibox-popup.top-chrome` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
 | `chrome://on-device-internals` | Chrome URL index hosts · Internal Debugging Page URLs | [M122](../releases/chrome-122.md) → [M159](../releases/chrome-159.md) (38) | [M120](../releases/chrome-120.md) → [M121](../releases/chrome-121.md) (2) | — |
 | `chrome://on-device-translation-internals` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
@@ -256,7 +256,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://personal-context-internals` | Internal Debugging Page URLs | [M150](../releases/chrome-150.md) → [M152](../releases/chrome-152.md) (3) | — | — |
 | `chrome://personal-context-notice` | Chrome URL index hosts | [M150](../releases/chrome-150.md) → [M152](../releases/chrome-152.md) (3) | — | — |
 | `chrome://plugins` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M56](../releases/chrome-56.md) (43) | — |
-| `chrome://policy` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M19](../releases/chrome-19.md) → [M121](../releases/chrome-121.md) (95) | — |
+| [`chrome://policy`](policy.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M19](../releases/chrome-19.md) → [M121](../releases/chrome-121.md) (95) | — |
 | `chrome://popular-sites-internals` | Chrome URL index hosts | — | [M51](../releases/chrome-51.md) → [M60](../releases/chrome-60.md) (10) | — |
 | `chrome://power` | Chrome URL index hosts | — | [M34](../releases/chrome-34.md) → [M121](../releases/chrome-121.md) (80) | — |
 | `chrome://ppapiflashcrash` | Commands listed for debugging | — | [M26](../releases/chrome-26.md) → [M96](../releases/chrome-96.md) (70) | — |
@@ -291,7 +291,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://serviceworker-internals` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M35](../releases/chrome-35.md) → [M121](../releases/chrome-121.md) (79) | — |
 | `chrome://session-service-internals` | Chrome URL index hosts | — | [M90](../releases/chrome-90.md) → [M91](../releases/chrome-91.md) (2) | — |
 | `chrome://sessions` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M20](../releases/chrome-20.md) (7) | — |
-| `chrome://settings` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://settings`](settings.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://shopping-insights-side-panel.top-chrome` | Chrome URL index hosts | [M126](../releases/chrome-126.md) → [M159](../releases/chrome-159.md) (34) | — | — |
 | `chrome://shorthang` | Commands listed for debugging | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://signin-dice-web-intercept.top-chrome` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
@@ -337,7 +337,7 @@ Use browser Find to look up a URL. The linked release pages show its inventory g
 | `chrome://user-actions` | Chrome URL index hosts · Internal Debugging Page URLs | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M25](../releases/chrome-25.md) → [M121](../releases/chrome-121.md) (89) | — |
 | `chrome://user-education-internals` | Chrome URL index hosts · Internal Debugging Page URLs | [M133](../releases/chrome-133.md) → [M159](../releases/chrome-159.md) (27) | — | — |
 | `chrome://v8-oom` | Commands listed for debugging | [M156](../releases/chrome-156.md) → [M159](../releases/chrome-159.md) (4) | — | — |
-| `chrome://version` | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
+| [`chrome://version`](version.md) | Chrome URL index hosts | [M113](../releases/chrome-113.md) → [M159](../releases/chrome-159.md) (45) | [M14](../releases/chrome-14.md) → [M121](../releases/chrome-121.md) (100) | — |
 | `chrome://view-cert` | Chrome URL index hosts | [M131](../releases/chrome-131.md) → [M159](../releases/chrome-159.md) (29) | — | — |
 | `chrome://view-http-cache` | Chrome URL index hosts | — | [M14](../releases/chrome-14.md) → [M65](../releases/chrome-65.md) (52) | — |
 | `chrome://voicesearch` | Chrome URL index hosts | — | [M38](../releases/chrome-38.md) → [M63](../releases/chrome-63.md) (26) | — |

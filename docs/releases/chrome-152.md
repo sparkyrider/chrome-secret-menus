@@ -14,6 +14,8 @@ The WebUI index reports configuration state. Internal debugging pages have a sep
 
 - [NetLog export offers NDJSON](../screenshots/visual-changes.md#netlog-export-offers-ndjson)
 
+Related guides · [`chrome://net-export`](../urls/net-export.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 151](chrome-151.md). Entries describe what each captured or source-defined list contains.

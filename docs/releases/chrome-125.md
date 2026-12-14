@@ -14,6 +14,8 @@ This build displayed the legacy index. It reported list membership for linked pa
 
 - [Downloads becomes Download History](../screenshots/visual-changes.md#downloads-becomes-download-history)
 
+Related guides · [`chrome://downloads`](../urls/downloads.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 124](chrome-124.md). Entries describe what each captured or source-defined list contains.

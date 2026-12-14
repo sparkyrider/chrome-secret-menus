@@ -1,6 +1,8 @@
-# Chrome's URL index
+# Why is a page missing or disabled in `chrome://chrome-urls`?
 
 [All guides](README.md) · [URL index screenshot timeline](../screenshots/pages/chrome-urls.md) · [Versioned URL history](../urls/README.md)
+
+A disabled address is registered but unavailable in this profile. A missing one may have moved, been retired or be available only on another platform. Check the [address history](../urls/README.md) and the version in `chrome://version` before changing a setting.
 
 Enter `chrome://chrome-urls` in the address bar. The index reflects the running browser and profile. In the current guide's tested build, the ordinary section shows enabled pages as links and disabled entries as plain text. Open **Internal Debugging Page URLs** to see the separate debugging switch. [Current guide](../../README.md#start-with-chromes-own-list)
 

@@ -14,6 +14,8 @@ This build displayed the legacy index. It reported list membership for linked pa
 
 - [Network Internals adds Shared Dictionaries](../screenshots/visual-changes.md#network-internals-adds-shared-dictionaries)
 
+Related guides · [`chrome://net-internals`](../urls/net-internals.md)
+
 ## Changes from the previous release
 
 Compared with [Chrome 116](chrome-116.md). Entries describe what each captured or source-defined list contains.

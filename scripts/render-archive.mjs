@@ -2,6 +2,7 @@
 
 import {mkdir, readFile, readdir, writeFile} from 'node:fs/promises';
 import {dirname, join} from 'node:path';
+import {details, detailForView, renderGuide} from './url-guides.mjs';
 import {fileURLToPath} from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -389,6 +390,9 @@ for (const release of all) {
     const reference = captures.find(capture => capture.version === release.representativeVersion &&
       capture.family === 'chrome-for-testing') ?? captures[0];
     const changed = visualChanges.get(milestone) ?? [];
+    const guides = new Set(changed.map(c => detailForView(c.after.page)).filter(Boolean));
+    if (changed.some(c => c.id === 'craft-appears-in-the-url-index')) guides.add('craft');
+    if (milestone === 157) guides.add('omnibox');
     lines.push(
       ...evidenceSummary(selected), '',
       ...(release.inventoryNote ? [release.inventoryNote, ''] : []),
@@ -399,6 +403,8 @@ for (const release of all) {
       ] : []),
       ...(changed.length ? ['## Visual changes', '', ...changed.map(change =>
         `- ${link(change.title, `../screenshots/visual-changes.md#${change.id}`)}`), ''] : []),
+      ...(guides.size ? ['Related guides · ' + [...guides].map(host =>
+        link(code('chrome://' + host), '../urls/' + host + '.md')).join(' · '), ''] : []),
       '## Changes from the previous release', '',
       ...renderDiff(selected, evidence.get(previousMilestone), previousMilestone), '',
       '## URL inventory', '', ...renderInventory(selected),
@@ -436,7 +442,9 @@ function endpoints(observations, kind) {
 
 for (const [url, observations] of [...history.entries()].sort(([left], [right]) => byName(left, right))) {
   const groups = [...new Set(observations.map(observation => inventoryLabels[observation.group]))];
-  indexRows.push([code(url), groups.join(' · '), endpoints(observations, 'runtime'),
+  const host = url.startsWith('chrome://') ? url.slice(9) : '';
+  const hasGuide = Object.hasOwn(details, host);
+  indexRows.push([hasGuide ? link(code(url), host + '.md') : code(url), groups.join(' · '), endpoints(observations, 'runtime'),
     endpoints(observations, 'source'), endpoints(observations, 'contemporary')]);
   const ranges = [];
   const lastRange = new Map();
@@ -452,6 +460,10 @@ for (const [url, observations] of [...history.entries()].sort(([left], [right]) 
     }
   }
   ledger.push({url, ranges});
+  if (hasGuide) {
+    generated.set('docs/urls/' + host + '.md',
+      renderGuide(host, ranges, [...visualChanges.values()].flat(), inventoryLabels, newest));
+  }
 }
 
 generated.set('docs/urls/README.md', [
