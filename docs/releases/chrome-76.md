@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 77 →](chrome-77.md) · [← Chrome 75](chrome-75.md)
 
+**Stable announcement** · [July 30, 2019](https://chromereleases.googleblog.com/2019/07/stable-channel-update-for-desktop_30.html) · Indexed build `76.0.3809.87`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/76.0.3809.87) · [Source inventory JSON](../../data/source/chrome-76.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -144,8 +146,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2019-07-30 · [Chrome Releases](https://chromereleases.googleblog.com/2019/07/stable-channel-update-for-desktop_30.html).
 
 **Indexed build** · `76.0.3809.87`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 45 →](chrome-45.md) · [← Chrome 43](chrome-43.md)
 
+**Stable announcement** · [July 21, 2015](https://chromereleases.googleblog.com/2015/07/stable-channel-update_21.html) · Indexed build `44.0.2403.89`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/44.0.2403.89) · [Source inventory JSON](../../data/source/chrome-44.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -118,8 +120,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2015-07-21 · [Chrome Releases](https://chromereleases.googleblog.com/2015/07/stable-channel-update_21.html).
 
 **Indexed build** · `44.0.2403.89`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 90 →](chrome-90.md) · [← Chrome 88](chrome-88.md)
 
+**Stable announcement** · [March 2, 2021](https://chromereleases.googleblog.com/2021/03/stable-channel-update-for-desktop.html) · Indexed build `89.0.4389.72`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/89.0.4389.72) · [Source inventory JSON](../../data/source/chrome-89.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -179,8 +181,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2021-03-02 · [Chrome Releases](https://chromereleases.googleblog.com/2021/03/stable-channel-update-for-desktop.html).
 
 **Indexed build** · `89.0.4389.72`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

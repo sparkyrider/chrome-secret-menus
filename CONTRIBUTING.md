@@ -101,7 +101,10 @@ The [release archive](docs/README.md) indexes one desktop Stable build per
 milestone and records additional builds in
 [`data/releases/desktop-stable.json`](data/releases/desktop-stable.json).
 Use the official announcement for a public rollout date and preserve
-Chromium Dash's date separately when it has a record. Keep the exact browser
+Chromium Dash's date separately when it has a record. Date each Stable and
+Early Stable announcement beside its source link in the README. Distinguish
+the announcement date from the day you verified a build or captured a screen.
+For code changes, label commit dates separately from release dates. Keep the exact browser
 revision from the runtime capture, including when Chrome for Testing carries a
 different revision from regular Chrome with the same version number.
 
@@ -254,8 +257,8 @@ master list with the latest snapshot and verify generated Markdown, HTML,
 attribution, local links, screenshots, captions, search and the sitemap.
 
 The search index loads on demand and runs locally in the browser. All guide
-content is available as static HTML. The star count uses the same Shields.io
-badge as the README. The site includes no visitor tracking script.
+content is available as static HTML. Both the site and README use Shields.io
+for the GitHub star count. The site includes no visitor tracking script.
 
 ## Publish from the reviewed main branch
 

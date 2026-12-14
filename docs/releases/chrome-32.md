@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 33 →](chrome-33.md) · [← Chrome 31](chrome-31.md)
 
+**Stable announcement** · [January 14, 2014](https://chromereleases.googleblog.com/2014/01/stable-channel-update.html) · Indexed build `32.0.1700.77`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/32.0.1700.77) · [Source inventory JSON](../../data/source/chrome-32.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -117,8 +119,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2014-01-14 · [Chrome Releases](https://chromereleases.googleblog.com/2014/01/stable-channel-update.html).
 
 **Indexed build** · `32.0.1700.77`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

@@ -10,7 +10,7 @@ Paste `chrome://chrome-urls` into Google Chrome's address bar to see its hidden
 menus. `chrome://about` opens the same list.
 
 > **Verified December 14, 2026 · Chrome 159 Stable.**
-> Tested on macOS arm64. [Latest changes](#latest-changes) · [Release archive](docs/README.md)
+> Announced December 8, 2026. Tested on macOS arm64. [Latest changes](#latest-changes) · [Release archive](docs/README.md)
 
 ## Updated Master List
 
@@ -276,25 +276,28 @@ an unmet feature check.
 
 ## Removed, renamed, and easily misunderstood pages
 
-The July guide listed `chrome://iwa-dev`, `chrome://notebooks-internals`, and
+The guide based on the July 30, 2026 capture listed `chrome://iwa-dev`, `chrome://notebooks-internals`, and
 `chrome://organizer-panel.top-chrome` as development-only. All three appear in
 Chrome 159 Stable. The table tracks older addresses that changed or often cause
-confusion. [July Chrome 151 snapshot](data/chrome-151.0.7922.71-macos-arm64.json).
+confusion. [Chrome 151 snapshot](data/chrome-151.0.7922.71-macos-arm64.json).
+
+Dates on Chromium changes indicate when the code landed. A change can reach
+a Chrome Stable release weeks later. [Compare releases](docs/menu-history.md#recent-retirements-renames-and-gates).
 
 | URL or area | Chrome 159 status | Current guidance |
 | --- | --- | --- |
 | `chrome://sync-confirmation` | **Removed** | Chrome 158 [registered this sign-in dialog](https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.36/chrome/browser/ui/webui/chrome_web_ui_configs.cc#413). It left the [Chrome 159 desktop list](docs/releases/chrome-159.md#changes-from-the-previous-release). Use Settings to manage sync. |
-| `chrome://omnibox` | **Legacy alias** | Redirects to `chrome://omnibox-internals`, which requires the internal debugging toggle. Paths, queries, and fragments survive the redirect. [Chromium rename](https://chromium.googlesource.com/chromium/src/+/dc45e295ff43587775c85e7183c509f47e662bfc). [History](docs/urls/omnibox.md) · [Guide](docs/guides/chrome-urls.md) |
-| `chrome://memory-internals` | **Removed** | Chromium retired its old heap-profiling UI. For trace recording, use `chrome://traces`. [Heap-profiler removal](https://chromium.googlesource.com/chromium/src/+/a96d6bdf29f85803872faee47f723d7ff48bda58). |
-| `chrome://content-annotator-internals` | **Removed** | The content-annotation diagnostic page and its logging backend were deleted. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/b097414df3afcaab1a7a24a3c3768a568b050f34). |
-| `chrome://personal-context-internals` | **Removed** | Chromium deleted this unused personal-context diagnostic page. [Chromium removal](https://chromium.googlesource.com/chromium/src/+/6e9684ef2b63a6073ba4a94b0d741e617f5fc006). |
-| `chrome://personal-context-notice`, `chrome://signin-qrcode-bar` | **Removed** | These embedded desktop surfaces were retired. See the [personal-context notice cleanup](https://chromium.googlesource.com/chromium/src/+/c7d83e95379913d05e8ca54c899bf728ae193144) and [sign-in QR banner removal](https://chromium.googlesource.com/chromium/src/+/9430be7e664e9b20e752cd331fa7bf49d166c914). |
-| `chrome://privacy-sandbox-internals` | **Removed** | The page and its subpages were retired before the July capture. [WebUI removal](https://chromium.googlesource.com/chromium/src/+/cd4f2ebcd9198ca2dbbd799906b4706b23a46424). |
-| `chrome://topics-internals`, `chrome://attribution-internals`, `chrome://private-aggregation-internals` | **Removed** | July's snapshot still listed these Privacy Sandbox diagnostics. Chromium removed the [Topics](https://chromium.googlesource.com/chromium/src/+/a99ca4de8389ef68b9c8acd247517c4fa659738a), [Attribution Reporting](https://chromium.googlesource.com/chromium/src/+/de212a08955ad79b0d64edfb9cb2edf6ad5428d0), and [Private Aggregation](https://chromium.googlesource.com/chromium/src/+/063a5015ed40740a35d8bc1d726eaeaf86f74247) pages. |
-| `chrome://net-internals/#events` | **Live viewer retired** | The Events tab shows a removal notice. Other `net-internals` tabs remain available. Use `chrome://net-export` to capture a NetLog. |
+| `chrome://omnibox` | **Legacy alias** | Redirects to `chrome://omnibox-internals`, which requires the internal debugging toggle. Paths, queries, and fragments survive the redirect. [Chromium rename, October 2, 2026](https://chromium.googlesource.com/chromium/src/+/dc45e295ff43587775c85e7183c509f47e662bfc). [History](docs/urls/omnibox.md) · [Guide](docs/guides/chrome-urls.md) |
+| `chrome://memory-internals` | **Removed** | Chromium retired its old heap-profiling UI. For trace recording, use `chrome://traces`. [Heap-profiler removal, August 29, 2026](https://chromium.googlesource.com/chromium/src/+/a96d6bdf29f85803872faee47f723d7ff48bda58). |
+| `chrome://content-annotator-internals` | **Removed** | The content-annotation diagnostic page and its logging backend were deleted. [Chromium removal, August 19, 2026](https://chromium.googlesource.com/chromium/src/+/b097414df3afcaab1a7a24a3c3768a568b050f34). |
+| `chrome://personal-context-internals` | **Removed** | Chromium deleted this unused personal-context diagnostic page. [Chromium removal, August 4, 2026](https://chromium.googlesource.com/chromium/src/+/6e9684ef2b63a6073ba4a94b0d741e617f5fc006). |
+| `chrome://personal-context-notice`, `chrome://signin-qrcode-bar` | **Removed** | These embedded desktop surfaces were retired. See the [personal-context notice cleanup, July 30, 2026](https://chromium.googlesource.com/chromium/src/+/c7d83e95379913d05e8ca54c899bf728ae193144) and [sign-in QR banner removal, July 7, 2026](https://chromium.googlesource.com/chromium/src/+/9430be7e664e9b20e752cd331fa7bf49d166c914). |
+| `chrome://privacy-sandbox-internals` | **Removed** | The page and its subpages were absent from the July 30, 2026 capture. [WebUI removal, June 9, 2026](https://chromium.googlesource.com/chromium/src/+/cd4f2ebcd9198ca2dbbd799906b4706b23a46424). |
+| `chrome://topics-internals`, `chrome://attribution-internals`, `chrome://private-aggregation-internals` | **Removed** | The July 30, 2026 snapshot of Chrome 151 still listed these diagnostics. Chromium removed the [Topics, July 21, 2026](https://chromium.googlesource.com/chromium/src/+/a99ca4de8389ef68b9c8acd247517c4fa659738a), [Attribution Reporting, July 14, 2026](https://chromium.googlesource.com/chromium/src/+/de212a08955ad79b0d64edfb9cb2edf6ad5428d0), and [Private Aggregation, July 16, 2026](https://chromium.googlesource.com/chromium/src/+/063a5015ed40740a35d8bc1d726eaeaf86f74247) pages. |
+| `chrome://net-internals/#events` | **Live viewer retired** | The Events tab shows a removal notice. Other `net-internals` tabs remain available. [Events viewer removal, September 21, 2018](https://chromium.googlesource.com/chromium/src/+/6d4874c7df2f10eec4c4dbe7d65ec6416b3eb14d). Use `chrome://net-export` to capture a NetLog. |
 | `chrome://internals` | **Not a hub** | Use the implemented `chrome://internals/session-service` subpath. |
 | `chrome://traces-internals` | **Legacy alias** | Prefer `chrome://traces`; `chrome://tracing` remains a separate internal-debug UI. |
-| `chrome://legion-internals` | **Renamed** | Current name: `chrome://private-ai-internals` ([rename change](https://chromium.googlesource.com/chromium/src/+/302fb77ae999a6cc3fa256d88d005f55402852bb)). |
+| `chrome://legion-internals` | **Renamed** | Use `chrome://private-ai-internals`. [Chromium rename, February 26, 2026](https://chromium.googlesource.com/chromium/src/+/302fb77ae999a6cc3fa256d88d005f55402852bb). |
 
 `chrome://apps` remains an app-home WebUI. Legacy packaged Chrome Apps have a
 separate, phased ChromeOS retirement schedule; see Google's
@@ -339,12 +342,13 @@ own set under **Command URLs for Debug**.
 
 ## Latest changes
 
-Google announced **159.0.8154.58/.59** for Windows and macOS and **159.0.8154.58** for Linux. Check your installed version at `chrome://version`. [Desktop Stable announcement](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) · [Chrome 160 Early Stable for a limited Windows and Mac rollout](https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html).
+- **December 8, 2026** · Google [announced Chrome 159 Stable](https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html) for Windows and macOS (**159.0.8154.58** and **159.0.8154.59**) and Linux (**159.0.8154.58**).
+- **December 9, 2026** · Google [announced Chrome 160 Early Stable](https://chromereleases.googleblog.com/2026/12/early-stable-update-for-desktop_01645175185.html) for a small percentage of Windows and macOS users (**160.0.8195.19** and **160.0.8195.20**).
+- **December 14, 2026** · We verified the master list using a fresh **Chrome for Testing 159.0.8154.59** profile on macOS arm64. Check your installed version at `chrome://version`.
 
-In a fresh **Chrome for Testing 159.0.8154.59** profile on macOS arm64, Chrome
-listed **127 Chrome URLs** (114 enabled, 13 disabled), **41 internal debugging
+Chrome listed **127 Chrome URLs** (114 enabled, 13 disabled), **41 internal debugging
 entries** (39 configuration-enabled, 2 disabled), and **34 debug commands**.
-[Complete December snapshot](data/chrome-159.0.8154.59-macos-arm64.json).
+[December 14, 2026 snapshot](data/chrome-159.0.8154.59-macos-arm64.json).
 
 **What changed since Chrome 158?** The total stayed at 127. The regular list
 gained `chrome://craft` as a disabled entry and lost `chrome://sync-confirmation`.
@@ -421,7 +425,7 @@ pages compiled for other operating systems and builds.
 | `chrome://sandbox` | Windows, Linux, ChromeOS, and Android; not macOS. |
 | `chrome://linux-proxy-config` | Linux, ChromeOS, and OpenBSD. |
 | `chrome://unexportable-keys-internals` | macOS in Chrome 159. |
-| `chrome://chrome-finds-internals` | Chrome 159 registers this diagnostic under its Android build guard. It was also listed in the July desktop capture. [Registration in Chrome 159](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/chrome_web_ui_configs.cc#353). |
+| `chrome://chrome-finds-internals` | Chrome 159 registers this diagnostic under its Android build guard. It was also listed in the July 30, 2026 desktop capture. [Registration in Chrome 159](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/chrome_web_ui_configs.cc#353). |
 | `chrome://webxr-internals` | Builds with WebXR/VR support. |
 | `chrome://print`, extension pages, certificate UI | Depend on their corresponding build features. |
 
@@ -431,7 +435,7 @@ desktop inventory.
 
 ## Chromium development preview
 
-The [December 14 Chromium development revision](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ui/webui/chrome_web_ui_configs.cc#379)
+The [Chromium development revision from December 14, 2026](https://chromium.googlesource.com/chromium/src/+/05a820871ae45f77e447e7a0700cdd3545409c63/chrome/browser/ui/webui/chrome_web_ui_configs.cc#379)
 includes the following **upstream only** examples. They are absent from the
 Chrome 159 desktop registrations and the tested index.
 

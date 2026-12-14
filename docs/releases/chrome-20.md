@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 21 →](chrome-21.md) · [← Chrome 19](chrome-19.md)
 
+**Stable announcement** · [June 26, 2012](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html) · Indexed build `20.0.1132.43`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/20.0.1132.43) · [Source inventory JSON](../../data/source/chrome-20.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -96,8 +98,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://gpuhang` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2012-06-26 · [Chrome Releases](https://chromereleases.googleblog.com/2012/06/stable-channel-update_26.html).
 
 **Indexed build** · `20.0.1132.43`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 23 →](chrome-23.md) · [← Chrome 21](chrome-21.md)
 
+**Stable announcement** · [September 25, 2012](https://chromereleases.googleblog.com/2012/09/stable-channel-update_25.html) · Indexed build `22.0.1229.79`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/22.0.1229.79) · [Source inventory JSON](../../data/source/chrome-22.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -97,8 +99,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://gpuhang` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2012-09-25 · [Chrome Releases](https://chromereleases.googleblog.com/2012/09/stable-channel-update_25.html).
 
 **Indexed build** · `22.0.1229.79`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

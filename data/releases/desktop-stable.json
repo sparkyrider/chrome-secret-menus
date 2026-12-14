@@ -16155,7 +16155,7 @@
         "date": "2020-03-26",
         "url": "https://blog.chromium.org/2020/03/chrome-and-chrome-os-release-updates.html"
       },
-      "inventoryNote": "Google canceled Chrome 82 in March 2020 and moved its work into Chrome 83."
+      "inventoryNote": "Google canceled Chrome 82 and moved its work into Chrome 83."
     },
     {
       "milestone": 81,

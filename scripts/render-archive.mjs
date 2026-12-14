@@ -2,6 +2,7 @@
 
 import {mkdir, readFile, readdir, writeFile} from 'node:fs/promises';
 import {dirname, join} from 'node:path';
+import {calendarDate} from './release-date.mjs';
 import {details, detailForView, renderGuide} from './url-guides.mjs';
 import {fileURLToPath} from 'node:url';
 
@@ -225,7 +226,7 @@ function evidenceSummary(selected) {
     ? 'This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it.'
     : 'The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture.';
   return [
-    `**Evidence** · Exact Chrome for Testing ${code(record.capture.version)} · macOS arm64 · ${record.verifiedOn} · ${link('Snapshot JSON', '../../' + selected.path)} · ${link('Official test binary', download)}.`,
+    `**Evidence** · Exact Chrome for Testing ${code(record.capture.version)} · macOS arm64 · Verified ${calendarDate(record.verifiedOn)} · ${link('Snapshot JSON', '../../' + selected.path)} · ${link('Official test binary', download)}.`,
     '',
     `**Chromium revision** · ${link(code(record.capture.chromiumRevision), sourceLink(record.capture.chromiumRevision))}.`,
     '',
@@ -298,13 +299,19 @@ function renderRevision(revision) {
     : link(code(revision.slice(0, 12)), sourceLink(revision));
 }
 
-function renderBuilds(release) {
-  const {representativeVersion, builds, announcement} = release;
-  const lines = [];
-  if (announcement) {
-    const label = announcement.scope === 'milestone' ? 'Milestone announcement' : 'Announcement for the indexed build';
-    lines.push(`**${label}** · ${announcement.date} · ${link('Chrome Releases', announcement.url)}.`, '');
+function renderAnnouncement({status, representativeVersion, announcement}) {
+  if (!announcement) return [];
+  const date = link(calendarDate(announcement.date), announcement.url);
+  if (status === 'skipped') return [`**Cancellation announced** · ${date}`, ''];
+  if (announcement.scope === 'milestone') {
+    return [`**Milestone announced** · ${date}. The post does not confirm the exact indexed patch ${code(representativeVersion)}.`, ''];
   }
+  return [`**Stable announcement** · ${date} · Indexed build ${code(representativeVersion)}`, ''];
+}
+
+function renderBuilds(release) {
+  const {representativeVersion, builds} = release;
+  const lines = [];
   lines.push(`**Indexed build** · ${code(representativeVersion)}. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.`, '');
   lines.push(...table(
     ['Platform', 'Version', 'Record date (UTC for Dash)', 'Previous feed version', 'Chromium revision', 'Source'],
@@ -368,7 +375,7 @@ for (let upperRange = rangeStart; upperRange >= 1; upperRange -= 25) {
 generated.set('docs/README.md', overview.join('\n'));
 
 for (const release of all) {
-  const {milestone, status, announcement} = release;
+  const {milestone, status} = release;
   const previousMilestone = byMilestone.get(milestone - 1)?.status === 'skipped' ? milestone - 2 : milestone - 1;
   const nav = [
     link('Release archive', '../README.md'),
@@ -377,11 +384,10 @@ for (const release of all) {
     byMilestone.has(milestone + 1) && link(`Chrome ${milestone + 1} →`, page(milestone + 1)),
     byMilestone.has(milestone - 1) && link(`← Chrome ${milestone - 1}`, page(milestone - 1)),
   ].filter(Boolean).join(' · ');
-  const lines = [`# Chrome ${milestone}`, '', nav, ''];
+  const lines = [`# Chrome ${milestone}`, '', nav, '', ...renderAnnouncement(release)];
   if (status === 'skipped') {
     lines.push(
       release.inventoryNote ?? 'Google skipped this Stable milestone.',
-      link('Chromium release schedule announcement', announcement.url),
       '',
     );
   } else {

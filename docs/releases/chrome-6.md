@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 7 →](chrome-7.md) · [← Chrome 5](chrome-5.md)
 
+**Stable announcement** · [September 2, 2010](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html) · Indexed build `6.0.472.53`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/6.0.472.53) · [Source inventory JSON](../../data/source/chrome-6.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -44,8 +46,6 @@ Compared with [Chrome 5](chrome-5.md). Entries describe what each captured or so
 | `about:system` | `defined(OS_CHROMEOS)` |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2010-09-02 · [Chrome Releases](https://chromereleases.googleblog.com/2010/09/stable-and-beta-channel-updates.html).
 
 **Indexed build** · `6.0.472.53`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

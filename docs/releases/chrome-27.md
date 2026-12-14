@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 28 →](chrome-28.md) · [← Chrome 26](chrome-26.md)
 
+**Stable announcement** · [May 21, 2013](https://chromereleases.googleblog.com/2013/05/stable-channel-release.html) · Indexed build `27.0.1453.93`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/27.0.1453.93) · [Source inventory JSON](../../data/source/chrome-27.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -102,8 +104,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://ppapiflashhang` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2013-05-21 · [Chrome Releases](https://chromereleases.googleblog.com/2013/05/stable-channel-release.html).
 
 **Indexed build** · `27.0.1453.93`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

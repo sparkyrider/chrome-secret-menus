@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 14 →](chrome-14.md) · [← Chrome 12](chrome-12.md)
 
+**Stable announcement** · [August 2, 2011](https://chromereleases.googleblog.com/2011/08/stable-channel-update.html) · Indexed build `13.0.782.107`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/13.0.782.107) · [Source inventory JSON](../../data/source/chrome-13.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -49,8 +51,6 @@ Compared with [Chrome 12](chrome-12.md). Entries describe what each captured or 
 | `about:os-credits` | `defined(OS_CHROMEOS)` |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2011-08-02 · [Chrome Releases](https://chromereleases.googleblog.com/2011/08/stable-channel-update.html).
 
 **Indexed build** · `13.0.782.107`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

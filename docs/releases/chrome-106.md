@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 107 →](chrome-107.md) · [← Chrome 105](chrome-105.md)
 
+**Stable announcement** · [September 27, 2022](https://chromereleases.googleblog.com/2022/09/stable-channel-update-for-desktop_27.html) · Indexed build `106.0.5249.61`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/106.0.5249.61) · [Source inventory JSON](../../data/source/chrome-106.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -171,8 +173,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2022-09-27 · [Chrome Releases](https://chromereleases.googleblog.com/2022/09/stable-channel-update-for-desktop_27.html).
 
 **Indexed build** · `106.0.5249.61`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

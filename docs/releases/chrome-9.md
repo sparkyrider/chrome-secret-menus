@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 10 →](chrome-10.md) · [← Chrome 8](chrome-8.md)
 
+**Stable announcement** · [February 3, 2011](https://chromereleases.googleblog.com/2011/02/stable-channel-update.html) · Indexed build `9.0.597.84`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/9.0.597.84) · [Source inventory JSON](../../data/source/chrome-9.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -48,8 +50,6 @@ Compared with [Chrome 8](chrome-8.md). Entries describe what each captured or so
 | `about:os-credits` | `defined(OS_CHROMEOS)` |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2011-02-03 · [Chrome Releases](https://chromereleases.googleblog.com/2011/02/stable-channel-update.html).
 
 **Indexed build** · `9.0.597.84`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

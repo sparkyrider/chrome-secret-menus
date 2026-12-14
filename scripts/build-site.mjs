@@ -5,6 +5,7 @@ import {posix} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import MarkdownIt from 'markdown-it';
 import {base, escape, layout, name, origin, repo, route} from './site-layout.mjs';
+import {calendarDate} from './release-date.mjs';
 import {dimensions} from './webp.mjs';
 import {details} from './url-guides.mjs';
 
@@ -147,8 +148,9 @@ for (const file of files) {
   } else if (release) {
     const r = catalog.find(r => r.milestone === Number(release[1]));
     title += r.status === 'skipped' ? ' was skipped' : ' internal URLs and changes';
-    summary = r.status === 'skipped' ? r.inventoryNote :
-      `Explore Chrome ${r.milestone} internal pages and changes. View URL evidence for ${r.representativeVersion} and the recorded desktop Stable builds.`;
+    const date = r.announcement ? calendarDate(r.announcement.date) : '';
+    summary = r.status === 'skipped' ? `Cancellation announced ${date}. ${r.inventoryNote}` :
+      `Explore Chrome ${r.milestone} internal URLs, changes and desktop builds.${date ? ` ${r.announcement.scope === 'milestone' ? 'Milestone' : 'Stable'} announcement on ${date}.` : ''} Indexed build ${r.representativeVersion}.`;
   } else if (timeline) {
     const address = paragraphs[0].split(' · ')[0].replaceAll('`','');
     title += ' screenshots for ' + address;

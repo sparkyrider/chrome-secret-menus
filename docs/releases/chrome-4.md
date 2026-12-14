@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 5 →](chrome-5.md) · [← Chrome 3](chrome-3.md)
 
+**Stable announcement** · [January 25, 2010](https://chromereleases.googleblog.com/2010/01/stable-channel-update_25.html) · Indexed build `4.0.249.78`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/4.0.249.78) · [Source inventory JSON](../../data/source/chrome-4.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -40,8 +42,6 @@ Compared with [Chrome 3](chrome-3.md). Entries describe what each captured or so
 | `about:sync` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2010-01-25 · [Chrome Releases](https://chromereleases.googleblog.com/2010/01/stable-channel-update_25.html).
 
 **Indexed build** · `4.0.249.78`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 // Check the inline Markdown links and tables used by the guide and its generators.
+import {calendarDate} from './release-date.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync} from 'node:fs';
 import {join, posix} from 'node:path';
@@ -67,10 +68,11 @@ const matchedSource = shipped.filter(r => {
   return !runtime.includes(r) && files.has(file) && JSON.parse(read(file)).correspondence === 'release';
 });
 const snapshot = 'data/chrome-' + latest.representativeVersion + '-macos-arm64.json';
-const {counts, webui, internalDebugging, commands} = JSON.parse(read(snapshot));
+const {counts, webui, internalDebugging, commands, verifiedOn} = JSON.parse(read(snapshot));
 const status = guide.replace(/\s+/g, ' ');
 for (const expected of [
-  'Chrome ' + latest.milestone + ' Stable', snapshot, latest.announcement.url,
+  `Verified ${calendarDate(verifiedOn)} · Chrome ${latest.milestone} Stable`, snapshot,
+  `Announced ${calendarDate(latest.announcement.date)}`,
   `Chrome 1–${latest.milestone}`, `${shipped.length} shipped milestones`,
   `**${runtime.length} inventories** come from running`,
   `**${matchedSource.length} inventories** come from matching release source`,
@@ -80,6 +82,15 @@ for (const expected of [
 ]) assert(status.includes(expected), 'README is missing current release information: ' + expected);
 
 const section = name => guide.split('## ' + name + '\n')[1].split('\n## ')[0];
+const announcementLine = section('Latest changes').split('\n').find(line => line.includes(latest.announcement.url));
+assert(announcementLine?.includes(calendarDate(latest.announcement.date)),
+  'Date the latest Stable announcement on the same line as its source');
+for (const {milestone, announcement} of releases) {
+  if (!announcement) continue;
+  const lead = docs.get(`docs/releases/chrome-${milestone}.md`).split('\n## ')[0];
+  assert(lead.includes(`[${calendarDate(announcement.date)}](${announcement.url})`),
+    `Missing dated announcement at the top of Chrome ${milestone}`);
+}
 // Readers must be able to look up every current address in the root README.
 const master = guide.split('## Updated Master List\n')[1].split('## Complete Internal Debugging URL set')[0];
 assert(guide.indexOf('## Updated Master List') < guide.indexOf('## Browse previous Chrome releases'));

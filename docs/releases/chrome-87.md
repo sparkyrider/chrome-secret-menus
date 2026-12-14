@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 88 →](chrome-88.md) · [← Chrome 86](chrome-86.md)
 
+**Stable announcement** · [November 17, 2020](https://chromereleases.googleblog.com/2020/11/stable-channel-update-for-desktop_17.html) · Indexed build `87.0.4280.66`
+
 **Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/87.0.4280.66) · [Source inventory JSON](../../data/source/chrome-87.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -151,8 +153,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2020-11-17 · [Chrome Releases](https://chromereleases.googleblog.com/2020/11/stable-channel-update-for-desktop_17.html).
 
 **Indexed build** · `87.0.4280.66`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

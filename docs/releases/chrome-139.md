@@ -2,7 +2,9 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 140 →](chrome-140.md) · [← Chrome 138](chrome-138.md)
 
-**Evidence** · Exact Chrome for Testing `139.0.7258.66` · macOS arm64 · 2026-11-23 · [Snapshot JSON](../../data/chrome-139.0.7258.66-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.66/mac-arm64/chrome-mac-arm64.zip).
+**Stable announcement** · [August 5, 2025](https://chromereleases.googleblog.com/2025/08/stable-channel-update-for-desktop.html) · Indexed build `139.0.7258.66`
+
+**Evidence** · Exact Chrome for Testing `139.0.7258.66` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-139.0.7258.66-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.66/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`a62d329947691f76c376a873eae39f56381103c8`](https://chromium.googlesource.com/chromium/src/+/a62d329947691f76c376a873eae39f56381103c8).
 
@@ -199,8 +201,6 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 | `chrome://restart` | Listed command |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2025-08-05 · [Chrome Releases](https://chromereleases.googleblog.com/2025/08/stable-channel-update-for-desktop.html).
 
 **Indexed build** · `139.0.7258.66`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 

@@ -2,6 +2,8 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 2 →](chrome-2.md)
 
+**Stable announcement** · [December 11, 2008](https://chromereleases.googleblog.com/2008/12/stable-release-google-chrome-is-out-of.html) · Indexed build `1.0.154.36`
+
 **Evidence** · Contemporary source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/94558e636ae78dfaaa996fe5b02416aad67992ca) · [Source inventory JSON](../../data/source/chrome-1.json).
 
 The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
@@ -31,8 +33,6 @@ This is the first Stable milestone in the archive.
 | `about:terms` | Unconditional in this list |
 
 ## Desktop Stable builds
-
-**Announcement for the indexed build** · 2008-12-11 · [Chrome Releases](https://chromereleases.googleblog.com/2008/12/stable-release-google-chrome-is-out-of.html).
 
 **Indexed build** · `1.0.154.36`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
 
