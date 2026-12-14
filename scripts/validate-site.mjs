@@ -27,6 +27,7 @@ for (const file of md) {
   pages.set(path, ids);
   const meta = {};
   const refs = new Set();
+  const starButtons = [];
   let title, schema, count = 0;
   const errors = [];
   const doc = parse(read('_site'+path+'index.html'), {onParseError: e => errors.push(e.code)});
@@ -41,6 +42,10 @@ for (const file of md) {
     if (tag === 'meta') meta[attr.name ?? attr.property] = attr.content;
     if (tag === 'title') title = node.childNodes[0].value;
     if (tag === 'h1') count++;
+    if (tag === 'a' && attr.class === 'star-button') {
+      assert.equal(attr.href,repo,file);
+      starButtons.push(node.parentNode.attrs.find(a => a.name === 'class')?.value);
+    }
     if (tag === 'link' && attr.rel === 'canonical') meta.canonical = attr.href;
     if (tag === 'script' && attr.type === 'application/ld+json') schema = JSON.parse(node.childNodes[0].value);
     if (tag === 'em' && /^(Chrome|Chromium) \d+\./.test(node.childNodes[0]?.value)) captions++;
@@ -60,6 +65,9 @@ for (const file of md) {
   navigation.set(path, [...refs].map(url => url.split('#')[0])
     .filter(url => url.startsWith(base) && url.endsWith('/')));
   assert.equal(count,1,file);
+  if (path === base) assert.deepEqual(starButtons, ['project-meta'], 'Keep one star button below the homepage title');
+  else assert(starButtons.length <= 1 && starButtons.every(location => location === 'star-invite'),
+    file + ' has an unexpected or duplicate star button');
   assert(title && !titles.has(title), path + ' duplicate title ' + title);
   titles.add(title);
   assert.equal(meta.canonical, origin+path, file);

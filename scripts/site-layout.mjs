@@ -12,6 +12,13 @@ const sections = [
   ['guides/', 'Guides'], ['screenshots/', 'Screenshots'], ['about/', 'About'],
 ];
 
+const starIcon = `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+  <path d="m12 1.8 3.1 6.4 7.1 1-5.1 5 1.2 7-6.3-3.3-6.3 3.3 1.2-7-5.1-5 7.1-1Z" stroke="currentColor" stroke-linejoin="round"/>
+</svg>`;
+const starBadge = 'https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus';
+const starButton = `<a class="star-button" href="${repo}">${starIcon}Star on GitHub<img
+  src="${starBadge}?style=flat-square&amp;label=&amp;color=132c50" height="24" alt=""></a>`;
+
 export function route(file) {
   if (file === 'README.md') return base;
   if (file === 'docs/README.md') return base + 'releases/';
@@ -22,6 +29,14 @@ export function route(file) {
 export function layout({file, heading, title, summary, contents, toc, intro, indexable}) {
   const path = route(file);
   const home = path === base;
+  const guide = /^docs\/(guides|urls)\/(?!README\.md$)/.test(file);
+  const comparison = file === 'docs/screenshots/visual-changes.md';
+  const closing = guide || comparison ? `<div class="star-invite">
+    <span>${comparison ? 'Found these comparisons useful?' : 'Found this guide useful?'}</span>
+    ${starButton}</div>` : '';
+  // The About article already links to the project. Keep one invitation per page end.
+  const footerStar = closing || file === 'docs/about.md' ? '' :
+    `<a class="star-link" href="${repo}">${starIcon}Star on GitHub</a>`;
   const canonical = origin + path;
   const verification = process.env.GOOGLE_SITE_VERIFICATION;
   const googleTag = home && verification ? `<meta name="google-site-verification" content="${escape(verification)}">` : '';
@@ -73,25 +88,25 @@ export function layout({file, heading, title, summary, contents, toc, intro, ind
 <header><div class="wrap mast">
   <a class="brand" href="${base}"><img width="37" height="37" src="${base}mark.svg" alt="">${name}</a>
   <nav aria-label="Main">${nav}</nav>
-  <a class="stars" href="${repo}" aria-label="Star Chrome Secret Menus on GitHub"><img src="https://img.shields.io/github/stars/sparkyrider/chrome-secret-menus?style=social" height="20" alt="Star on GitHub"></a>
+  ${home ? '' : `<a class="stars" href="${repo}" aria-label="Star Chrome Secret Menus on GitHub"><img src="${starBadge}?style=social" height="20" alt="Star on GitHub"></a>`}
 </div></header>
 <main id="main">
   <div class="cover"><div class="wrap hero">
-    <div class="lead"><h1>${heading}</h1>${byline}${intro}</div>
+    <div class="lead"><h1>${heading}</h1>${home ? `<div class="project-meta">${starButton}${byline}</div>` : byline}${intro}</div>
     ${home ? '<img class="art" alt="" src="' + base + 'tabs.svg" width="420" height="256">' : ''}
     ${search}
   </div></div>
   <div class="wrap layout">
     <aside>
-      <div class="tools"><a href="${source}">View source</a><a href="${repo}/issues/new">Report an issue</a><a href="${repo}">Star on GitHub</a></div>
+      <div class="tools"><a href="${source}">View source</a><a href="${repo}/issues/new">Report an issue</a></div>
       ${index ? '<nav aria-label="On this page"><strong>On this page</strong>' + index + '</nav>' : ''}
       <a class="back" href="#top">Back to top ↑</a>
     </aside>
-    <article>${contents}</article>
+    <article>${contents}${closing}</article>
   </div>
 </main>
 <footer><div class="wrap"><a href="${base}about/">About ${name}</a><span>© 2023 <a href="${github}">${author}</a></span>
-<a href="${repo}/blob/main/LICENSE">MIT license</a><a href="${repo}">Star on GitHub</a><a href="#top">Back to top ↑</a></div></footer>
+<a href="${repo}/blob/main/LICENSE">MIT license</a>${footerStar}<a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>\n`;
 }
