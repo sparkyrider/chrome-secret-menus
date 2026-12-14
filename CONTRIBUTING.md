@@ -4,6 +4,10 @@ Thanks for helping keep this guide current. Chrome's internal pages change
 quickly, and the same release can expose different hosts by operating system,
 build configuration, account, policy, feature rollout, and profile state.
 
+[Ask a question in General](https://github.com/sparkyrider/chrome-secret-menus/discussions/categories/general)
+or [choose a report form](https://github.com/sparkyrider/chrome-secret-menus/issues/new/choose).
+Please follow the [code of conduct](https://github.com/sparkyrider/chrome-secret-menus/blob/main/CODE_OF_CONDUCT.md).
+
 ## What a useful change includes
 
 For every addition, removal, rename, or status change, include:

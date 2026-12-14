@@ -1,0 +1,23 @@
+name: Correct the documentation
+description: Quote the relevant wording, suggest a correction and link to evidence if available.
+labels:
+- documentation
+body:
+- type: markdown
+  attributes:
+    value: Reports are public. Remove account details, browsing history, local paths, tokens and device identifiers
+      from text and images.
+- type: input
+  id: location
+  attributes:
+    label: Page or section
+    description: Link to the relevant guide or identify the section.
+  validations:
+    required: true
+- type: textarea
+  id: details
+  attributes:
+    label: What should the guide say?
+    description: Quote the relevant wording, suggest a correction and link to evidence if available.
+  validations:
+    required: true

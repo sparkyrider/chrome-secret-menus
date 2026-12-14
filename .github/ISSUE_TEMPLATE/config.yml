@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question in General
+    url: https://github.com/sparkyrider/chrome-secret-menus/discussions/categories/general
+    about: Get help with a menu or discuss Chrome behavior with other readers.

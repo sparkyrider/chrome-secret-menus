@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite Chrome Secret Menus and link to the release or address you used."
+title: Chrome Secret Menus
+authors:
+  - name: sparkyrider
+    website: https://github.com/sparkyrider
+repository-code: https://github.com/sparkyrider/chrome-secret-menus
+url: https://sparkyrider.github.io/chrome-secret-menus/
+license: MIT
