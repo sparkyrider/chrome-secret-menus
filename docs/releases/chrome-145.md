@@ -2,43 +2,43 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 146 →](chrome-146.md) · [← Chrome 144](chrome-144.md)
 
-**Stable announcement** · [February 10, 2026](https://chromereleases.googleblog.com/2026/02/stable-channel-update-for-desktop_10.html) · Indexed build `145.0.7632.45`
+**Stable announcement** · [February 10, 2026](https://chromereleases.googleblog.com/2026/02/stable-channel-update-for-desktop_10.html) · Build used `145.0.7632.45`
 
-**Evidence** · Exact Chrome for Testing `145.0.7632.45` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-145.0.7632.45-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.45/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `145.0.7632.45` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-145.0.7632.45-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.45/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`7ad2aeb6be38786b2bf653d667d3df01e68d3c40`](https://chromium.googlesource.com/chromium/src/+/7ad2aeb6be38786b2bf653d667d3df01e68d3c40).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 145.0.7632.45](../screenshots/builds/chrome-for-testing-145.0.7632.45-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 144](chrome-144.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 144](chrome-144.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 144 | This release |
+| URL | Change | Chrome 144 | This release |
 | --- | --- | --- | --- |
-| `chrome://reload-button.top-chrome` | Left this list | Disabled | — |
-| `chrome://traces` | Entered this list | — | Enabled |
-| `chrome://traces-internals` | Entered this list | — | Enabled |
+| `chrome://reload-button.top-chrome` | Removed from list | Disabled | — |
+| `chrome://traces` | Added to list | — | Enabled |
+| `chrome://traces-internals` | Added to list | — | Enabled |
 | `chrome://updater` | State changed | Enabled | Disabled |
-| `chrome://webui-toolbar.top-chrome` | Entered this list | — | Disabled |
+| `chrome://webui-toolbar.top-chrome` | Added to list | — | Disabled |
 
 ### Changes in Internal Debugging Page URLs
 
-| URL | Observation | Chrome 144 | This release |
+| URL | Change | Chrome 144 | This release |
 | --- | --- | --- | --- |
-| `chrome://traces` | Left this list | Configuration enabled | — |
-| `chrome://traces-internals` | Left this list | Configuration enabled | — |
-| `chrome://unexportable-keys-internals` | Entered this list | — | Configuration disabled |
+| `chrome://traces` | Removed from list | Configuration enabled | — |
+| `chrome://traces-internals` | Removed from list | Configuration enabled | — |
+| `chrome://unexportable-keys-internals` | Added to list | — | Configuration disabled |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://actor-overlay` | Enabled |
@@ -164,7 +164,7 @@ Compared with [Chrome 144](chrome-144.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://actor-internals` | Configuration enabled |
 | `chrome://autofill-ml-internals` | Configuration enabled |
@@ -203,7 +203,7 @@ Compared with [Chrome 144](chrome-144.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -226,7 +226,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `145.0.7632.45`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `145.0.7632.45` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

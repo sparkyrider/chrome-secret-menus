@@ -2,60 +2,60 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 152 →](chrome-152.md) · [← Chrome 150](chrome-150.md)
 
-**Stable announcement** · [July 29, 2026](https://chromereleases.googleblog.com/2026/07/stable-channel-update-for-desktop_0887107924.html) · Indexed build `151.0.7922.71`
+**Stable announcement** · [July 29, 2026](https://chromereleases.googleblog.com/2026/07/stable-channel-update-for-desktop_0887107924.html) · Build used `151.0.7922.71`
 
-**Evidence** · Exact Chrome for Testing `151.0.7922.71` · macOS arm64 · Verified July 30, 2026 · [Snapshot JSON](../../data/chrome-151.0.7922.71-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/151.0.7922.71/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `151.0.7922.71` · macOS arm64 · Verified July 30, 2026 · [Snapshot JSON](../../data/chrome-151.0.7922.71-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/151.0.7922.71/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`ef35003457e93c278f911a334b06e4a5f8967e06`](https://chromium.googlesource.com/chromium/src/+/ef35003457e93c278f911a334b06e4a5f8967e06).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 151.0.7922.71](../screenshots/builds/chrome-for-testing-151.0.7922.71-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 150](chrome-150.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 150](chrome-150.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 150 | This release |
+| URL | Change | Chrome 150 | This release |
 | --- | --- | --- | --- |
-| `chrome://cross-device-signin-qr-bubble` | Entered this list | — | Disabled |
+| `chrome://cross-device-signin-qr-bubble` | Added to list | — | Disabled |
 | `chrome://feature-showcase` | State changed | Disabled | Enabled |
 | `chrome://glic-experimental-opt-in` | State changed | Disabled | Enabled |
-| `chrome://omnibox-everywhere.top-chrome` | Entered this list | — | Disabled |
-| `chrome://privacy-sandbox-internals` | Left this list | Enabled | — |
-| `chrome://signin-qrcode-bar` | Entered this list | — | Disabled |
+| `chrome://omnibox-everywhere.top-chrome` | Added to list | — | Disabled |
+| `chrome://privacy-sandbox-internals` | Removed from list | Enabled | — |
+| `chrome://signin-qrcode-bar` | Added to list | — | Disabled |
 
 ### Changes in Internal Debugging Page URLs
 
-| URL | Observation | Chrome 150 | This release |
+| URL | Change | Chrome 150 | This release |
 | --- | --- | --- | --- |
-| `chrome://contextual-cueing-internals` | Entered this list | — | Configuration enabled |
+| `chrome://contextual-cueing-internals` | Added to list | — | Configuration enabled |
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 150 | This release |
+| URL | Change | Chrome 150 | This release |
 | --- | --- | --- | --- |
-| `chrome://crash/browser/heap-overflow` | Entered this list | — | Listed command |
-| `chrome://crash/browser/heap-underflow` | Entered this list | — | Listed command |
-| `chrome://crash/browser/member-dereference-after-free` | Entered this list | — | Listed command |
-| `chrome://crash/browser/use-after-free` | Entered this list | — | Listed command |
-| `chrome://crash/gpu/heap-overflow` | Entered this list | — | Listed command |
-| `chrome://crash/gpu/heap-underflow` | Entered this list | — | Listed command |
-| `chrome://crash/gpu/member-dereference-after-free` | Entered this list | — | Listed command |
-| `chrome://crash/gpu/use-after-free` | Entered this list | — | Listed command |
-| `chrome://crash/renderer/heap-overflow` | Entered this list | — | Listed command |
-| `chrome://crash/renderer/heap-underflow` | Entered this list | — | Listed command |
-| `chrome://crash/renderer/member-dereference-after-free` | Entered this list | — | Listed command |
-| `chrome://crash/renderer/use-after-free` | Entered this list | — | Listed command |
-| `chrome://uithreadhang` | Entered this list | — | Listed command |
+| `chrome://crash/browser/heap-overflow` | Added to list | — | Listed command |
+| `chrome://crash/browser/heap-underflow` | Added to list | — | Listed command |
+| `chrome://crash/browser/member-dereference-after-free` | Added to list | — | Listed command |
+| `chrome://crash/browser/use-after-free` | Added to list | — | Listed command |
+| `chrome://crash/gpu/heap-overflow` | Added to list | — | Listed command |
+| `chrome://crash/gpu/heap-underflow` | Added to list | — | Listed command |
+| `chrome://crash/gpu/member-dereference-after-free` | Added to list | — | Listed command |
+| `chrome://crash/gpu/use-after-free` | Added to list | — | Listed command |
+| `chrome://crash/renderer/heap-overflow` | Added to list | — | Listed command |
+| `chrome://crash/renderer/heap-underflow` | Added to list | — | Listed command |
+| `chrome://crash/renderer/member-dereference-after-free` | Added to list | — | Listed command |
+| `chrome://crash/renderer/use-after-free` | Added to list | — | Listed command |
+| `chrome://uithreadhang` | Added to list | — | Listed command |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://actor-overlay` | Enabled |
@@ -190,7 +190,7 @@ Compared with [Chrome 150](chrome-150.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://actor-internals` | Configuration enabled |
 | `chrome://autofill-ml-internals` | Configuration enabled |
@@ -237,7 +237,7 @@ Compared with [Chrome 150](chrome-150.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -273,7 +273,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `151.0.7922.71`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `151.0.7922.71` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

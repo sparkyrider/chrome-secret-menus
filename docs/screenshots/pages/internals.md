@@ -2,7 +2,9 @@
 
 `chrome://internals` · [Screenshot gallery](../README.md) · [Milestone coverage](../coverage.md)
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `132.0.6834.83` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/03d59cf5ecf1d8444838ff9a1e96231304d4ff9c) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/132.0.6834.83/mac-arm64/chrome-mac-arm64.zip).
 
@@ -10,9 +12,11 @@ Chrome for Testing · `132.0.6834.83` · macOS arm64 · captured 2026-11-23 · [
 
 *Chrome 132. Internals index at `chrome://chrome-urls/#internals`.*
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

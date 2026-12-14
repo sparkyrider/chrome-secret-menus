@@ -2,27 +2,27 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 149 →](chrome-149.md) · [← Chrome 147](chrome-147.md)
 
-**Stable announcement** · [May 5, 2026](https://chromereleases.googleblog.com/2026/05/stable-channel-update-for-desktop.html) · Indexed build `148.0.7778.96`
+**Stable announcement** · [May 5, 2026](https://chromereleases.googleblog.com/2026/05/stable-channel-update-for-desktop.html) · Build used `148.0.7778.96`
 
-**Evidence** · Exact Chrome for Testing `148.0.7778.96` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-148.0.7778.96-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.96/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `148.0.7778.96` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-148.0.7778.96-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.96/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`8625e066febc721e015ea99842da12901eb7ed73`](https://chromium.googlesource.com/chromium/src/+/8625e066febc721e015ea99842da12901eb7ed73).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 148.0.7778.96](../screenshots/builds/chrome-for-testing-148.0.7778.96-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 147](chrome-147.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 147](chrome-147.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 147 | This release |
+| URL | Change | Chrome 147 | This release |
 | --- | --- | --- | --- |
-| `chrome-untrusted://ai-overlay-dialog` | Entered this list | — | Disabled |
+| `chrome-untrusted://ai-overlay-dialog` | Added to list | — | Disabled |
 | `chrome://attribution-internals` | State changed | Enabled | Disabled |
-| `chrome://tabs-from-other-devices.top-chrome` | Entered this list | — | Disabled |
+| `chrome://tabs-from-other-devices.top-chrome` | Added to list | — | Disabled |
 | `chrome://topics-internals` | State changed | Enabled | Disabled |
 | `chrome://updater` | State changed | Disabled | Enabled |
 
@@ -30,7 +30,7 @@ Compared with [Chrome 147](chrome-147.md). Entries describe what each captured o
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://actor-overlay` | Enabled |
@@ -159,7 +159,7 @@ Compared with [Chrome 147](chrome-147.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://actor-internals` | Configuration enabled |
 | `chrome://autofill-ml-internals` | Configuration enabled |
@@ -200,7 +200,7 @@ Compared with [Chrome 147](chrome-147.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -223,7 +223,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `148.0.7778.96`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `148.0.7778.96` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

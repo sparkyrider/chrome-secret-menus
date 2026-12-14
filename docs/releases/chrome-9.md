@@ -2,21 +2,21 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 10 →](chrome-10.md) · [← Chrome 8](chrome-8.md)
 
-**Stable announcement** · [February 3, 2011](https://chromereleases.googleblog.com/2011/02/stable-channel-update.html) · Indexed build `9.0.597.84`
+**Stable announcement** · [February 3, 2011](https://chromereleases.googleblog.com/2011/02/stable-channel-update.html) · Build used `9.0.597.84`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/9.0.597.84) · [Source inventory JSON](../../data/source/chrome-9.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/9.0.597.84) · [Download URLs (JSON)](../../data/source/chrome-9.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 8](chrome-8.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 8](chrome-8.md).
 
 ### Changes in About index paths
 
-| URL | Observation | Chrome 8 | This release |
+| URL | Change | Chrome 8 | This release |
 | --- | --- | --- | --- |
-| `about:conflicts` | Entered this list | — | defined(OS_WIN) |
+| `about:conflicts` | Added to list | — | defined(OS_WIN) |
 
 ## URL inventory
 
@@ -51,7 +51,7 @@ Compared with [Chrome 8](chrome-8.md). Entries describe what each captured or so
 
 ## Desktop Stable builds
 
-**Indexed build** · `9.0.597.84`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `9.0.597.84` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

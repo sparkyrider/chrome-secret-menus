@@ -11,9 +11,11 @@ If you use Ctrl+Tab to switch between recently used tabs, look below Show tab se
 | ![Appearance in Chrome for Testing 158.0.8127.36](../views/tab-controls-move-in-appearance-before.webp) | ![Appearance in Chrome for Testing 159.0.8154.59](../views/tab-controls-move-in-appearance-after.webp) |
 | *Chrome 158. Two bookmarks bar options for tab groups follow the tab search switch.* · [Original capture](../images/29/290e156dc149ae44e095d7b44e07ddef1e941aaba1ed769f5f2c6fc9c4d97250.webp) | *Chrome 159. The Ctrl+Tab switch now follows the tab search switch, above Side panel position.* · [Original capture](../images/dd/dd8a59fa6fa66fbdc4a933c9c85aab7fabe1b74e9089a5c565cc749de65fcafc.webp) |
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

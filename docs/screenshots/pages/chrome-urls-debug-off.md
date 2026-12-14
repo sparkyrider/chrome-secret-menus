@@ -24,13 +24,15 @@ The Chrome 153 list shows `chrome://content-settings` between Content Annotator 
 
 The Chrome 134 inventory lists `chrome://discards` with regular WebUI pages. In Chrome 135 it appears as plain text in the separate Internal Debugging Page URLs section until the switch is enabled.
 
-Earlier evidence in the [Chrome 134 URL inventory](../../releases/chrome-134.md#url-inventory). Screenshot from [`135.0.7049.84`](../builds/chrome-for-testing-135.0.7049.84-macos-arm64.md).
+Compare the [Chrome 134 URL inventory](../../releases/chrome-134.md#url-inventory) with this screenshot from [`135.0.7049.84`](../builds/chrome-for-testing-135.0.7049.84-macos-arm64.md).
 
 ![The internal debugging list with debugging off in Chrome for Testing 135.0.7049.84](../views/the-url-index-adds-an-internal-debugging-switch-after.webp)
 
 *Chrome 135. The new switch enables internal debugging pages such as Discards, which is shown as plain text while the switch is off.* · [Original capture](../images/26/2664221364cded7d6315d681306c0df3a7f4f96979b6176af80ff2c2469d745f.webp)
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -38,9 +40,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. With debugging off, the internal diagnostic addresses are listed as plain text.* · [Original capture](../images/c9/c977f4f2b8a94efead01ca3ef854b36bb31c118548ba6c7c27f7d6f8c192b15a.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

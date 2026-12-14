@@ -16,12 +16,12 @@ Compare the build and profile against the screenshots before assuming a control 
 
 ## Where this address appears
 
-Each range covers consecutive observations. Follow a version for its build and source. A registration alone cannot confirm that a page opens. The archive records observations, so the first one may be later than the actual introduction.
+Select a version to see the build and source. Each row covers consecutive releases that list this address. It may have existed earlier, and some builds list pages that won’t open.
 
-| Milestones | Evidence | List | Observed state |
+| Versions | Source | List | Status |
 | --- | --- | --- | --- |
-| [Chrome 157](../releases/chrome-157.md) – [Chrome 159](../releases/chrome-159.md) | Browser capture | Chrome URL index hosts | Enabled |
-| [Chrome 152](../releases/chrome-152.md) – [Chrome 156](../releases/chrome-156.md) | Browser capture | Chrome URL index hosts | Disabled |
+| [Chrome 157](../releases/chrome-157.md) – [Chrome 159](../releases/chrome-159.md) | Browser test | Chrome URL index hosts | Enabled |
+| [Chrome 152](../releases/chrome-152.md) – [Chrome 156](../releases/chrome-156.md) | Browser test | Chrome URL index hosts | Disabled |
 
 ## Related pages
 

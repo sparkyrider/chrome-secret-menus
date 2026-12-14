@@ -2,13 +2,13 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 136 →](chrome-136.md) · [← Chrome 134](chrome-134.md)
 
-**Stable announcement** · [April 8, 2025](https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_8.html) · Indexed build `135.0.7049.84`
+**Stable announcement** · [April 8, 2025](https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_8.html) · Build used `135.0.7049.84`
 
-**Evidence** · Exact Chrome for Testing `135.0.7049.84` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-135.0.7049.84-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.84/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `135.0.7049.84` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-135.0.7049.84-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/135.0.7049.84/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`6c019e56001911b3fd467e03bf68c435924d62f4`](https://chromium.googlesource.com/chromium/src/+/6c019e56001911b3fd467e03bf68c435924d62f4).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 135.0.7049.84](../screenshots/builds/chrome-for-testing-135.0.7049.84-macos-arm64.md).
 
@@ -20,49 +20,49 @@ Related guides · [`chrome://chrome-urls`](../urls/chrome-urls.md)
 
 ## Changes from the previous release
 
-Compared with [Chrome 134](chrome-134.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 134](chrome-134.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 134 | This release |
+| URL | Change | Chrome 134 | This release |
 | --- | --- | --- | --- |
-| `chrome://about` | Left this list | Listed | — |
-| `chrome://commerce-internals` | Left this list | Listed | — |
-| `chrome://data-sharing-internals` | Left this list | Listed | — |
-| `chrome://discards` | Left this list | Listed | — |
-| `chrome://download-internals` | Left this list | Listed | — |
-| `chrome://family-link-user-internals` | Left this list | Listed | — |
-| `chrome://glic-fre` | Entered this list | — | Disabled |
-| `chrome://help` | Left this list | Listed | — |
-| `chrome://history-clusters-internals` | Left this list | Listed | — |
-| `chrome://internals/session-service` | Left this list | Listed | — |
-| `chrome://interstitials` | Left this list | Listed | — |
-| `chrome://local-state` | Left this list | Listed | — |
-| `chrome://location-internals` | Left this list | Listed | — |
-| `chrome://media-router-internals` | Left this list | Listed | — |
-| `chrome://memory-internals` | Left this list | Listed | — |
-| `chrome://network-errors` | Left this list | Listed | — |
-| `chrome://omnibox` | Left this list | Listed | — |
-| `chrome://on-device-internals` | Left this list | Listed | — |
-| `chrome://optimization-guide-internals` | Left this list | Listed | — |
-| `chrome://prefs-internals` | Left this list | Listed | — |
-| `chrome://safe-browsing` | Left this list | Listed | — |
-| `chrome://traces-internals` | Left this list | Listed | — |
-| `chrome://tracing` | Left this list | Listed | — |
-| `chrome://ukm` | Left this list | Listed | — |
-| `chrome://user-actions` | Left this list | Listed | — |
-| `chrome://user-education-internals` | Left this list | Listed | — |
-| `chrome://webrtc-logs` | Left this list | Listed | — |
-| `chrome://webui-gallery` | Left this list | Listed | — |
-| `chrome://webuijserror` | Left this list | Listed | — |
+| `chrome://about` | Removed from list | Listed | — |
+| `chrome://commerce-internals` | Removed from list | Listed | — |
+| `chrome://data-sharing-internals` | Removed from list | Listed | — |
+| `chrome://discards` | Removed from list | Listed | — |
+| `chrome://download-internals` | Removed from list | Listed | — |
+| `chrome://family-link-user-internals` | Removed from list | Listed | — |
+| `chrome://glic-fre` | Added to list | — | Disabled |
+| `chrome://help` | Removed from list | Listed | — |
+| `chrome://history-clusters-internals` | Removed from list | Listed | — |
+| `chrome://internals/session-service` | Removed from list | Listed | — |
+| `chrome://interstitials` | Removed from list | Listed | — |
+| `chrome://local-state` | Removed from list | Listed | — |
+| `chrome://location-internals` | Removed from list | Listed | — |
+| `chrome://media-router-internals` | Removed from list | Listed | — |
+| `chrome://memory-internals` | Removed from list | Listed | — |
+| `chrome://network-errors` | Removed from list | Listed | — |
+| `chrome://omnibox` | Removed from list | Listed | — |
+| `chrome://on-device-internals` | Removed from list | Listed | — |
+| `chrome://optimization-guide-internals` | Removed from list | Listed | — |
+| `chrome://prefs-internals` | Removed from list | Listed | — |
+| `chrome://safe-browsing` | Removed from list | Listed | — |
+| `chrome://traces-internals` | Removed from list | Listed | — |
+| `chrome://tracing` | Removed from list | Listed | — |
+| `chrome://ukm` | Removed from list | Listed | — |
+| `chrome://user-actions` | Removed from list | Listed | — |
+| `chrome://user-education-internals` | Removed from list | Listed | — |
+| `chrome://webrtc-logs` | Removed from list | Listed | — |
+| `chrome://webui-gallery` | Removed from list | Listed | — |
+| `chrome://webuijserror` | Removed from list | Listed | — |
 
-**Internal Debugging Page URLs** appears as a separate section in this inventory.
+**Internal Debugging Page URLs** now has its own section.
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://app-service-internals` | Enabled |
@@ -173,7 +173,7 @@ Compared with [Chrome 134](chrome-134.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://commerce-internals` | Configuration enabled |
 | `chrome://data-sharing-internals` | Configuration enabled |
@@ -205,7 +205,7 @@ Compared with [Chrome 134](chrome-134.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -228,7 +228,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `135.0.7049.84`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `135.0.7049.84` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

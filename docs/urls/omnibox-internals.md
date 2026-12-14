@@ -16,11 +16,11 @@ Inspect only test queries in a disposable profile. Suggestions may reveal privat
 
 ## Where this address appears
 
-Each range covers consecutive observations. Follow a version for its build and source. A registration alone cannot confirm that a page opens. The archive records observations, so the first one may be later than the actual introduction.
+Select a version to see the build and source. Each row covers consecutive releases that list this address. It may have existed earlier, and some builds list pages that won’t open.
 
-| Milestones | Evidence | List | Observed state |
+| Versions | Source | List | Status |
 | --- | --- | --- | --- |
-| [Chrome 157](../releases/chrome-157.md) – [Chrome 159](../releases/chrome-159.md) | Browser capture | Internal Debugging Page URLs | Configuration enabled |
+| [Chrome 157](../releases/chrome-157.md) – [Chrome 159](../releases/chrome-159.md) | Browser test | Internal Debugging Page URLs | Configuration enabled |
 
 ## Related pages
 

@@ -2,23 +2,23 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 17 →](chrome-17.md) · [← Chrome 15](chrome-15.md)
 
-**Stable announcement** · [December 13, 2011](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) · Indexed build `16.0.912.63`
+**Stable announcement** · [December 13, 2011](https://chromereleases.googleblog.com/2011/12/stable-channel-update.html) · Build used `16.0.912.63`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/16.0.912.63) · [Source inventory JSON](../../data/source/chrome-16.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/16.0.912.63) · [Download URLs (JSON)](../../data/source/chrome-16.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 15](chrome-15.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 15](chrome-15.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 15 | This release |
+| URL | Change | Chrome 15 | This release |
 | --- | --- | --- | --- |
-| `chrome://discards` | Entered this list | — | defined(OS_CHROMEOS) |
+| `chrome://discards` | Added to list | — | defined(OS_CHROMEOS) |
 | `chrome://tasks` | Build condition changed | defined(TRACK_ALL_TASK_OBJECTS) | Always listed |
-| `chrome://tracking` | Entered this list | — | defined(TRACK_ALL_TASK_OBJECTS) |
+| `chrome://tracking` | Added to list | — | defined(TRACK_ALL_TASK_OBJECTS) |
 
 ## URL inventory
 
@@ -97,7 +97,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `16.0.912.63`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `16.0.912.63` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

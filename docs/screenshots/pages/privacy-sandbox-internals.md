@@ -2,7 +2,9 @@
 
 `chrome://privacy-sandbox-internals` · [Screenshot gallery](../README.md) · [Milestone coverage](../coverage.md)
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `150.0.7871.46` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/5b586c06e0d27582900f17e2d59c5370d8d6e0bb) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.46/mac-arm64/chrome-mac-arm64.zip).
 
@@ -10,9 +12,11 @@ Chrome for Testing · `150.0.7871.46` · macOS arm64 · captured 2026-11-23 · [
 
 *Chrome 150. Privacy Sandbox Internals at `chrome://privacy-sandbox-internals/?page=tracking-protection`.*
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

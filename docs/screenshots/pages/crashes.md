@@ -2,7 +2,9 @@
 
 `chrome://crashes` · [Screenshot gallery](../README.md) · [Milestone coverage](../coverage.md)
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -10,9 +12,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. The test build reports that crash reporting is disabled. Individual crash records are excluded.* · [Original capture](../images/37/373ab91447526ad6184ffc8f4f6957642748ea4ca76d26f94743a121ff5bed9a.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

@@ -401,15 +401,15 @@ to tab settings, third-party cookie guidance, and the Isolated Web App tool.
 
 ## Browse previous Chrome releases
 
-The [desktop Stable archive](docs/README.md) covers **Chrome 1–159**. It has
-one page for each of the 158 shipped milestones plus a note explaining
-[why Chrome 82 was skipped](docs/releases/chrome-82.md). Each shipped milestone
-has one indexed build. The tables also list known Windows, macOS, and Linux
-builds. A build record alone does not mean the browser was run.
+The [desktop Stable archive](docs/README.md) covers **Chrome 1–159**.
+Google shipped **158 major versions** and [skipped Chrome 82](docs/releases/chrome-82.md).
+Each release page lists the Windows, macOS and Linux builds we found.
+We used one build per version to compare menus.
 
-- **45 inventories** come from running Chrome for Testing on macOS arm64.
-- **112 inventories** come from matching release source. For [Chrome 1](docs/releases/chrome-1.md), only a same-era Chromium revision was available.
-- [Screenshot coverage](docs/screenshots/coverage.md) identifies the specific builds and platforms photographed. Archived Chromium images are labeled separately.
+- We ran **45 versions** of Chrome for Testing on macOS arm64.
+- We checked the matching Chromium source for **112 versions**.
+- For [Chrome 1](docs/releases/chrome-1.md), we used Chromium code from the release date. We couldn’t verify an exact match.
+- [Screenshot coverage](docs/screenshots/coverage.md) lists the builds and platforms we photographed, including older Chromium builds.
 
 Browse the [URL history](docs/urls/README.md) by address or follow
 [major menu changes](docs/menu-history.md) across releases.
@@ -456,8 +456,8 @@ features it has enabled. Chrome 159 groups entries under three headings.
 
 ## Platform and build differences
 
-The runtime inventories cover macOS arm64. The Chrome 159 source also identifies
-pages compiled for other operating systems and builds.
+We tested the URL lists on macOS arm64. The Chrome 159 source shows which pages
+Chrome includes on other platforms.
 
 | URL | Where/when |
 | --- | --- |
@@ -525,5 +525,6 @@ the matching Chromium tag establish which menus it lists.
   and [network diagnostics](https://chromium.googlesource.com/chromium/src/+/refs/tags/159.0.8154.59/chrome/browser/ui/webui/net_internals/net_internals_ui.cc)
   document the special routes in this guide.
 
-Contributions should include reproducible version, platform, runtime-group, and
-source evidence. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Found a change? Include your Chrome version, operating system, where the URL
+appears in `chrome://chrome-urls` and a source or steps to reproduce it.
+See [CONTRIBUTING.md](CONTRIBUTING.md).

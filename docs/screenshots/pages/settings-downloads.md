@@ -2,7 +2,9 @@
 
 `chrome://settings/downloads` · [Screenshot gallery](../README.md) · [Milestone coverage](../coverage.md)
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `158.0.8127.36` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/14d6f648e8cd7ad750a4044200ce94d3321be260) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.36/mac-arm64/chrome-mac-arm64.zip).
 
@@ -10,9 +12,11 @@ Chrome for Testing · `158.0.8127.36` · macOS arm64 · captured 2026-11-23 · [
 
 *Chrome 158. One switch asks where to save each file. The other shows completed downloads. The crop excludes the local folder.*
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

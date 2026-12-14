@@ -4,7 +4,7 @@
 
 Chrome for Testing · `147.0.7727.55` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/7dc2b8f6f651b42c0a8f3634c9feb5e0b6b25c91) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/147.0.7727.55/mac-arm64/chrome-mac-arm64.zip).
 
-The capture used a 960 × 640 viewport on kernel `27.2.0`.
+Viewport 960 × 640 · Kernel `27.2.0`.
 
 ## All capture results
 

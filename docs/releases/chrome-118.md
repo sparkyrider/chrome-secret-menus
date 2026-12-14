@@ -2,13 +2,13 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 119 →](chrome-119.md) · [← Chrome 117](chrome-117.md)
 
-**Stable announcement** · [October 10, 2023](https://chromereleases.googleblog.com/2023/10/stable-channel-update-for-desktop_10.html) · Indexed build `118.0.5993.70`
+**Stable announcement** · [October 10, 2023](https://chromereleases.googleblog.com/2023/10/stable-channel-update-for-desktop_10.html) · Build used `118.0.5993.70`
 
-**Evidence** · Exact Chrome for Testing `118.0.5993.70` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-118.0.5993.70-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/118.0.5993.70/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `118.0.5993.70` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-118.0.5993.70-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/118.0.5993.70/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`e52f33f30b91b4ddfad649acddc39ab570473b86`](https://chromium.googlesource.com/chromium/src/+/e52f33f30b91b4ddfad649acddc39ab570473b86).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 118.0.5993.70](../screenshots/builds/chrome-for-testing-118.0.5993.70-macos-arm64.md).
 
@@ -20,13 +20,13 @@ Related guides · [`chrome://gpu`](../urls/gpu.md)
 
 ## Changes from the previous release
 
-Comparable inventories match [Chrome 117](chrome-117.md).
+The URL lists match those in [Chrome 117](chrome-117.md).
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://accessibility` | Listed |
@@ -111,7 +111,7 @@ Comparable inventories match [Chrome 117](chrome-117.md).
 
 ### Subpages under chrome://internals
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://internals/session-service` | Listed |
 
@@ -119,7 +119,7 @@ Comparable inventories match [Chrome 117](chrome-117.md).
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -141,7 +141,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `118.0.5993.70`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `118.0.5993.70` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

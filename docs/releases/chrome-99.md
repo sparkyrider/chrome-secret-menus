@@ -2,11 +2,11 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 100 →](chrome-100.md) · [← Chrome 98](chrome-98.md)
 
-**Stable announcement** · [March 1, 2022](https://chromereleases.googleblog.com/2022/03/stable-channel-update-for-desktop.html) · Indexed build `99.0.4844.51`
+**Stable announcement** · [March 1, 2022](https://chromereleases.googleblog.com/2022/03/stable-channel-update-for-desktop.html) · Build used `99.0.4844.51`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/99.0.4844.51) · [Source inventory JSON](../../data/source/chrome-99.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/99.0.4844.51) · [Download URLs (JSON)](../../data/source/chrome-99.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 [Screenshots from archived Chromium 99.0.4844.0](../screenshots/builds/chromium-99.0.4844.0-macos-arm64.md).
 
@@ -18,11 +18,11 @@ Related guides · [`chrome://downloads`](../urls/downloads.md)
 
 ## Changes from the previous release
 
-Compared with [Chrome 98](chrome-98.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 98](chrome-98.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 98 | This release |
+| URL | Change | Chrome 98 | This release |
 | --- | --- | --- | --- |
 | `chrome://app-service-internals` | Build condition changed | !defined(OS_ANDROID) | !BUILDFLAG(IS_ANDROID) |
 | `chrome://apps` | Build condition changed | (!defined(OS_ANDROID)) && (!BUILDFLAG(IS_CHROMEOS_ASH)) | (!BUILDFLAG(IS_ANDROID)) && (!BUILDFLAG(IS_CHROMEOS_ASH)) |
@@ -39,7 +39,7 @@ Compared with [Chrome 98](chrome-98.md). Entries describe what each captured or 
 | `chrome://new-tab-page` | Build condition changed | !defined(OS_ANDROID) | !BUILDFLAG(IS_ANDROID) |
 | `chrome://new-tab-page-third-party` | Build condition changed | !defined(OS_ANDROID) | !BUILDFLAG(IS_ANDROID) |
 | `chrome://offline-internals` | Build condition changed | defined(OS_ANDROID) | BUILDFLAG(IS_ANDROID) |
-| `chrome://quota-internals-2` | Entered this list | — | Always listed |
+| `chrome://quota-internals-2` | Added to list | — | Always listed |
 | `chrome://sandbox` | Build condition changed | defined(OS_WIN) \|\| defined(OS_LINUX) \|\| defined(OS_CHROMEOS) \|\|  defined(OS_ANDROID) | BUILDFLAG(IS_WIN) \|\| BUILDFLAG(IS_LINUX) \|\| BUILDFLAG(IS_CHROMEOS) \|\|  BUILDFLAG(IS_ANDROID) |
 | `chrome://settings` | Build condition changed | !defined(OS_ANDROID) | !BUILDFLAG(IS_ANDROID) |
 | `chrome://snippets-internals` | Build condition changed | defined(OS_ANDROID) | BUILDFLAG(IS_ANDROID) |
@@ -52,13 +52,13 @@ Compared with [Chrome 98](chrome-98.md). Entries describe what each captured or 
 
 ### Changes in Subpages under chrome://internals
 
-| URL | Observation | Chrome 98 | This release |
+| URL | Change | Chrome 98 | This release |
 | --- | --- | --- | --- |
 | `chrome://internals/query-tiles` | Build condition changed | defined(OS_ANDROID) | BUILDFLAG(IS_ANDROID) |
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 98 | This release |
+| URL | Change | Chrome 98 | This release |
 | --- | --- | --- | --- |
 | `chrome://gpu-java-crash` | Build condition changed | defined(OS_ANDROID) | BUILDFLAG(IS_ANDROID) |
 | `chrome://heapcorruptioncrash` | Build condition changed | defined(OS_WIN) | BUILDFLAG(IS_WIN) |
@@ -209,7 +209,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `99.0.4844.51`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `99.0.4844.51` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

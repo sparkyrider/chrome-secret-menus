@@ -113,14 +113,16 @@ function render(file, body, toc = []) {
     block.content = '<div class="comparison">' + columns.join('') + '</div>\n';
     tokens.splice(i+1, end-i);
   }
-  return md.renderer.render(tokens,md.options,env);
+  // Preserve old heading links without enabling arbitrary HTML in Markdown.
+  return md.renderer.render(tokens,md.options,env)
+    .replace(/^<p>&lt;a name=&quot;([a-z0-9-]+)&quot;&gt;&lt;\/a&gt;<\/p>$/gm, '<span id="$1"></span>');
 }
 
 const summaries = {
-  'docs/about.md':'Meet @sparkyrider, the creator of Chrome Secret Menus. Learn how we verify Chrome versions, compare screenshots and distinguish source evidence from browser captures.',
+  'docs/about.md':'How @sparkyrider checks Chrome menus, compares versions and documents changes with screenshots and Chromium source.',
   'docs/menu-history.md':'Trace the move from about: pages to chrome:// addresses, the retirement of network tools and plug-ins, and recent changes to internal debugging controls.',
   'README.md':'Find hidden Chrome menus and chrome:// URLs. Check what each page does, compare browser versions and troubleshoot with screenshots.',
-  'docs/README.md':'Compare Chrome desktop releases, exact builds, URL inventories, evidence and visual changes from the latest Stable milestone back to Chrome 1.',
+  'docs/README.md':'Pick a desktop Chrome version to see its internal URLs, build numbers, screenshots and changes since the previous release.',
   'docs/guides/README.md':'Troubleshoot graphics, permissions, network logs, reloading tabs, experimental flags, browser management and missing internal Chrome pages.',
   'docs/screenshots/README.md':'Browse real Chrome and Chromium captures by build and internal address, with links to versioned screenshots and comparisons.',
   'docs/screenshots/visual-changes.md':'Compare Chrome settings and internal pages before and after a change. Each screenshot includes the browser version and a caption identifying the difference.',

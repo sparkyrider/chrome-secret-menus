@@ -13,4 +13,4 @@
 | See which experimental flags differ from their defaults | [Chromium experiments](flags.md) |
 | Identify the browser build and distinguish a rollout from a local setting | [About your Chrome build](version.md) |
 
-The screenshot timelines show the browser build and platform behind each image. Diagnostic results such as GPU acceleration and effective policy describe the capture environment. The release archive records the evidence behind additions, retirements, and redirects.
+Each screenshot lists the browser build and platform. Your GPU settings and policies may differ. If an address no longer works, check the [release archive](../README.md) to see when it moved or disappeared.

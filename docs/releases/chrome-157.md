@@ -2,13 +2,13 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 158 →](chrome-158.md) · [← Chrome 156](chrome-156.md)
 
-**Stable announcement** · [November 3, 2026](https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html) · Indexed build `157.0.8103.38`
+**Stable announcement** · [November 3, 2026](https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop.html) · Build used `157.0.8103.38`
 
-**Evidence** · Exact Chrome for Testing `157.0.8103.38` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-157.0.8103.38-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/157.0.8103.38/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `157.0.8103.38` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-157.0.8103.38-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/157.0.8103.38/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`a733b5afbb3ba618844ff8876b89ad1a774b2f18`](https://chromium.googlesource.com/chromium/src/+/a733b5afbb3ba618844ff8876b89ad1a774b2f18).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 157.0.8103.38](../screenshots/builds/chrome-for-testing-157.0.8103.38-macos-arm64.md).
 
@@ -20,27 +20,27 @@ Related guides · [`chrome://iwa-dev`](../urls/iwa-dev.md) · [`chrome://omnibox
 
 ## Changes from the previous release
 
-Compared with [Chrome 156](chrome-156.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 156](chrome-156.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 156 | This release |
+| URL | Change | Chrome 156 | This release |
 | --- | --- | --- | --- |
 | `chrome://iwa-dev` | State changed | Disabled | Enabled |
-| `chrome://tabs-from-other-devices.top-chrome` | Left this list | Disabled | — |
+| `chrome://tabs-from-other-devices.top-chrome` | Removed from list | Disabled | — |
 
 ### Changes in Internal Debugging Page URLs
 
-| URL | Observation | Chrome 156 | This release |
+| URL | Change | Chrome 156 | This release |
 | --- | --- | --- | --- |
-| `chrome://omnibox` | Left this list | Configuration enabled | — |
-| `chrome://omnibox-internals` | Entered this list | — | Configuration enabled |
+| `chrome://omnibox` | Removed from list | Configuration enabled | — |
+| `chrome://omnibox-internals` | Added to list | — | Configuration enabled |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://actor-overlay` | Enabled |
@@ -171,7 +171,7 @@ Compared with [Chrome 156](chrome-156.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://actor-internals` | Configuration enabled |
 | `chrome://autofill-ml-internals` | Configuration enabled |
@@ -219,7 +219,7 @@ Compared with [Chrome 156](chrome-156.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -258,7 +258,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `157.0.8103.38`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `157.0.8103.38` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

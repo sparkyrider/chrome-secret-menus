@@ -91,7 +91,7 @@ function diffGroup(previous, current, runtime) {
     const left = before.get(url);
     const right = after.get(url);
     if (!left || !right) {
-      rows.push([code(url), left ? 'Left this list' : 'Entered this list', left ? signature(left) : '—',
+      rows.push([code(url), left ? 'Removed from list' : 'Added to list', left ? signature(left) : '—',
         right ? signature(right) : '—'].map(cell => cell.replaceAll('|', '\\|')));
       continue;
     }
@@ -184,7 +184,7 @@ for (const release of all) {
     const revisions = builds.filter(build => build.version === version && build.chromiumRevision)
       .map(build => build.chromiumRevision);
     const revisionDiffers = revisions.length > 0 && !revisions.includes(runtime.record.capture.chromiumRevision);
-    evidence.set(milestone, {...runtime, revisionDiffers, kind: 'Runtime capture', groups: runtimeInventory(runtime.record)});
+    evidence.set(milestone, {...runtime, revisionDiffers, kind: 'Browser test', groups: runtimeInventory(runtime.record)});
   } else {
     if (!sourceFiles.has(sourceFile)) {
       throw new Error(`Missing milestone evidence for Chrome ${milestone} (${version})`);
@@ -205,33 +205,33 @@ for (const release of all) {
     }
     evidence.set(milestone, {
       path, record,
-      kind: record.correspondence === 'release' ? 'Release source' : 'Contemporary source',
+      kind: record.correspondence === 'release' ? 'Chromium source' : 'Chromium (Dec 2008)',
       groups: Object.fromEntries(Object.entries(record.groups).map(([key, group]) => [key, group.entries])),
     });
   }
 }
 
 function evidenceSummary(selected) {
-  if (selected.kind !== 'Runtime capture') {
+  if (selected.kind !== 'Browser test') {
     const {record} = selected;
     return [
-      `**Evidence** · ${selected.kind} · ${link('Pinned Chromium tree', sourceLink(record.sourceRef))} · ${link('Source inventory JSON', '../../' + selected.path)}.`,
+      `**Menu list** · ${link(selected.kind, sourceLink(record.sourceRef))} · ${link('Download URLs (JSON)', '../../' + selected.path)}.`,
       '',
-      'The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.',
+      'We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.',
     ];
   }
   const {record} = selected;
   const download = `https://storage.googleapis.com/chrome-for-testing-public/${record.capture.version}/mac-arm64/chrome-mac-arm64.zip`;
   const layout = record.capture.indexLayout === 'legacy'
-    ? 'This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it.'
-    : 'The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture.';
+    ? 'This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below.'
+    : 'Chrome shows which links are enabled. We left the switch for internal debugging pages off.';
   return [
-    `**Evidence** · Exact Chrome for Testing ${code(record.capture.version)} · macOS arm64 · Verified ${calendarDate(record.verifiedOn)} · ${link('Snapshot JSON', '../../' + selected.path)} · ${link('Official test binary', download)}.`,
+    `**Tested with** · Chrome for Testing ${code(record.capture.version)} · macOS arm64 · Verified ${calendarDate(record.verifiedOn)} · ${link('Snapshot JSON', '../../' + selected.path)} · ${link('Official test binary', download)}.`,
     '',
     `**Chromium revision** · ${link(code(record.capture.chromiumRevision), sourceLink(record.capture.chromiumRevision))}.`,
     '',
-    layout + ' Capture results can vary with the build, profile, flags, policy and feature configuration.',
-    ...(selected.revisionDiffers ? ['', 'The test binary reports a different Chromium revision than the desktop Stable feed records for this version. The inventory is tied to the test binary revision above.'] : []),
+    layout + ' Your list may differ depending on the build, profile, flags, policies and enabled features.',
+    ...(selected.revisionDiffers ? ['', 'Chromium Dash lists a different revision for this version. The URLs below come from the test build linked above.'] : []),
   ];
 }
 
@@ -239,7 +239,7 @@ function renderDiff(current, previous, previousMilestone) {
   if (!previous) return ['This is the first Stable milestone in the archive.'];
   if (current.kind !== previous.kind) {
     return [
-      `See ${link(`Chrome ${previousMilestone}`, page(previousMilestone))} for the preceding release. The evidence changed from ${previous.kind.toLowerCase()} to ${current.kind.toLowerCase()} across this boundary.`,
+      `We used a different method for ${link(`Chrome ${previousMilestone}`, page(previousMilestone))} (${previous.kind}). We can’t tell from these lists alone which URLs changed.`,
     ];
   }
   const allGroups = Object.keys(inventoryLabels).filter(key => current.groups[key] || previous.groups[key]);
@@ -248,21 +248,21 @@ function renderDiff(current, previous, previousMilestone) {
     const before = previous.groups[key];
     const after = current.groups[key];
     if (!before || !after) {
-      details.push(`**${inventoryLabels[key]}** ${after ? 'appears as a separate section in this inventory' : 'is absent as a separate section in this inventory'}.`, '');
+      details.push(`**${inventoryLabels[key]}** ${after ? 'now has its own section' : 'no longer has its own section'}.`, '');
       continue;
     }
-    const rows = diffGroup(before, after, current.kind === 'Runtime capture');
+    const rows = diffGroup(before, after, current.kind === 'Browser test');
     if (!rows.length) continue;
     details.push(`### Changes in ${inventoryLabels[key]}`, '', ...table(
-      ['URL', 'Observation', `Chrome ${previousMilestone}`, 'This release'],
+      ['URL', 'Change', `Chrome ${previousMilestone}`, 'This release'],
       rows,
     ), '');
   }
   return details.length ? [
-    `Compared with ${link(`Chrome ${previousMilestone}`, page(previousMilestone))}. Entries describe what each captured or source-defined list contains.`,
+    `Changes to the URL lists since ${link(`Chrome ${previousMilestone}`, page(previousMilestone))}.`,
     '',
     ...details.slice(0, -1),
-  ] : [`Comparable inventories match ${link(`Chrome ${previousMilestone}`, page(previousMilestone))}.`];
+  ] : [`The URL lists match those in ${link(`Chrome ${previousMilestone}`, page(previousMilestone))}.`];
 }
 
 function renderInventory(selected) {
@@ -274,8 +274,8 @@ function renderInventory(selected) {
     if (kind === 'commands') {
       lines.push('Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.', '');
     }
-    if (selected.kind === 'Runtime capture') {
-      lines.push(...table(['URL', 'Observation'], entries.map(({url, state}) => [code(url), state])), '');
+    if (selected.kind === 'Browser test') {
+      lines.push(...table(['URL', 'Status'], entries.map(({url, state}) => [code(url), state])), '');
       continue;
     }
     const {record} = selected;
@@ -304,15 +304,15 @@ function renderAnnouncement({status, representativeVersion, announcement}) {
   const date = link(calendarDate(announcement.date), announcement.url);
   if (status === 'skipped') return [`**Cancellation announced** · ${date}`, ''];
   if (announcement.scope === 'milestone') {
-    return [`**Milestone announced** · ${date}. The post does not confirm the exact indexed patch ${code(representativeVersion)}.`, ''];
+    return [`**Release announcement** · ${date}. Google announced this Chrome version without naming the specific build we used, ${code(representativeVersion)}.`, ''];
   }
-  return [`**Stable announcement** · ${date} · Indexed build ${code(representativeVersion)}`, ''];
+  return [`**Stable announcement** · ${date} · Build used ${code(representativeVersion)}`, ''];
 }
 
 function renderBuilds(release) {
   const {representativeVersion, builds} = release;
   const lines = [];
-  lines.push(`**Indexed build** · ${code(representativeVersion)}. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.`, '');
+  lines.push(`We used ${code(representativeVersion)} for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.`, '');
   lines.push(...table(
     ['Platform', 'Version', 'Record date (UTC for Dash)', 'Previous feed version', 'Chromium revision', 'Source'],
     builds.map(build => [
@@ -353,33 +353,30 @@ const index = [
 generated.set('README.md', readme.slice(0, readme.indexOf(start) + start.length) +
   '\n\n' + index + '\n\n' + readme.slice(readme.indexOf(end)));
 
-const overview = [
-  '# Chrome Stable release archive',
-  '',
-  `Desktop milestones through Chrome ${newest}, researched ${archive.researchedOn}. The indexed build anchors each URL inventory. Release pages also list the Windows, macOS, and Linux build records available for that milestone.`,
-  '',
-  `[Current guide](../README.md) · [URL history](urls/README.md) · [Menu history highlights](menu-history.md) · [Visual changes](screenshots/visual-changes.md) · [Screenshot coverage](screenshots/coverage.md) · [How to read the evidence](#how-to-read-the-evidence) · [Release catalog JSON](../data/releases/desktop-stable.json)`,
-  '',
-  '## How to read the evidence',
-  '',
-  '- **Runtime capture** records the index rendered by the exact macOS arm64 Chrome for Testing build in a fresh profile. Older builds expose list membership. The newer index exposes linked and disabled entries plus a separate internal debugging group.',
-  '- **Release source** uses the matching Chromium tag or versioned release commit. Source lists preserve build guards for all platforms represented in the file.',
-  '- **Contemporary source** gives same-era context for the first release using a pinned Chromium revision. Its connection to the exact Stable build is unverified.',
-  '- Record dates reflect Chromium Dash timestamps in UTC or the calendar date printed on a Chrome Releases announcement. Dash includes some staged builds and has limited Windows coverage before Chrome 48.',
-  '- A list change shows where evidence differs between indexed builds. Exact introduction, removal, and redirect history requires corroboration across patch versions and source changes.',
-  '',
-];
-
 const evidenceCounts = new Map();
 for (const {kind} of evidence.values()) {
   evidenceCounts.set(kind, (evidenceCounts.get(kind) ?? 0) + 1);
 }
+const overview = [
+  '# Chrome Stable release archive',
+  '',
+  `Pick a version from Chrome 1 through ${newest} to see its internal URLs, what changed since the previous release and the known Windows, macOS and Linux builds. Last updated ${calendarDate(archive.researchedOn)}.`,
+  '',
+  `[Current guide](../README.md) · [URL history](urls/README.md) · [Menu history highlights](menu-history.md) · [Visual changes](screenshots/visual-changes.md) · [Screenshot coverage](screenshots/coverage.md) · [Sources](#sources) · [Release catalog JSON](../data/releases/desktop-stable.json)`,
+  '',
+  '<a name="how-to-read-the-evidence"></a>', '',
+  '## Sources', '',
+  `We compare one build per major version. Of the **${evidence.size} desktop releases**, we ran ${evidenceCounts.get('Browser test') ?? 0} and checked the matching Chromium source for ${evidenceCounts.get('Chromium source') ?? 0}. Chrome 1 is the only version without an exact match.`, '',
+  '- **Browser test** · We opened `chrome://chrome-urls` in Chrome for Testing on macOS arm64 with a fresh profile. Older builds only show links. Newer builds also show disabled pages and a separate debugging section.',
+  '- **Chromium source** · We checked the Chromium tag or commit for that build. Some URLs only appear on certain operating systems, so we kept the build conditions from the code.',
+  '- **Chromium (Dec 2008)** · For [Chrome 1](releases/chrome-1.md), we used a Chromium revision from the day Chrome shipped.', '',
+  'An address can appear or disappear between patches. Check the build numbers and source history before relying on an exact date for a change.', '',
+];
+
 const records = all.flatMap(release => release.builds ?? []);
 const versionCount = new Set(records.map(record => record.version)).size;
 overview.push(
-  `**Coverage** · ${evidence.size} shipped milestones, ${evidenceCounts.get('Runtime capture') ?? 0} runtime inventories, ${evidenceCounts.get('Release source') ?? 0} release-source inventories, and ${evidenceCounts.get('Contemporary source') ?? 0} contemporary-source inventory.`,
-  '',
-  `The catalog contains **${versionCount.toLocaleString('en-US')} distinct version numbers** across ${records.length.toLocaleString('en-US')} platform records. A version can appear once for each operating system. Only the indexed build anchors the menu comparison. Historical patch records are incomplete, especially for the earliest Windows releases.`,
+  `The catalog contains **${versionCount.toLocaleString('en-US')} distinct version numbers** across ${records.length.toLocaleString('en-US')} platform records. A build can appear on more than one platform. Dates come from Chromium Dash (UTC) or Google’s release posts. Some builds rolled out in stages. Patch records are incomplete, especially for Windows before Chrome 48.`,
   '',
 );
 
@@ -396,7 +393,7 @@ for (let upperRange = rangeStart; upperRange >= 1; upperRange -= 25) {
       builds?.length ?? (status === 'skipped' ? '—' : '0'),
     ]);
   overview.push(`## Chrome ${upper}–${lower}`, '', ...table(
-    ['Milestone', 'Indexed build', 'Announcement', 'URL evidence', 'Build records'],
+    ['Milestone', 'Build used', 'Announcement', 'Source', 'Build records'],
     rows,
   ), '');
 }
@@ -454,9 +451,9 @@ for (const [milestone, selected] of [...evidence.entries()].reverse()) {
     for (const [url, sameUrl] of groupByUrl(entries)) {
       if (!history.has(url)) history.set(url, []);
       const observations = history.get(url);
-      const evidenceType = selected.kind === 'Runtime capture' ? 'runtime' :
-        (selected.kind === 'Release source' ? 'source' : 'contemporary');
-      const state = selected.kind === 'Runtime capture' ? signature(sameUrl) : undefined;
+      const evidenceType = selected.kind === 'Browser test' ? 'runtime' :
+        (selected.kind === 'Chromium source' ? 'source' : 'contemporary');
+      const state = selected.kind === 'Browser test' ? signature(sameUrl) : undefined;
       observations.push({milestone, evidence: evidenceType, group, ...(state && {state})});
     }
   }
@@ -503,11 +500,11 @@ for (const [url, observations] of [...history.entries()].sort(([left], [right]) 
 generated.set('docs/urls/README.md', [
   '# Chrome internal URL history', '',
   `[Release archive](../README.md) · [Current guide](../../README.md) · [Full history JSON](../../data/releases/url-history.json) · [Screenshot timelines](../screenshots/README.md)`, '',
-  `The archive contains ${history.size} distinct URLs in its browser captures and pinned source inventories. Each column shows the earliest and latest archive observations and the number of milestones observed when the range spans multiple releases. Gaps can occur. The history JSON preserves contiguous observation ranges by evidence, list and status.`,
+  `Use **Ctrl+F** or **⌘F** to search ${history.size} addresses. Click a version number to see that release’s URL list and what changed.`,
   '',
-  'Use browser Find to look up a URL. The linked release pages show its inventory group and the closest available comparison.',
+  'M11 means Chrome 11. A range like **M11 → M13 (3)** means we found the address in three versions, starting with Chrome 11 and ending with Chrome 13. Some ranges have gaps. The JSON download lists each uninterrupted run by source, list and status.',
   '',
-  ...table(['URL', 'Observed lists', 'Runtime', 'Release source', 'Contemporary source'], indexRows),
+  ...table(['URL', 'List', 'Browser', 'Chromium source', 'Chromium (Dec 2008)'], indexRows),
   '',
 ].join('\n'));
 generated.set('data/releases/url-history.json', JSON.stringify({schemaVersion: 1, urls: ledger}, null, 2) + '\n');

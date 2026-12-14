@@ -2,22 +2,22 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 75 →](chrome-75.md) · [← Chrome 73](chrome-73.md)
 
-**Stable announcement** · [April 23, 2019](https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_23.html) · Indexed build `74.0.3729.108`
+**Stable announcement** · [April 23, 2019](https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_23.html) · Build used `74.0.3729.108`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/74.0.3729.108) · [Source inventory JSON](../../data/source/chrome-74.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/74.0.3729.108) · [Download URLs (JSON)](../../data/source/chrome-74.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 73](chrome-73.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 73](chrome-73.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 73 | This release |
+| URL | Change | Chrome 73 | This release |
 | --- | --- | --- | --- |
-| `chrome://process-internals` | Entered this list | — | Always listed |
-| `chrome://taskscheduler-internals` | Left this list | Always listed | — |
+| `chrome://process-internals` | Added to list | — | Always listed |
+| `chrome://taskscheduler-internals` | Removed from list | Always listed | — |
 
 ## URL inventory
 
@@ -144,7 +144,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `74.0.3729.108`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `74.0.3729.108` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

@@ -20,7 +20,9 @@ Chrome 132 shows Is Discardable and Is Freezable side by side, with View Reason 
 | ![Tab discards in Chrome for Testing 131.0.6778.69](../views/discards-separates-freeze-and-discard-eligibility-before.webp) | ![Tab discards in Chrome for Testing 132.0.6834.83](../views/discards-separates-freeze-and-discard-eligibility-after.webp) |
 | *Chrome 131. The table reports discard eligibility.* · [Original capture](../images/31/31cdb57ea5309ad7521a4a21676efbf21f179e5334f7b322fde04ab9542473e3.webp) | *Chrome 132. Separate Is Discardable and Is Freezable columns show which actions are available and provide reason links.* · [Original capture](../images/dc/dc018c70d42d87eedc4f3bf0c4d365e3adc2bd5816c5bb525fd678d44fb2966f.webp) |
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `158.0.8127.36` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/14d6f648e8cd7ad750a4044200ce94d3321be260) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.36/mac-arm64/chrome-mac-arm64.zip).
 
@@ -28,9 +30,11 @@ Chrome for Testing · `158.0.8127.36` · macOS arm64 · captured 2026-11-23 · [
 
 *Chrome 158. The Discards table shows tab lifecycle and discard eligibility, with a Memory tab in the top bar.* · [Original capture](../images/31/311ff914ced11d67c786e44c6e47326cae31de735047e4bf119ae230a0409307.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

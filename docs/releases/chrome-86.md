@@ -2,25 +2,25 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 87 →](chrome-87.md) · [← Chrome 85](chrome-85.md)
 
-**Stable announcement** · [October 6, 2020](https://chromereleases.googleblog.com/2020/10/stable-channel-update-for-desktop.html) · Indexed build `86.0.4240.75`
+**Stable announcement** · [October 6, 2020](https://chromereleases.googleblog.com/2020/10/stable-channel-update-for-desktop.html) · Build used `86.0.4240.75`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/86.0.4240.75) · [Source inventory JSON](../../data/source/chrome-86.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/86.0.4240.75) · [Download URLs (JSON)](../../data/source/chrome-86.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 85](chrome-85.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 85](chrome-85.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 85 | This release |
+| URL | Change | Chrome 85 | This release |
 | --- | --- | --- | --- |
 | `chrome://discards` | Build condition changed | defined(OS_WIN) \|\| defined(OS_MACOSX) \|\| defined(OS_LINUX) | defined(OS_WIN) \|\| defined(OS_MAC) \|\| defined(OS_LINUX) \|\|  defined(OS_CHROMEOS) |
 | `chrome://linux-proxy-config` | Build condition changed | defined(OS_POSIX) && !defined(OS_MACOSX) && !defined(OS_ANDROID) | defined(OS_POSIX) && !defined(OS_MAC) && !defined(OS_ANDROID) |
 | `chrome://sandbox` | Build condition changed | defined(OS_WIN) \|\| defined(OS_LINUX) \|\| defined(OS_ANDROID) | defined(OS_WIN) \|\| defined(OS_LINUX) \|\| defined(OS_CHROMEOS) \|\|  defined(OS_ANDROID) |
 
-**Subpages under chrome://internals** appears as a separate section in this inventory.
+**Subpages under chrome://internals** now has its own section.
 
 ## URL inventory
 
@@ -164,7 +164,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `86.0.4240.75`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `86.0.4240.75` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

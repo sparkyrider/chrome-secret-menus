@@ -11,7 +11,9 @@ Chrome 131 places an illustration above Recent activity. With the illustration g
 | ![Site settings in Chrome for Testing 131.0.6778.69](../views/site-settings-brings-permission-categories-higher-before.webp) | ![Site settings in Chrome for Testing 132.0.6834.83](../views/site-settings-brings-permission-categories-higher-after.webp) |
 | *Chrome 131. An illustration sits above Recent activity and pushes most permission categories below the viewport.* · [Original capture](../images/d1/d1afb620498c481465cab6852bfc54f5844e3f765761ac82f392547259a86031.webp) | *Chrome 132. Removing the illustration brings Location, Camera, Microphone, and Notifications into the same view.* · [Original capture](../images/c8/c876d8782a8cf5916dec7601e4771e9f093e0fe96dddf4d56f1167502ca53498.webp) |
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -19,9 +21,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. Site settings shows the default permissions for Location, Camera, Microphone, and Notifications in a fresh profile.* · [Original capture](../images/32/3222b5b780c751627c5bee85de0da2b87047e1230dde9f0a65ec1c3c0d5ed065.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

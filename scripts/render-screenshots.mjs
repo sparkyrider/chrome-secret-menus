@@ -301,7 +301,7 @@ function changeImages(change, path) {
   if (!change.before) {
     const release = link(`Chrome ${change.previousMilestone} URL inventory`,
       from(path, `docs/releases/chrome-${change.previousMilestone}.md`) + '#url-inventory');
-    return [`Earlier evidence in the ${release}. Screenshot from ${newer}.`, '', after.image, '', after.caption, ''];
+    return [`Compare the ${release} with this screenshot from ${newer}.`, '', after.image, '', after.caption, ''];
   }
   const before = screenshotFigure(change.before, change.page, path);
   return table([`Earlier build ${buildLink(change.before.capture, path)}`, `Later build ${newer}`],
@@ -311,7 +311,7 @@ function changeImages(change, path) {
 files.set(changesPath, [
   '# What changed in Chrome’s internal pages', '',
   '[Screenshot gallery](README.md) · [Milestone coverage](coverage.md) · [Release archive](../README.md)', '',
-  'These comparisons show visible controls, labels, and diagnostic sections. Crops focus on the changed area, and orange marks point to details that are easy to miss. Each original capture is linked beneath its image. Comparisons use the same product, platform, and debugging state. Graphics status and tab rows describe the capture environment.', '',
+  'Look for the orange marks on smaller changes. Use the link below each crop to open the original screenshot. Each pair uses the same browser, platform and debugging settings. Your GPU details and open tabs will differ.', '',
   ...visualChanges.flatMap(change => [
     `## ${change.title}`, '',
     change.description, '',
@@ -335,9 +335,9 @@ for (const [milestone, versions] of Object.entries(testingVersions)) {
 }
 const coverage = [
   '# Screenshot coverage by milestone', '',
-  `Screenshots cover **${coveredMilestones.size} of ${releases.filter(r => r.status === 'released').length} shipped desktop milestones**. Chrome for Testing covers ${testingMilestones.size} milestones. The other ${coveredMilestones.size - testingMilestones.size} have same-era Chromium screenshots. Those show Chromium's interface and cannot establish exactly what shipped in Google Chrome.`, '',
+  `Screenshots cover **${coveredMilestones.size} of ${releases.filter(r => r.status === 'released').length} desktop releases**. We ran Chrome for Testing for ${testingMilestones.size} versions. For the other ${coveredMilestones.size - testingMilestones.size}, we used Chromium builds from the same period. Those show Chromium's interface and cannot establish exactly what shipped in Google Chrome.`, '',
   `Of ${desktopVersions.size.toLocaleString('en-US')} distinct desktop versions in the archive, ${matchingCount} matched a Chrome for Testing Mac arm64 download on ${availability.chromeForTesting.checkedOn}. We have screenshots for ${testedMatchCount} of those versions. The build pages list the capture platform, any Linux fallback, and which pages could be captured. ${link('Download availability data', '../../data/screenshots/availability.json')} · ${link('Official Chrome for Testing catalog', availability.chromeForTesting.source)}.`, '',
-  'The indexed build is the version selected for the release inventory. A matching screenshot may come from a different operating system. Some builds cover only selected pages.', '',
+  'The second column shows the build we used for the menu list. Check the platform next to each screenshot link. We sometimes used a different OS or captured only a few pages.', '',
   `[Screenshot gallery](README.md) · [Release archive](../README.md)`, '',
   ...table(['Milestone', 'Indexed Chrome version', 'Matching test versions', 'Screenshot builds'], releases.map(release => [
     link(`Chrome ${release.milestone}`, `../releases/chrome-${release.milestone}.md`),
@@ -361,31 +361,31 @@ const coverageRows = urlHistory.map(entry => {
   const available = urlsWithTimelines.get(entry.url);
   const configured = pages.filter(page => page.url.replace(/\/$/, '') === entry.url);
   const last = Math.max(...entry.ranges.map(range => range.through));
-  let visual = 'Inventory evidence';
+  let visual = 'URL list only';
   if (available) {
     visual = available.map(page => link(page.title, `pages/${page.id}.md`)).join(' · ');
   } else if (entry.ranges.some(range => range.group === 'commands')) {
     visual = 'Debug command';
   } else if (entry.url.startsWith('chrome-untrusted://') || entry.url.includes('.top-chrome')) {
-    visual = 'Embedded or browser-owned surface';
+    visual = 'Embedded page or browser panel';
   } else if (configured.length) {
-    visual = 'In the capture catalog';
+    visual = 'No screenshot yet';
   }
   return [code(entry.url), link(`Chrome ${last}`, `../releases/chrome-${last}.md`), visual];
 });
 files.set(routeCoveragePath, [
   '# Visual coverage of known Chrome URLs', '',
   `[Screenshot gallery](README.md) · [Milestone coverage](coverage.md) · [URL history](../urls/README.md)`, '',
-  'The historical URL index includes navigable pages, browser-owned panels, debug commands, and addresses known from tagged source. The visual coverage column links to captured page views and records where a URL is represented by an inventory.', '',
-  ...table(['URL', 'Latest indexed observation', 'Visual coverage'], coverageRows),
+  'Find an address to see the last version that listed it. The final column links to screenshots when available. Some addresses open inside a browser panel or run a command.', '',
+  ...table(['URL', 'Last listed in', 'Screenshots'], coverageRows),
 ].join('\n'));
 const screenshotCount = Array.from(byRoute.values()).reduce((total, rows) => total + rows.length, 0);
 const overview = [
   '# Chrome internal page screenshots', '',
-  '[See what changed between builds](visual-changes.md) for reviewed comparisons of controls, layouts, and diagnostic sections.', '',
+  '[Compare screenshots side by side](visual-changes.md) to see which settings moved, changed or disappeared.', '',
   '[Screenshot coverage by milestone](coverage.md) · [Coverage by URL](url-coverage.md) · [Visual troubleshooting guides](../guides/README.md) · [Release archive](../README.md) · [Current guide](../../README.md)', '',
-  `The archive has ${screenshotCount.toLocaleString('en-US')} observations across ${captures.length} browser builds and ${eligibleRoutes.length} page views. Each image comes from a real browser with a temporary profile. The build pages record its product, exact version, revision, platform, viewport, and capture date. Some images show only part of the page to exclude local paths and machine-specific values.`, '',
-  'Each timeline starts with the newest milestone captured for that page. We feature the indexed build when available. The evidence table lists the other patches and links identical captures together.', '',
+  `We took ${screenshotCount.toLocaleString('en-US')} screenshots of ${eligibleRoutes.length} page views across ${captures.length} browser builds using temporary profiles. Some images are cropped to hide local paths and device details. Click a build number for the browser, version, revision, platform, window size and date.`, '',
+  'Pick a page to see its latest screenshot and older versions. Where possible, we show the build used for the menu list. Identical screenshots share a row.', '',
 ];
 
 for (const group of new Set(pages.map(page => page.group))) {
@@ -417,7 +417,7 @@ for (const page of eligibleRoutes) {
     const candidate = views.get(`page-${page.id}`);
     const view = candidate?.image === newest.observation.image ? candidate : undefined;
     const figure = screenshotFigure({...newest, view, caption: view?.caption}, page, path);
-    lines.push('## Newest covered milestone', '', `${buildEvidence(newest.capture)}.`, '',
+    lines.push('<a name="newest-covered-milestone"></a>', '', '## Latest screenshot', '', `${buildEvidence(newest.capture)}.`, '',
       figure.image, '', figure.caption, '');
   }
 
@@ -430,8 +430,8 @@ for (const page of eligibleRoutes) {
     else images.set(key, {builds: [capture], observation});
   }
 
-  lines.push('## Capture evidence by image', '',
-    'Builds share a row when the screenshot and capture context match. Each listed build has its own observation.', '', ...table(
+  lines.push('<a name="capture-evidence-by-image"></a>', '', '## Screenshots by build', '',
+    'We took a screenshot in each build. Builds share a row when the image and settings match.', '', ...table(
     ['Builds', 'Product', 'Platform', 'Debugging', 'Displayed address', 'Screenshot'],
     Array.from(images.values(), ({builds, observation}) => [
       builds.map(capture => buildLink(capture, path)).join(' · '), productNames[builds[0].family],
@@ -451,11 +451,11 @@ for (const capture of captures) {
     `# ${productNames[capture.family]} ${capture.version} screenshots`, '',
     `[Screenshot gallery](../README.md) · [Chrome ${capture.milestone} release history](../../releases/chrome-${capture.milestone}.md)`, '',
     `${buildEvidence(capture)}.`, '',
-    `The capture used a ${capture.width} × ${capture.viewportHeight} viewport on kernel ${code(capture.osKernelRelease)}${capture.environment ? ` in ${capture.environment}` : ''}.`, '',
+    `Viewport ${capture.width} × ${capture.viewportHeight} · Kernel ${code(capture.osKernelRelease)}${capture.environment ? ` in ${capture.environment}` : ''}.`, '',
   ];
-  if (capture.family === 'chromium') lines.push(`This archived Chromium build gives a same-milestone reference. The Chrome release archive indexes ${code(capture.indexedVersion)}.`, '');
-  if (capture.selection === 'featured') lines.push('This build was captured for the featured page timelines.', '');
-  if (capture.selection === 'targeted') lines.push('This build was captured for a specific page comparison.', '');
+  if (capture.family === 'chromium') lines.push(`These screenshots show Chromium. The menu list for this Chrome version uses ${code(capture.indexedVersion)}.`, '');
+  if (capture.selection === 'featured') lines.push('The page timelines use screenshots from this build.', '');
+  if (capture.selection === 'targeted') lines.push('We ran this build to compare specific pages.', '');
   const changed = visualChanges.filter(change => change.after.capture.id === capture.id);
   if (changed.length) lines.push('## Visual changes', '', ...changeLinks(changed, path), '');
   lines.push('## All capture results', '', ...table(

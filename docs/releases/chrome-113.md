@@ -2,27 +2,27 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 114 →](chrome-114.md) · [← Chrome 112](chrome-112.md)
 
-**Stable announcement** · [May 2, 2023](https://chromereleases.googleblog.com/2023/05/stable-channel-update-for-desktop.html) · Indexed build `113.0.5672.63`
+**Stable announcement** · [May 2, 2023](https://chromereleases.googleblog.com/2023/05/stable-channel-update-for-desktop.html) · Build used `113.0.5672.63`
 
-**Evidence** · Exact Chrome for Testing `113.0.5672.63` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-113.0.5672.63-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/113.0.5672.63/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `113.0.5672.63` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-113.0.5672.63-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/113.0.5672.63/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`0e1a4471d5ae5bf128b1bd8f4d627c8cbd55f70c`](https://chromium.googlesource.com/chromium/src/+/0e1a4471d5ae5bf128b1bd8f4d627c8cbd55f70c).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
-The test binary reports a different Chromium revision than the desktop Stable feed records for this version. The inventory is tied to the test binary revision above.
+Chromium Dash lists a different revision for this version. The URLs below come from the test build linked above.
 
 [Screenshots from Chrome for Testing 113.0.5672.63](../screenshots/builds/chrome-for-testing-113.0.5672.63-macos-arm64.md).
 
 ## Changes from the previous release
 
-See [Chrome 112](chrome-112.md) for the preceding release. The evidence changed from release source to runtime capture across this boundary.
+We used a different method for [Chrome 112](chrome-112.md) (Chromium source). We can’t tell from these lists alone which URLs changed.
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://accessibility` | Listed |
@@ -105,7 +105,7 @@ See [Chrome 112](chrome-112.md) for the preceding release. The evidence changed 
 
 ### Subpages under chrome://internals
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://internals/session-service` | Listed |
 
@@ -113,7 +113,7 @@ See [Chrome 112](chrome-112.md) for the preceding release. The evidence changed 
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -134,7 +134,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `113.0.5672.63`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `113.0.5672.63` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

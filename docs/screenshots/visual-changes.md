@@ -2,7 +2,7 @@
 
 [Screenshot gallery](README.md) · [Milestone coverage](coverage.md) · [Release archive](../README.md)
 
-These comparisons show visible controls, labels, and diagnostic sections. Crops focus on the changed area, and orange marks point to details that are easy to miss. Each original capture is linked beneath its image. Comparisons use the same product, platform, and debugging state. Graphics status and tab rows describe the capture environment.
+Look for the orange marks on smaller changes. Use the link below each crop to open the original screenshot. Each pair uses the same browser, platform and debugging settings. Your GPU details and open tabs will differ.
 
 ## Craft appears in the URL index
 
@@ -52,7 +52,7 @@ Page timeline · [Isolated Web App Developer Tool](pages/iwa-dev.md)
 
 The Chrome 156 index marks `chrome://iwa-dev` disabled. In Chrome 157 the page opens and lists the two flags needed to use developer tools for Isolated Web Apps.
 
-Earlier evidence in the [Chrome 156 URL inventory](../releases/chrome-156.md#url-inventory). Screenshot from [`157.0.8103.38`](builds/chrome-for-testing-157.0.8103.38-macos-arm64.md).
+Compare the [Chrome 156 URL inventory](../releases/chrome-156.md#url-inventory) with this screenshot from [`157.0.8103.38`](builds/chrome-for-testing-157.0.8103.38-macos-arm64.md).
 
 ![Isolated Web App Developer Tool in Chrome for Testing 157.0.8103.38](views/the-isolated-web-app-developer-tool-opens-after.webp)
 
@@ -130,7 +130,7 @@ Page timeline · [GPU Internals](pages/gpu.md)
 
 The Chrome 134 inventory lists `chrome://discards` with regular WebUI pages. In Chrome 135 it appears as plain text in the separate Internal Debugging Page URLs section until the switch is enabled.
 
-Earlier evidence in the [Chrome 134 URL inventory](../releases/chrome-134.md#url-inventory). Screenshot from [`135.0.7049.84`](builds/chrome-for-testing-135.0.7049.84-macos-arm64.md).
+Compare the [Chrome 134 URL inventory](../releases/chrome-134.md#url-inventory) with this screenshot from [`135.0.7049.84`](builds/chrome-for-testing-135.0.7049.84-macos-arm64.md).
 
 ![The internal debugging list with debugging off in Chrome for Testing 135.0.7049.84](views/the-url-index-adds-an-internal-debugging-switch-after.webp)
 

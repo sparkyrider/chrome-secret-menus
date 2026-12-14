@@ -2,33 +2,33 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 138 →](chrome-138.md) · [← Chrome 136](chrome-136.md)
 
-**Stable announcement** · [May 27, 2025](https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html) · Indexed build `137.0.7151.55`
+**Stable announcement** · [May 27, 2025](https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html) · Build used `137.0.7151.55`
 
-**Evidence** · Exact Chrome for Testing `137.0.7151.55` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-137.0.7151.55-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/137.0.7151.55/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `137.0.7151.55` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-137.0.7151.55-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/137.0.7151.55/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`254bc711794d7ad269495f3d419a209935b78cad`](https://chromium.googlesource.com/chromium/src/+/254bc711794d7ad269495f3d419a209935b78cad).
 
-The WebUI index reports configuration state. Internal debugging pages have a separate master toggle, which was off during the capture. Capture results can vary with the build, profile, flags, policy and feature configuration.
+Chrome shows which links are enabled. We left the switch for internal debugging pages off. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 137.0.7151.55](../screenshots/builds/chrome-for-testing-137.0.7151.55-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 136](chrome-136.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 136](chrome-136.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 136 | This release |
+| URL | Change | Chrome 136 | This release |
 | --- | --- | --- | --- |
 | `chrome-untrusted://data-sharing` | State changed | Disabled | Enabled |
-| `chrome://newtab-footer` | Entered this list | — | Disabled |
-| `chrome://privacy-sandbox-base-dialog` | Entered this list | — | Enabled |
+| `chrome://newtab-footer` | Added to list | — | Disabled |
+| `chrome://privacy-sandbox-base-dialog` | Added to list | — | Enabled |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://accessibility` | Enabled |
 | `chrome://app-service-internals` | Enabled |
@@ -143,7 +143,7 @@ Compared with [Chrome 136](chrome-136.md). Entries describe what each captured o
 
 ### Internal Debugging Page URLs
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://commerce-internals` | Configuration enabled |
 | `chrome://data-sharing-internals` | Configuration enabled |
@@ -176,7 +176,7 @@ Compared with [Chrome 136](chrome-136.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -199,7 +199,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `137.0.7151.55`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `137.0.7151.55` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

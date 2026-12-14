@@ -2,21 +2,21 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 15 →](chrome-15.md) · [← Chrome 13](chrome-13.md)
 
-**Stable announcement** · [September 16, 2011](https://chromereleases.googleblog.com/2011/09/stable-channel-update_16.html) · Indexed build `14.0.835.163`
+**Stable announcement** · [September 16, 2011](https://chromereleases.googleblog.com/2011/09/stable-channel-update_16.html) · Build used `14.0.835.163`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/14.0.835.163) · [Source inventory JSON](../../data/source/chrome-14.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/14.0.835.163) · [Download URLs (JSON)](../../data/source/chrome-14.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 13](chrome-13.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 13](chrome-13.md).
 
-**About index paths** is absent as a separate section in this inventory.
+**About index paths** no longer has its own section.
 
-**Chrome URL index hosts** appears as a separate section in this inventory.
+**Chrome URL index hosts** now has its own section.
 
-**Commands listed for debugging** appears as a separate section in this inventory.
+**Commands listed for debugging** now has its own section.
 
 ## URL inventory
 
@@ -91,7 +91,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `14.0.835.163`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `14.0.835.163` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

@@ -4,9 +4,9 @@
 
 Chromium · `105.0.5195.0` · macOS arm64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/dcca26f5109ebb79e0c209e6c6a187cd202b945a) · [Official binary](https://storage.googleapis.com/chromium-browser-snapshots/Mac_Arm/1027019/chrome-mac.zip).
 
-The capture used a 960 × 640 viewport on kernel `27.2.0`.
+Viewport 960 × 640 · Kernel `27.2.0`.
 
-This archived Chromium build gives a same-milestone reference. The Chrome release archive indexes `105.0.5195.52`.
+These screenshots show Chromium. The menu list for this Chrome version uses `105.0.5195.52`.
 
 ## All capture results
 

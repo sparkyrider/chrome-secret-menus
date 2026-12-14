@@ -4,11 +4,11 @@
 
 Chromium · `108.0.5359.0` · Linux x64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/e181dfcb24e050aa91cf8f21ab93cd5f3a657847) · [Official binary](https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/1058946/chrome-linux.zip).
 
-The capture used a 960 × 640 viewport on kernel `6.1.0-56-cloud-amd64` in an isolated Debian x86-64 VM.
+Viewport 960 × 640 · Kernel `6.1.0-56-cloud-amd64` in an isolated Debian x86-64 VM.
 
-This archived Chromium build gives a same-milestone reference. The Chrome release archive indexes `108.0.5359.71`.
+These screenshots show Chromium. The menu list for this Chrome version uses `108.0.5359.71`.
 
-This build was captured for the featured page timelines.
+The page timelines use screenshots from this build.
 
 ## All capture results
 

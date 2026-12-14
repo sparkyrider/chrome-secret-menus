@@ -4,9 +4,9 @@
 
 Chrome for Testing · `120.0.6099.109` · Linux x64 · captured 2026-11-23 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/3419140ab665596f21b385ce136419fde0924272) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/120.0.6099.109/linux64/chrome-linux64.zip).
 
-The capture used a 960 × 640 viewport on kernel `6.1.0-56-cloud-amd64` in an isolated Debian x86-64 VM.
+Viewport 960 × 640 · Kernel `6.1.0-56-cloud-amd64` in an isolated Debian x86-64 VM.
 
-This build was captured for the featured page timelines.
+The page timelines use screenshots from this build.
 
 ## All capture results
 

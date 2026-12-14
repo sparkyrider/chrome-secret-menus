@@ -1,10 +1,10 @@
 # Screenshot coverage by milestone
 
-Screenshots cover **70 of 158 shipped desktop milestones**. Chrome for Testing covers 47 milestones. The other 23 have same-era Chromium screenshots. Those show Chromium's interface and cannot establish exactly what shipped in Google Chrome.
+Screenshots cover **70 of 158 desktop releases**. We ran Chrome for Testing for 47 versions. For the other 23, we used Chromium builds from the same period. Those show Chromium's interface and cannot establish exactly what shipped in Google Chrome.
 
 Of 1,252 distinct desktop versions in the archive, 230 matched a Chrome for Testing Mac arm64 download on 2026-12-14. We have screenshots for 230 of those versions. The build pages list the capture platform, any Linux fallback, and which pages could be captured. [Download availability data](../../data/screenshots/availability.json) · [Official Chrome for Testing catalog](https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json).
 
-The indexed build is the version selected for the release inventory. A matching screenshot may come from a different operating system. Some builds cover only selected pages.
+The second column shows the build we used for the menu list. Check the platform next to each screenshot link. We sometimes used a different OS or captured only a few pages.
 
 [Screenshot gallery](README.md) · [Release archive](../README.md)
 

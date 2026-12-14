@@ -2,56 +2,56 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 132 →](chrome-132.md) · [← Chrome 130](chrome-130.md)
 
-**Stable announcement** · [November 12, 2024](https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html) · Indexed build `131.0.6778.69`
+**Stable announcement** · [November 12, 2024](https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html) · Build used `131.0.6778.69`
 
-**Evidence** · Exact Chrome for Testing `131.0.6778.69` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-131.0.6778.69-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.69/mac-arm64/chrome-mac-arm64.zip).
+**Tested with** · Chrome for Testing `131.0.6778.69` · macOS arm64 · Verified November 23, 2026 · [Snapshot JSON](../../data/chrome-131.0.6778.69-macos-arm64.json) · [Official test binary](https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.69/mac-arm64/chrome-mac-arm64.zip).
 
 **Chromium revision** · [`77e2244bbcda3ab9362d5b8aeeb006a86a6d4832`](https://chromium.googlesource.com/chromium/src/+/77e2244bbcda3ab9362d5b8aeeb006a86a6d4832).
 
-This build displayed the legacy index. It reported list membership for linked pages. The separate internals subsection appears below when the build rendered it. Capture results can vary with the build, profile, flags, policy and feature configuration.
+This version of Chrome lists links without an enabled or disabled status. If Chrome showed a separate list of internal pages, we included it below. Your list may differ depending on the build, profile, flags, policies and enabled features.
 
 [Screenshots from Chrome for Testing 131.0.6778.69](../screenshots/builds/chrome-for-testing-131.0.6778.69-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 130](chrome-130.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 130](chrome-130.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 130 | This release |
+| URL | Change | Chrome 130 | This release |
 | --- | --- | --- | --- |
-| `chrome://access-code-cast` | Entered this list | — | Listed |
-| `chrome://browser-switch` | Entered this list | — | Listed |
-| `chrome://chrome` | Entered this list | — | Listed |
-| `chrome://chrome-signin` | Entered this list | — | Listed |
-| `chrome://connection-help` | Entered this list | — | Listed |
-| `chrome://connection-monitoring-detected` | Entered this list | — | Listed |
-| `chrome://identity-internals` | Entered this list | — | Listed |
-| `chrome://internals` | Entered this list | — | Listed |
-| `chrome://intro` | Entered this list | — | Listed |
-| `chrome://managed-user-profile-notice` | Entered this list | — | Listed |
-| `chrome://media-router-internals` | Entered this list | — | Listed |
-| `chrome://omnibox-popup.top-chrome` | Entered this list | — | Listed |
-| `chrome://on-device-translation-internals` | Entered this list | — | Listed |
-| `chrome://privacy-sandbox-dialog` | Entered this list | — | Listed |
-| `chrome://privacy-sandbox-internals` | Entered this list | — | Listed |
-| `chrome://profile-customization` | Entered this list | — | Listed |
-| `chrome://profile-picker` | Entered this list | — | Listed |
-| `chrome://reset-password` | Entered this list | — | Listed |
-| `chrome://search-engine-choice` | Entered this list | — | Listed |
-| `chrome://signin-dice-web-intercept.top-chrome` | Entered this list | — | Listed |
-| `chrome://signin-email-confirmation` | Entered this list | — | Listed |
-| `chrome://signin-error` | Entered this list | — | Listed |
-| `chrome://signin-reauth` | Entered this list | — | Listed |
-| `chrome://support-tool` | Entered this list | — | Listed |
-| `chrome://view-cert` | Entered this list | — | Listed |
-| `chrome://welcome` | Entered this list | — | Listed |
+| `chrome://access-code-cast` | Added to list | — | Listed |
+| `chrome://browser-switch` | Added to list | — | Listed |
+| `chrome://chrome` | Added to list | — | Listed |
+| `chrome://chrome-signin` | Added to list | — | Listed |
+| `chrome://connection-help` | Added to list | — | Listed |
+| `chrome://connection-monitoring-detected` | Added to list | — | Listed |
+| `chrome://identity-internals` | Added to list | — | Listed |
+| `chrome://internals` | Added to list | — | Listed |
+| `chrome://intro` | Added to list | — | Listed |
+| `chrome://managed-user-profile-notice` | Added to list | — | Listed |
+| `chrome://media-router-internals` | Added to list | — | Listed |
+| `chrome://omnibox-popup.top-chrome` | Added to list | — | Listed |
+| `chrome://on-device-translation-internals` | Added to list | — | Listed |
+| `chrome://privacy-sandbox-dialog` | Added to list | — | Listed |
+| `chrome://privacy-sandbox-internals` | Added to list | — | Listed |
+| `chrome://profile-customization` | Added to list | — | Listed |
+| `chrome://profile-picker` | Added to list | — | Listed |
+| `chrome://reset-password` | Added to list | — | Listed |
+| `chrome://search-engine-choice` | Added to list | — | Listed |
+| `chrome://signin-dice-web-intercept.top-chrome` | Added to list | — | Listed |
+| `chrome://signin-email-confirmation` | Added to list | — | Listed |
+| `chrome://signin-error` | Added to list | — | Listed |
+| `chrome://signin-reauth` | Added to list | — | Listed |
+| `chrome://support-tool` | Added to list | — | Listed |
+| `chrome://view-cert` | Added to list | — | Listed |
+| `chrome://welcome` | Added to list | — | Listed |
 
 ## URL inventory
 
 ### Chrome URL index hosts
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://about` | Listed |
 | `chrome://access-code-cast` | Listed |
@@ -187,7 +187,7 @@ Compared with [Chrome 130](chrome-130.md). Entries describe what each captured o
 
 ### Subpages under chrome://internals
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://internals/session-service` | Listed |
 
@@ -195,7 +195,7 @@ Compared with [Chrome 130](chrome-130.md). Entries describe what each captured o
 
 Chrome lists these commands for debugging. Some can crash or hang the browser or renderer.
 
-| URL | Observation |
+| URL | Status |
 | --- | --- |
 | `chrome://badcastcrash` | Listed command |
 | `chrome://inducebrowsercrashforrealz` | Listed command |
@@ -217,7 +217,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `131.0.6778.69`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `131.0.6778.69` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

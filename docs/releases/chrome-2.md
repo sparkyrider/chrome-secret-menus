@@ -2,15 +2,15 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 3 →](chrome-3.md) · [← Chrome 1](chrome-1.md)
 
-**Stable announcement** · [May 21, 2009](https://chromereleases.googleblog.com/2009/05/stable-update-google-chrome-2017228.html) · Indexed build `2.0.172.28`
+**Stable announcement** · [May 21, 2009](https://chromereleases.googleblog.com/2009/05/stable-update-google-chrome-2017228.html) · Build used `2.0.172.28`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/50599ad70bb9e4d4423a16858951bab06ee923ac) · [Source inventory JSON](../../data/source/chrome-2.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/50599ad70bb9e4d4423a16858951bab06ee923ac) · [Download URLs (JSON)](../../data/source/chrome-2.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-See [Chrome 1](chrome-1.md) for the preceding release. The evidence changed from contemporary source to release source across this boundary.
+We used a different method for [Chrome 1](chrome-1.md) (Chromium (Dec 2008)). We can’t tell from these lists alone which URLs changed.
 
 ## URL inventory
 
@@ -34,7 +34,7 @@ See [Chrome 1](chrome-1.md) for the preceding release. The evidence changed from
 
 ## Desktop Stable builds
 
-**Indexed build** · `2.0.172.28`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `2.0.172.28` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

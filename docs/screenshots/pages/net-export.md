@@ -11,7 +11,9 @@ Chrome 151 shows capture modes and a maximum log size. Chrome 152 adds a File Fo
 | ![NetLog export in Chrome for Testing 151.0.7922.71](../views/netlog-export-offers-ndjson-before.webp) | ![NetLog export in Chrome for Testing 152.0.7977.64](../views/netlog-export-offers-ndjson-after.webp) |
 | *Chrome 151. The form offers logging modes and a maximum log size.* · [Original capture](../images/2a/2a14e4021db3bf3ae0ced291e416681f09e90f1cefb21a75355cebb2db4bb382.webp) | *Chrome 152. File Format lets you choose between JSON and NDJSON.* · [Original capture](../images/80/8049f2c1d04c7b2d67147c46db7cf8c684a563f210bafe161f0348d4230f4000.webp) |
 
-## Newest covered milestone
+<a name="newest-covered-milestone"></a>
+
+## Latest screenshot
 
 Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [Chromium revision](https://chromium.googlesource.com/chromium/src/+/feb46ee808abee961e9321277b70b55697d3f8ad) · [Official binary](https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/mac-arm64/chrome-mac-arm64.zip).
 
@@ -19,9 +21,11 @@ Chrome for Testing · `159.0.8154.59` · macOS arm64 · captured 2026-12-14 · [
 
 *Chrome 159. The NetLog form offers a privacy mode, a file format, and a maximum log size before you start logging.* · [Original capture](../images/4f/4f364f28178a2d81c1c1f5542712d5c8da068a508d40f949958f6f8ffed43212.webp)
 
-## Capture evidence by image
+<a name="capture-evidence-by-image"></a>
 
-Builds share a row when the screenshot and capture context match. Each listed build has its own observation.
+## Screenshots by build
+
+We took a screenshot in each build. Builds share a row when the image and settings match.
 
 | Builds | Product | Platform | Debugging | Displayed address | Screenshot |
 | --- | --- | --- | --- | --- | --- |

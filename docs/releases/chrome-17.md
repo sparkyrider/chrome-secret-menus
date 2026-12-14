@@ -2,24 +2,24 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 18 →](chrome-18.md) · [← Chrome 16](chrome-16.md)
 
-**Stable announcement** · [February 15, 2012](https://chromereleases.googleblog.com/2012/02/chrome-stable-update.html) · Indexed build `17.0.963.56`
+**Stable announcement** · [February 15, 2012](https://chromereleases.googleblog.com/2012/02/chrome-stable-update.html) · Build used `17.0.963.56`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/17.0.963.56) · [Source inventory JSON](../../data/source/chrome-17.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/17.0.963.56) · [Download URLs (JSON)](../../data/source/chrome-17.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 16](chrome-16.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 16](chrome-16.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 16 | This release |
+| URL | Change | Chrome 16 | This release |
 | --- | --- | --- | --- |
 | `chrome://linux-proxy-config` | Build condition changed | defined(OS_LINUX) | defined(OS_LINUX) \|\| defined(OS_OPENBSD) |
-| `chrome://profiler` | Entered this list | — | Always listed |
+| `chrome://profiler` | Added to list | — | Always listed |
 | `chrome://sandbox` | Build condition changed | defined(OS_LINUX) | defined(OS_LINUX) \|\| defined(OS_OPENBSD) |
-| `chrome://tracking` | Left this list | defined(TRACK_ALL_TASK_OBJECTS) | — |
+| `chrome://tracking` | Removed from list | defined(TRACK_ALL_TASK_OBJECTS) | — |
 
 ## URL inventory
 
@@ -98,7 +98,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `17.0.963.56`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `17.0.963.56` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

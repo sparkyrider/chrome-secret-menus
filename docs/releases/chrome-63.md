@@ -2,27 +2,27 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 64 →](chrome-64.md) · [← Chrome 62](chrome-62.md)
 
-**Stable announcement** · [December 6, 2017](https://chromereleases.googleblog.com/2017/12/stable-channel-update-for-desktop.html) · Indexed build `63.0.3239.84`
+**Stable announcement** · [December 6, 2017](https://chromereleases.googleblog.com/2017/12/stable-channel-update-for-desktop.html) · Build used `63.0.3239.84`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/63.0.3239.84) · [Source inventory JSON](../../data/source/chrome-63.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/63.0.3239.84) · [Download URLs (JSON)](../../data/source/chrome-63.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 ## Changes from the previous release
 
-Compared with [Chrome 62](chrome-62.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 62](chrome-62.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 62 | This release |
+| URL | Change | Chrome 62 | This release |
 | --- | --- | --- | --- |
-| `chrome://download-internals` | Entered this list | — | Always listed |
-| `chrome://internet-config-dialog` | Entered this list | — | defined(OS_CHROMEOS) |
-| `chrome://internet-detail-dialog` | Entered this list | — | defined(OS_CHROMEOS) |
-| `chrome://interventions-internals` | Entered this list | — | Always listed |
+| `chrome://download-internals` | Added to list | — | Always listed |
+| `chrome://internet-config-dialog` | Added to list | — | defined(OS_CHROMEOS) |
+| `chrome://internet-detail-dialog` | Added to list | — | defined(OS_CHROMEOS) |
+| `chrome://interventions-internals` | Added to list | — | Always listed |
 | `chrome://nacl` | Build condition changed | !defined(DISABLE_NACL) | BUILDFLAG(ENABLE_NACL) |
-| `chrome://profiler` | Left this list | Always listed | — |
-| `chrome://proxy-settings` | Left this list | defined(OS_CHROMEOS) | — |
+| `chrome://profiler` | Removed from list | Always listed | — |
+| `chrome://proxy-settings` | Removed from list | defined(OS_CHROMEOS) | — |
 
 ## URL inventory
 
@@ -150,7 +150,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `63.0.3239.84`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `63.0.3239.84` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

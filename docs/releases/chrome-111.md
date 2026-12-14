@@ -2,23 +2,23 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 112 →](chrome-112.md) · [← Chrome 110](chrome-110.md)
 
-**Stable announcement** · [March 7, 2023](https://chromereleases.googleblog.com/2023/03/stable-channel-update-for-desktop.html) · Indexed build `111.0.5563.64`
+**Stable announcement** · [March 7, 2023](https://chromereleases.googleblog.com/2023/03/stable-channel-update-for-desktop.html) · Build used `111.0.5563.64`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/111.0.5563.64) · [Source inventory JSON](../../data/source/chrome-111.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/111.0.5563.64) · [Download URLs (JSON)](../../data/source/chrome-111.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 [Screenshots from archived Chromium 111.0.5563.0](../screenshots/builds/chromium-111.0.5563.0-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 110](chrome-110.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 110](chrome-110.md).
 
 ### Changes in Chrome URL index hosts
 
-| URL | Observation | Chrome 110 | This release |
+| URL | Change | Chrome 110 | This release |
 | --- | --- | --- | --- |
-| `chrome://explore-sites-internals` | Left this list | BUILDFLAG(IS_ANDROID) | — |
+| `chrome://explore-sites-internals` | Removed from list | BUILDFLAG(IS_ANDROID) | — |
 
 ## URL inventory
 
@@ -173,7 +173,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `111.0.5563.64`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `111.0.5563.64` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |

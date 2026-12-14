@@ -2,24 +2,24 @@
 
 [Release archive](../README.md) · [URL history](../urls/README.md) · [Screenshot coverage](../screenshots/coverage.md) · [Chrome 113 →](chrome-113.md) · [← Chrome 111](chrome-111.md)
 
-**Stable announcement** · [April 4, 2023](https://chromereleases.googleblog.com/2023/04/stable-channel-update-for-desktop.html) · Indexed build `112.0.5615.49`
+**Stable announcement** · [April 4, 2023](https://chromereleases.googleblog.com/2023/04/stable-channel-update-for-desktop.html) · Build used `112.0.5615.49`
 
-**Evidence** · Release source · [Pinned Chromium tree](https://chromium.googlesource.com/chromium/src/+/refs/tags/112.0.5615.49) · [Source inventory JSON](../../data/source/chrome-112.json).
+**Menu list** · [Chromium source](https://chromium.googlesource.com/chromium/src/+/refs/tags/112.0.5615.49) · [Download URLs (JSON)](../../data/source/chrome-112.json).
 
-The inventory records what the pinned Chromium source lists or dispatches. Conditional rows preserve the source build expressions. Runtime availability remains unverified.
+We read the menu list from Chromium source. The table shows any build conditions exactly as written in the code. We haven’t checked which pages open in this Chrome build.
 
 [Screenshots from archived Chromium 112.0.5615.0](../screenshots/builds/chromium-112.0.5615.0-macos-arm64.md).
 
 ## Changes from the previous release
 
-Compared with [Chrome 111](chrome-111.md). Entries describe what each captured or source-defined list contains.
+Changes to the URL lists since [Chrome 111](chrome-111.md).
 
 ### Changes in Commands listed for debugging
 
-| URL | Observation | Chrome 111 | This release |
+| URL | Change | Chrome 111 | This release |
 | --- | --- | --- | --- |
-| `chrome://crash/rust` | Entered this list | — | BUILDFLAG(BUILD_RUST_CRASH) |
-| `chrome://crash/rust-overflow` | Entered this list | — | (BUILDFLAG(BUILD_RUST_CRASH)) && (defined(ADDRESS_SANITIZER)) |
+| `chrome://crash/rust` | Added to list | — | BUILDFLAG(BUILD_RUST_CRASH) |
+| `chrome://crash/rust-overflow` | Added to list | — | (BUILDFLAG(BUILD_RUST_CRASH)) && (defined(ADDRESS_SANITIZER)) |
 
 ## URL inventory
 
@@ -176,7 +176,7 @@ Chrome lists these commands for debugging. Some can crash or hang the browser or
 
 ## Desktop Stable builds
 
-**Indexed build** · `112.0.5615.49`. The table includes desktop Stable build records found in Chromium Dash and the Chrome Releases announcements for the earliest releases. Record dates may precede public rollouts.
+We used `112.0.5615.49` for the menu list. These build dates come from Chromium Dash and, for early releases, the Chrome Releases blog. You may have received the update later.
 
 | Platform | Version | Record date (UTC for Dash) | Previous feed version | Chromium revision | Source |
 | --- | --- | --- | --- | --- | --- |
