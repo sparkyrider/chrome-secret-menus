@@ -1,0 +1,8068 @@
+{
+  "schemaVersion": 1,
+  "urls": [
+    {
+      "url": "about:about",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 11,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:appcache-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:blob-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 8,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:conflicts",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 9,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:credits",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:dns",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:flags",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 8,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:flash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 13,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:gpu",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 7,
+          "through": 11
+        }
+      ]
+    },
+    {
+      "url": "about:gpu-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 12,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:histograms",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:labs",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 7,
+          "through": 7
+        }
+      ]
+    },
+    {
+      "url": "about:linux-proxy-config",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 5,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 9
+        }
+      ]
+    },
+    {
+      "url": "about:linux-splash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 3
+        }
+      ]
+    },
+    {
+      "url": "about:memory",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:memory-redirect",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        }
+      ]
+    },
+    {
+      "url": "about:net-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:network",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:objects",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 4
+        }
+      ]
+    },
+    {
+      "url": "about:os-credits",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 5,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:plugins",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 4
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:register",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 6
+        }
+      ]
+    },
+    {
+      "url": "about:sandbox",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:stats",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:sync",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 4,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 9
+        }
+      ]
+    },
+    {
+      "url": "about:sync-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 10,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:system",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 7
+        }
+      ]
+    },
+    {
+      "url": "about:tasks",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 5,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:tcmalloc",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 4,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:terms",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:version",
+      "ranges": [
+        {
+          "evidence": "contemporary",
+          "group": "aboutHandlerRoutes",
+          "from": 1,
+          "through": 1
+        },
+        {
+          "evidence": "source",
+          "group": "aboutHandlerRoutes",
+          "from": 2,
+          "through": 5
+        },
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "about:view-http-cache",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "aboutPaths",
+          "from": 6,
+          "through": 13
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://ai-overlay-dialog",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 148,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://companion-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 131
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://compose",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 123,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://data-sharing",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 127,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 136
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 137,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://drive-picker-host",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 149,
+          "through": 149
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 150,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://feed",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 123
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://glic",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 147,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://hats",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 132
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://lens",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 124,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://lens-overlay",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 130,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://ntp-microsoft-auth",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 133,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://print",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://privacy-sandbox-dialog",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 130,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 146
+        }
+      ]
+    },
+    {
+      "url": "chrome-untrusted://read-anything-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://about",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 57,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        }
+      ]
+    },
+    {
+      "url": "chrome://access-code-cast",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://accessibility",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 27,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://accessibility-annotator-info",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 149,
+          "through": 149
+        }
+      ]
+    },
+    {
+      "url": "chrome://accessibility-annotator-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 149,
+          "through": 149
+        }
+      ]
+    },
+    {
+      "url": "chrome://active-downloads",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 19
+        }
+      ]
+    },
+    {
+      "url": "chrome://actor-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 139,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://actor-overlay",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 140,
+          "through": 140
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 141,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://app-service-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 96,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://app-settings",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 100,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://appcache-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 96
+        }
+      ]
+    },
+    {
+      "url": "chrome://apps",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 32,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://assistant-optin",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 67,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://attribution-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 100,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 147
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 148,
+          "through": 151
+        }
+      ]
+    },
+    {
+      "url": "chrome://autofill-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 80,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://autofill-ml-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 140,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://badcastcrash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 46,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://batch-upload",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 130,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://blink-oom",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 156,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://blink-oom/worker",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 156,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://blob-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://bluetooth-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 55,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://bookmarks",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://bookmarks-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 126,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://borealis-credits",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 101,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://browser-actuator-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 155,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://browser-switch",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://cache",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 65
+        }
+      ]
+    },
+    {
+      "url": "chrome://certificate-manager",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 35,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 128,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://cfm-network-settings",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 93,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://choose-mobile-network",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 63
+        }
+      ]
+    },
+    {
+      "url": "chrome://chrome",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 32,
+          "through": 77
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 145
+        }
+      ]
+    },
+    {
+      "url": "chrome://chrome-finds-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 147,
+          "through": 154
+        }
+      ]
+    },
+    {
+      "url": "chrome://chrome-signin",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 145
+        }
+      ]
+    },
+    {
+      "url": "chrome://chrome-urls",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://color-pipeline-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 140,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://comments-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 140,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://commerce-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 115,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://compare",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 123,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 145
+        }
+      ]
+    },
+    {
+      "url": "chrome://components",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 31,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://conflicts",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://connection-help",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://connection-monitoring-detected",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://connectors-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 96,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://constrained-test",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 146,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://content-annotator-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 147,
+          "through": 153
+        }
+      ]
+    },
+    {
+      "url": "chrome://content-settings",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 153,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://context-hub",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 150,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://contextual-cueing-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://contextual-tasks",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 142,
+          "through": 145
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 146,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://conversion-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 84,
+          "through": 99
+        }
+      ]
+    },
+    {
+      "url": "chrome://copresence",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 41,
+          "through": 53
+        }
+      ]
+    },
+    {
+      "url": "chrome://craft",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 159,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/browser/heap-overflow",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/browser/heap-underflow",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/browser/member-dereference-after-free",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/browser/use-after-free",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/cfg",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 105,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/gpu/heap-overflow",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/gpu/heap-underflow",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/gpu/member-dereference-after-free",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/gpu/use-after-free",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/renderer/heap-overflow",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/renderer/heap-underflow",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/renderer/member-dereference-after-free",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/renderer/use-after-free",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/rust",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 112,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 117,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crash/rust-overflow",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 112,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://crashdump",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 37,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crashes",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://credits",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://critical-actions-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 155,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://cross-device-signin-qr-bubble",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 151,
+          "through": 151
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 152,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://crostini-credits",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://cryptohome",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://customize-chrome-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 128,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://data-sharing-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 125,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://debug-webuis-disabled",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 138,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://default-browser-modal",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 146,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://device-emulator",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 56,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://device-log",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 41,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://devices",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 32,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 96
+        }
+      ]
+    },
+    {
+      "url": "chrome://diagnostics",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 22,
+          "through": 32
+        }
+      ]
+    },
+    {
+      "url": "chrome://dino",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 56,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://discards",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 16,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://dlp-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://dns",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 68
+        }
+      ]
+    },
+    {
+      "url": "chrome://download-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 63,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://downloads",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://drive-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 22,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://drive-picker-host",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 149,
+          "through": 149
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 150,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://eoc-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 69,
+          "through": 75
+        }
+      ]
+    },
+    {
+      "url": "chrome://explore-sites-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 73,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 110
+        }
+      ]
+    },
+    {
+      "url": "chrome://extensions",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://extensions-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 101,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://extensions-zero-state",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 138,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://family-link-user-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 90,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://feature-showcase",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 149,
+          "through": 150
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 151,
+          "through": 153
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 154,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://feedback",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 125,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://first-run",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 31,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 88
+        }
+      ]
+    },
+    {
+      "url": "chrome://flags",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://flash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 72
+        }
+      ]
+    },
+    {
+      "url": "chrome://floc-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 93,
+          "through": 99
+        }
+      ]
+    },
+    {
+      "url": "chrome://gcm-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 34,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://glic",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 133,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 135
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 136,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://glic-experimental-opt-in",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 150,
+          "through": 150
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://glic-fre",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 135
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 136,
+          "through": 148
+        }
+      ]
+    },
+    {
+      "url": "chrome://gpu",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 26,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://gpu-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 25
+        }
+      ]
+    },
+    {
+      "url": "chrome://gpu-java-crash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 58,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://gpuclean",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://gpucrash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://gpuhang",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://hang",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://heapcorruptioncrash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 70,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://help",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 32,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        }
+      ]
+    },
+    {
+      "url": "chrome://histograms",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 21
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 28,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://history",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://history-clusters-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 102,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://history-clusters-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 128,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://history-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 136,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://history-sync-optin",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 136,
+          "through": 141
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 142,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://hps-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 102,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://identity-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 132
+        }
+      ]
+    },
+    {
+      "url": "chrome://imageburner",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 48
+        }
+      ]
+    },
+    {
+      "url": "chrome://indexeddb-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 30,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://indigo-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 149,
+          "through": 151
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 152,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://inducebrowsercrashforrealz",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 59,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://inducebrowserdcheckforrealz",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 104,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://inducebrowserheapcorruption",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 70,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://infobar-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 138,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://inspect",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 19,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://internals/query-tiles",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "internalsSubpages",
+          "from": 86,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "internalsSubpages",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://internals/session-service",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "internalsSubpages",
+          "from": 92,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalsSubpages",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "internalsSubpages",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalsSubpages",
+          "state": "Listed",
+          "from": 122,
+          "through": 132
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 133,
+          "through": 134
+        }
+      ]
+    },
+    {
+      "url": "chrome://internals/web-app",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "internalsSubpages",
+          "from": 86,
+          "through": 92
+        }
+      ]
+    },
+    {
+      "url": "chrome://internet-config-dialog",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 63,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://internet-detail-dialog",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 63,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://interstitials",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 70,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://interventions-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 63,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 88
+        }
+      ]
+    },
+    {
+      "url": "chrome://intro",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://invalidations",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 34,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 118
+        }
+      ]
+    },
+    {
+      "url": "chrome://ipc",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 40
+        }
+      ]
+    },
+    {
+      "url": "chrome://iwa-dev",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 152,
+          "through": 156
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 157,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://java-crash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 57,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://keyboardoverlay",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 71
+        }
+      ]
+    },
+    {
+      "url": "chrome://kill",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://legion-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 144,
+          "through": 146
+        }
+      ]
+    },
+    {
+      "url": "chrome://lens-search-bubble",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 125,
+          "through": 132
+        }
+      ]
+    },
+    {
+      "url": "chrome://linux-credits",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 69,
+          "through": 81
+        }
+      ]
+    },
+    {
+      "url": "chrome://linux-proxy-config",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://local-state",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 41,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://location-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 126,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://lock-network",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 91,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://login",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 63
+        }
+      ]
+    },
+    {
+      "url": "chrome://machine-learning-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 76,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 91
+        }
+      ]
+    },
+    {
+      "url": "chrome://managed-user-profile-notice",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://management",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 75,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://media-engagement",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 61,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://media-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 15,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://media-router-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://memories",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 90,
+          "through": 93
+        }
+      ]
+    },
+    {
+      "url": "chrome://memory",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 50
+        }
+      ]
+    },
+    {
+      "url": "chrome://memory-exhaust",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 54,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://memory-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 29,
+          "through": 50
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 126,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 153
+        }
+      ]
+    },
+    {
+      "url": "chrome://memory-pressure-critical",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 80,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://memory-pressure-moderate",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 80,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://metrics-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 110,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://multistep-filter-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 150,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://nacl",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 23,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://net-export",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 26,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://net-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://network",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://network-action-predictor",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 18,
+          "through": 19
+        }
+      ]
+    },
+    {
+      "url": "chrome://network-error",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 49,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 96
+        }
+      ]
+    },
+    {
+      "url": "chrome://network-errors",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 49,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://new-tab-page",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 80,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://new-tab-page-third-party",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 91,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://newtab",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://newtab-footer",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 137,
+          "through": 139
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 140,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://notebooks-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 152,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://ntp-tiles-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 57,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://offline-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 53,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://omnibox",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 18,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 156
+        }
+      ]
+    },
+    {
+      "url": "chrome://omnibox-everywhere.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 151,
+          "through": 155
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 156,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://omnibox-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 157,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://omnibox-popup.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 151
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 152,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://on-device-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://on-device-translation-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://oobe",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://oobe-md",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 43,
+          "through": 44
+        }
+      ]
+    },
+    {
+      "url": "chrome://optimization-guide-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 102,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://organizer-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 153,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://os-credits",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://os-settings",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 78,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://page-action-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 154,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://password-manager",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 106,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://password-manager-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 37,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://personal-context-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 150,
+          "through": 152
+        }
+      ]
+    },
+    {
+      "url": "chrome://personal-context-notice",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 150,
+          "through": 152
+        }
+      ]
+    },
+    {
+      "url": "chrome://plugins",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 56
+        }
+      ]
+    },
+    {
+      "url": "chrome://policy",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 19,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://popular-sites-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 51,
+          "through": 60
+        }
+      ]
+    },
+    {
+      "url": "chrome://power",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 34,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://ppapiflashcrash",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 26,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 96
+        }
+      ]
+    },
+    {
+      "url": "chrome://ppapiflashhang",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 26,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 96
+        }
+      ]
+    },
+    {
+      "url": "chrome://predictors",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 20,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://prefs-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 76,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 147,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://print",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://privacy-sandbox-base-dialog",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 137,
+          "through": 143
+        }
+      ]
+    },
+    {
+      "url": "chrome://privacy-sandbox-dialog",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 146
+        }
+      ]
+    },
+    {
+      "url": "chrome://privacy-sandbox-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 150
+        }
+      ]
+    },
+    {
+      "url": "chrome://private-aggregation-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 106,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 151
+        }
+      ]
+    },
+    {
+      "url": "chrome://private-ai-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 147,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://process-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 74,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://profile-customization",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://profile-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 102,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://profile-picker",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://profiler",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 17,
+          "through": 62
+        }
+      ]
+    },
+    {
+      "url": "chrome://proxy-settings",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 62
+        }
+      ]
+    },
+    {
+      "url": "chrome://quit",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 33,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://quota-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://quota-internals-2",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 99,
+          "through": 99
+        }
+      ]
+    },
+    {
+      "url": "chrome://read-later.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 126,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://regional-capabilities-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 144,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://reload-button.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 143,
+          "through": 144
+        }
+      ]
+    },
+    {
+      "url": "chrome://reset-password",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://restart",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 30,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://safe-browsing",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 61,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://sandbox",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://saved-tab-groups-unsupported",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 134,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://search-engine-choice",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://segmentation-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 130,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://serviceworker-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 35,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://session-service-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 90,
+          "through": 91
+        }
+      ]
+    },
+    {
+      "url": "chrome://sessions",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 20
+        }
+      ]
+    },
+    {
+      "url": "chrome://settings",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://shopping-insights-side-panel.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 126,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://shorthang",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 122,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://signin-dice-web-intercept.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://signin-email-confirmation",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://signin-error",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://signin-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 25,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://signin-qrcode-bar",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 151,
+          "through": 151
+        }
+      ]
+    },
+    {
+      "url": "chrome://signin-reauth",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 133
+        }
+      ]
+    },
+    {
+      "url": "chrome://signout-confirmation",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 134,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://site-engagement",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 57,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://skills",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 146,
+          "through": 146
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 147,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://snippets-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 52,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://stats",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 41
+        }
+      ]
+    },
+    {
+      "url": "chrome://subresource-filter-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 149,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://suggest-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 114,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://suggestions",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 38,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 92
+        }
+      ]
+    },
+    {
+      "url": "chrome://supervised-user-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 51,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 89
+        }
+      ]
+    },
+    {
+      "url": "chrome://support-tool",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://sync-confirmation",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 132,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 158
+        }
+      ]
+    },
+    {
+      "url": "chrome://sync-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://sys-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 93,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://system",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tab-group-home",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 138,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tab-search.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tab-strip-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 140,
+          "through": 145
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 146,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tabs-from-other-devices.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 148,
+          "through": 156
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 158,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tasks",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 40
+        }
+      ]
+    },
+    {
+      "url": "chrome://taskscheduler-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 55,
+          "through": 73
+        }
+      ]
+    },
+    {
+      "url": "chrome://tcmalloc",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 19
+        }
+      ]
+    },
+    {
+      "url": "chrome://terms",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://thumbnails",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 38,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 89
+        }
+      ]
+    },
+    {
+      "url": "chrome://topics-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 103,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 147
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 148,
+          "through": 151
+        }
+      ]
+    },
+    {
+      "url": "chrome://traces",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 136,
+          "through": 144
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 145,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://traces-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 144
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 145,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tracing",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 15,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://tracking",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 16,
+          "through": 16
+        }
+      ]
+    },
+    {
+      "url": "chrome://translate-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 28,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://uithreadhang",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 151,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://ukm",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 85,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://unexportable-keys-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration disabled",
+          "from": 145,
+          "through": 145
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 146,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://updater",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 144,
+          "through": 144
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 145,
+          "through": 147
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 148,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://usb-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 54,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://user-actions",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 25,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://user-education-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 133,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://v8-oom",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 156,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://version",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://view-cert",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://view-http-cache",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 65
+        }
+      ]
+    },
+    {
+      "url": "chrome://voicesearch",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 38,
+          "through": 63
+        }
+      ]
+    },
+    {
+      "url": "chrome://wallpapers",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 21,
+          "through": 24
+        }
+      ]
+    },
+    {
+      "url": "chrome://watermark",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 140,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://web-app-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 93,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webapks",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 58,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://webnn-internals",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 147,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webrtc-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 26,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webrtc-logs",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 30,
+          "through": 81
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 83,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webui-browser",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 140,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webui-gallery",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 130,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webui-toolbar.top-chrome",
+      "ranges": [
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 145,
+          "through": 148
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Enabled",
+          "from": 149,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webuijserror",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 89,
+          "through": 112
+        },
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 133,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "commands",
+          "state": "Listed command",
+          "from": 133,
+          "through": 159
+        },
+        {
+          "evidence": "runtime",
+          "group": "internalDebugging",
+          "state": "Configuration enabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://webuijsexception",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "commands",
+          "from": 88,
+          "through": 88
+        }
+      ]
+    },
+    {
+      "url": "chrome://webxr-internals",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        }
+      ]
+    },
+    {
+      "url": "chrome://welcome",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 24,
+          "through": 39
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 131,
+          "through": 132
+        }
+      ]
+    },
+    {
+      "url": "chrome://whats-new",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 93,
+          "through": 112
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 113,
+          "through": 119
+        },
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 120,
+          "through": 121
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Listed",
+          "from": 122,
+          "through": 134
+        },
+        {
+          "evidence": "runtime",
+          "group": "hosts",
+          "state": "Disabled",
+          "from": 135,
+          "through": 159
+        }
+      ]
+    },
+    {
+      "url": "chrome://workers",
+      "ranges": [
+        {
+          "evidence": "source",
+          "group": "hosts",
+          "from": 14,
+          "through": 18
+        }
+      ]
+    }
+  ]
+}

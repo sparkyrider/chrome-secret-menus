@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "chromium-70.0.3538.0-linux-x64",
+  "capturedOn": "2026-11-23",
+  "version": "70.0.3538.0",
+  "milestone": 70,
+  "source": "https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/587811/chrome-linux.zip",
+  "family": "chromium",
+  "chromiumRevision": "79f7c91a2b2a2932cd447fa6f865cb6662fa8fa6",
+  "platform": "Linux",
+  "architecture": "x64",
+  "osKernelRelease": "6.1.0-56-cloud-amd64",
+  "environment": "an isolated Debian x86-64 VM with an offline browser network namespace",
+  "width": 960,
+  "viewportHeight": 626,
+  "selection": "targeted",
+  "pages": [
+    {
+      "page": "net-internals",
+      "status": "captured",
+      "image": "b342f2324c8777d694c940bb1c84e9dc069b38ebdb4aa44a5c695ecdd3278a3b",
+      "resolvedUrl": "chrome://net-internals/#events",
+      "debugEnabled": false,
+      "softwareRendering": true
+    }
+  ]
+}

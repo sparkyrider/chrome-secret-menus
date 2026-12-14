@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.249.78",
+  "sourceRef": "refs/tags/4.0.249.78",
+  "correspondence": "release",
+  "groups": {
+    "aboutHandlerRoutes": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 589,
+      "symbol": "StartDataRequest",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "about:dns",
+          "symbol": "kDnsPath"
+        },
+        {
+          "url": "about:histograms",
+          "symbol": "kHistogramsPath"
+        },
+        {
+          "url": "about:memory",
+          "symbol": "kMemoryPath"
+        },
+        {
+          "url": "about:memory-redirect",
+          "symbol": "kMemoryRedirectPath"
+        },
+        {
+          "url": "about:objects",
+          "symbol": "kObjectsPath"
+        },
+        {
+          "url": "about:plugins",
+          "symbol": "kPluginsPath"
+        },
+        {
+          "url": "about:stats",
+          "symbol": "kStatsPath"
+        },
+        {
+          "url": "about:tcmalloc",
+          "symbol": "kTcmallocPath",
+          "condition": "defined(USE_TCMALLOC)"
+        },
+        {
+          "url": "about:version",
+          "symbol": "kVersionPath"
+        },
+        {
+          "url": "about:credits",
+          "symbol": "kCreditsPath"
+        },
+        {
+          "url": "about:terms",
+          "symbol": "kTermsPath"
+        },
+        {
+          "url": "about:sync",
+          "symbol": "kSyncPath"
+        }
+      ]
+    }
+  }
+}

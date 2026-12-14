@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "chrome-for-testing-150.0.7871.49-macos-arm64",
+  "capturedOn": "2026-11-23",
+  "version": "150.0.7871.49",
+  "milestone": 150,
+  "source": "https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.49/mac-arm64/chrome-mac-arm64.zip",
+  "family": "chrome-for-testing",
+  "chromiumRevision": "7ab03afd1c9903523ed81ffbb459a307bcb8a0bf",
+  "platform": "macOS",
+  "architecture": "arm64",
+  "osKernelRelease": "27.2.0",
+  "width": 960,
+  "viewportHeight": 640,
+  "selection": "featured",
+  "pages": [
+    {
+      "page": "about",
+      "status": "captured",
+      "image": "43b5fd7d392c8e1047e419e801638e2bb8c6010c1d07b9c66868a7a78046bcd9",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "chrome-urls",
+      "status": "captured",
+      "image": "15ea7a317900d04ae9ae5c1f3ce3bda0aa5119e0951133ac977788f1fcb3955d",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "chrome-urls-debug-off",
+      "status": "captured",
+      "image": "a6fe8e539e29a42053eed9845f4022705a502db871a362ef698a12bf7bb64f63",
+      "resolvedUrl": "chrome://chrome-urls/",
+      "debugEnabled": false
+    },
+    {
+      "page": "components",
+      "status": "captured",
+      "image": "aa4bdafc8aacd12ca3358d37a14bcf27f72d14c62cd96a47000125b96b24cc7b",
+      "resolvedUrl": "chrome://components/",
+      "debugEnabled": false
+    },
+    {
+      "page": "discards",
+      "status": "captured",
+      "image": "a8617b57de5a8350b2aaf39b4baabf8f99fe9a8d222d2bdf3e4f3edc8f4db083",
+      "resolvedUrl": "chrome://discards/",
+      "debugEnabled": true
+    },
+    {
+      "page": "flags",
+      "status": "captured",
+      "image": "869aeb90006aa1d449157c83e5ca9ee0fec91d7d3356e3af841d7ec5a4724d0b",
+      "resolvedUrl": "chrome://flags/",
+      "debugEnabled": false
+    },
+    {
+      "page": "gpu",
+      "status": "captured",
+      "image": "86319185f2ee0b32ab0e74092029a7ce5cc18907dc4a0fc67707d43c0b0c29b5",
+      "resolvedUrl": "chrome://gpu/",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-export",
+      "status": "captured",
+      "image": "2a14e4021db3bf3ae0ced291e416681f09e90f1cefb21a75355cebb2db4bb382",
+      "resolvedUrl": "chrome://net-export/",
+      "debugEnabled": false
+    },
+    {
+      "page": "net-internals",
+      "status": "captured",
+      "image": "2379695b9cae47d498a3dd8401746c4fead9771faaf1ad50ab596406759ffab4",
+      "resolvedUrl": "chrome://net-internals/#events",
+      "debugEnabled": false
+    },
+    {
+      "page": "newtab",
+      "status": "captured",
+      "image": "db686f85e0eb2d7b6c9cb188f559225a1010ab209f75bf49a9f7460fda524908",
+      "resolvedUrl": "chrome://new-tab-page/",
+      "debugEnabled": false
+    },
+    {
+      "page": "policy",
+      "status": "captured",
+      "image": "3704b3e27656667d3b549bce719e1a84b1742eb72318c3f0fc713a7eb44b07e0",
+      "resolvedUrl": "chrome://policy/",
+      "debugEnabled": false
+    },
+    {
+      "page": "settings",
+      "status": "captured",
+      "image": "4ccb14909c77ddd410594f0fe442bc9b3a3a34e86f90a70c411cc7ec9162cbd4",
+      "resolvedUrl": "chrome://settings/",
+      "debugEnabled": false
+    },
+    {
+      "page": "version",
+      "status": "captured",
+      "image": "03638c85c0d97c841c6853faad4e1ebb4b9b5f56d8bcc26c50d980d700fa8b16",
+      "resolvedUrl": "chrome://version/",
+      "debugEnabled": false
+    }
+  ]
+}

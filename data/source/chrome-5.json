@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "version": "5.0.375.55",
+  "sourceRef": "refs/tags/5.0.375.55",
+  "correspondence": "release",
+  "groups": {
+    "aboutHandlerRoutes": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 654,
+      "symbol": "StartDataRequest",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "about:dns",
+          "symbol": "kDnsPath"
+        },
+        {
+          "url": "about:histograms",
+          "symbol": "kHistogramsPath"
+        },
+        {
+          "url": "about:memory",
+          "symbol": "kMemoryPath"
+        },
+        {
+          "url": "about:memory-redirect",
+          "symbol": "kMemoryRedirectPath"
+        },
+        {
+          "url": "about:tasks",
+          "symbol": "kTasksPath",
+          "condition": "defined(TRACK_ALL_TASK_OBJECTS)"
+        },
+        {
+          "url": "about:stats",
+          "symbol": "kStatsPath"
+        },
+        {
+          "url": "about:tcmalloc",
+          "symbol": "kTcmallocPath",
+          "condition": "defined(USE_TCMALLOC)"
+        },
+        {
+          "url": "about:version",
+          "symbol": "kVersionPath"
+        },
+        {
+          "url": "about:credits",
+          "symbol": "kCreditsPath"
+        },
+        {
+          "url": "about:os-credits",
+          "symbol": "kOSCreditsPath",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "about:terms",
+          "symbol": "kTermsPath"
+        },
+        {
+          "url": "about:linux-proxy-config",
+          "symbol": "kLinuxProxyConfigPath",
+          "condition": "defined(OS_LINUX)"
+        },
+        {
+          "url": "about:sync",
+          "symbol": "kSyncPath"
+        }
+      ]
+    }
+  }
+}

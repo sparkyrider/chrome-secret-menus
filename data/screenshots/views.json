@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "views": [
+    {
+      "id": "craft-appears-in-the-url-index-before",
+      "image": "0556952506657f06e677e175c85e33057740032d78d231f8bf1e0095d5115814",
+      "crop": [
+        14,
+        312,
+        336,
+        440
+      ]
+    },
+    {
+      "id": "craft-appears-in-the-url-index-after",
+      "image": "c66786369120b36df8761360901fc008f69239644c28410adabecf4325983068",
+      "crop": [
+        14,
+        312,
+        336,
+        440
+      ],
+      "boxes": [
+        [
+          43,
+          407,
+          140,
+          424
+        ]
+      ]
+    },
+    {
+      "id": "tab-controls-move-in-appearance-before",
+      "image": "290e156dc149ae44e095d7b44e07ddef1e941aaba1ed769f5f2c6fc9c4d97250",
+      "crop": [
+        130,
+        431,
+        832,
+        626
+      ]
+    },
+    {
+      "id": "tab-controls-move-in-appearance-after",
+      "image": "dd8a59fa6fa66fbdc4a933c9c85aab7fabe1b74e9089a5c565cc749de65fcafc",
+      "crop": [
+        130,
+        431,
+        832,
+        626
+      ],
+      "boxes": [
+        [
+          150,
+          535,
+          808,
+          572
+        ]
+      ]
+    },
+    {
+      "id": "cookie-settings-explain-incognito-blocking-before",
+      "image": "87cba955919c6636cf6d505103aa3f62f96c0a41db221ba8da272d050cd1da85",
+      "crop": [
+        132,
+        184,
+        828,
+        393
+      ]
+    },
+    {
+      "id": "cookie-settings-explain-incognito-blocking-after",
+      "image": "78f2b39169dc100fdcafd20d85b6d39467022600993c418042f5c79359f8697b",
+      "crop": [
+        132,
+        184,
+        828,
+        449
+      ]
+    },
+    {
+      "id": "the-developer-tool-gains-a-developer-mode-switch-before",
+      "image": "8075f35956d4bb849ea001844fb6f97c27fdb5a4297e791fac76e57006f7d0f8",
+      "crop": [
+        0,
+        24,
+        944,
+        218
+      ]
+    },
+    {
+      "id": "the-developer-tool-gains-a-developer-mode-switch-after",
+      "image": "d4b6b6893bf833de8564efa9857f633cc234eca5151ddeb7c2fb9e6982bd5d7c",
+      "crop": [
+        0,
+        35,
+        944,
+        189
+      ],
+      "boxes": [
+        [
+          760,
+          52,
+          927,
+          91
+        ]
+      ]
+    },
+    {
+      "id": "the-isolated-web-app-developer-tool-opens-after",
+      "image": "8075f35956d4bb849ea001844fb6f97c27fdb5a4297e791fac76e57006f7d0f8",
+      "crop": [
+        0,
+        20,
+        548,
+        217
+      ]
+    },
+    {
+      "id": "discards-adds-a-memory-tab-before",
+      "image": "4b0ab6bf6ea9be38525f3d218c6d3337919d0d0cd985092cef0acf9d6c293bf5",
+      "crop": [
+        0,
+        0,
+        960,
+        195
+      ]
+    },
+    {
+      "id": "discards-adds-a-memory-tab-after",
+      "image": "2d0ef21ed2cf86675c8363826052cc9c6aa1f03f75ea0d96451de9881bf56c81",
+      "crop": [
+        0,
+        0,
+        960,
+        195
+      ],
+      "boxes": [
+        [
+          804,
+          10,
+          874,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "two-addresses-appear-in-the-debugging-index-before",
+      "image": "790a4f1ed1d5d456f10054fc37235783966f8a2dde2f9d107ae3172a85f5c236",
+      "crop": [
+        0,
+        0,
+        415,
+        318
+      ]
+    },
+    {
+      "id": "two-addresses-appear-in-the-debugging-index-after",
+      "image": "eb47801a2769ac1b43f7f84876461f10246e69290235c68b2c9d055bfd2f8acd",
+      "crop": [
+        0,
+        0,
+        415,
+        318
+      ],
+      "boxes": [
+        [
+          44,
+          157,
+          275,
+          173
+        ],
+        [
+          44,
+          253,
+          265,
+          269
+        ]
+      ]
+    },
+    {
+      "id": "content-settings-appears-in-the-debugging-index-before",
+      "image": "581279efd11c2345bf776c9936c28656ec8c119edffba05811a1fa01730faf94",
+      "crop": [
+        0,
+        0,
+        415,
+        318
+      ]
+    },
+    {
+      "id": "content-settings-appears-in-the-debugging-index-after",
+      "image": "2d59cb3c3c39dca1c02c2db6f5964dadc2f716507d59fe769bc6a91db265be6b",
+      "crop": [
+        0,
+        0,
+        415,
+        318
+      ],
+      "boxes": [
+        [
+          44,
+          220,
+          214,
+          236
+        ]
+      ]
+    },
+    {
+      "id": "netlog-export-offers-ndjson-before",
+      "image": "2a14e4021db3bf3ae0ced291e416681f09e90f1cefb21a75355cebb2db4bb382",
+      "crop": [
+        80,
+        207,
+        602,
+        511
+      ]
+    },
+    {
+      "id": "netlog-export-offers-ndjson-after",
+      "image": "8049f2c1d04c7b2d67147c46db7cf8c684a563f210bafe161f0348d4230f4000",
+      "crop": [
+        80,
+        207,
+        602,
+        511
+      ],
+      "boxes": [
+        [
+          96,
+          373,
+          243,
+          455
+        ]
+      ]
+    },
+    {
+      "id": "network-internals-adds-utilities-before",
+      "image": "18994eb8257a0ec71cd35c1f021b09c1f0c307a79e505d5d0d67250b335de22c",
+      "crop": [
+        0,
+        0,
+        186,
+        162
+      ]
+    },
+    {
+      "id": "network-internals-adds-utilities-after",
+      "image": "2379695b9cae47d498a3dd8401746c4fead9771faaf1ad50ab596406759ffab4",
+      "crop": [
+        0,
+        0,
+        186,
+        162
+      ]
+    },
+    {
+      "id": "the-gpu-report-lists-treesinviz-before",
+      "image": "765aaae90dc2d37c9349bb2a044b43793692e7d8a6378d93d00fa0cf3ece0d93",
+      "crop": [
+        12,
+        61,
+        426,
+        338
+      ]
+    },
+    {
+      "id": "the-gpu-report-lists-treesinviz-after",
+      "image": "548dda2ffe193cd571bb4cefe2003497f42b49fa7d125c5a0296c958babd5af8",
+      "crop": [
+        12,
+        61,
+        426,
+        338
+      ],
+      "boxes": [
+        [
+          53,
+          230,
+          218,
+          248
+        ]
+      ]
+    },
+    {
+      "id": "the-url-index-adds-an-internal-debugging-switch-after",
+      "image": "2664221364cded7d6315d681306c0df3a7f4f96979b6176af80ff2c2469d745f",
+      "crop": [
+        0,
+        0,
+        456,
+        220
+      ],
+      "callout": {
+        "elem": [
+          230,
+          88,
+          235,
+          99
+        ],
+        "label": "New switch"
+      }
+    },
+    {
+      "id": "site-settings-brings-permission-categories-higher-before",
+      "image": "d1afb620498c481465cab6852bfc54f5844e3f765761ac82f392547259a86031",
+      "crop": [
+        123,
+        59,
+        834,
+        619
+      ]
+    },
+    {
+      "id": "site-settings-brings-permission-categories-higher-after",
+      "image": "c876d8782a8cf5916dec7601e4771e9f093e0fe96dddf4d56f1167502ca53498",
+      "crop": [
+        123,
+        59,
+        834,
+        619
+      ]
+    },
+    {
+      "id": "discards-separates-freeze-and-discard-eligibility-before",
+      "image": "31cdb57ea5309ad7521a4a21676efbf21f179e5334f7b322fde04ab9542473e3",
+      "crop": [
+        0,
+        0,
+        960,
+        269
+      ]
+    },
+    {
+      "id": "discards-separates-freeze-and-discard-eligibility-after",
+      "image": "dc018c70d42d87eedc4f3bf0c4d365e3adc2bd5816c5bb525fd678d44fb2966f",
+      "crop": [
+        0,
+        0,
+        960,
+        269
+      ],
+      "boxes": [
+        [
+          705,
+          67,
+          898,
+          118
+        ]
+      ]
+    },
+    {
+      "id": "downloads-becomes-download-history-before",
+      "image": "c158e184cbaa223f422185f16628eeabe99af439f0bfca478472b8eced82e7e2",
+      "crop": [
+        0,
+        0,
+        650,
+        62
+      ]
+    },
+    {
+      "id": "downloads-becomes-download-history-after",
+      "image": "70eb940120fb03d18acbad1c2f6c34d3a7ba07a79239f7faad70b645b0670af1",
+      "crop": [
+        0,
+        0,
+        650,
+        62
+      ]
+    },
+    {
+      "id": "the-gpu-report-switches-to-a-file-download-before",
+      "image": "cebe8d869da3734ed985fc646f38dbcc524d6c942f4bcb4ab75e3c50608e68e6",
+      "crop": [
+        0,
+        0,
+        347,
+        88
+      ]
+    },
+    {
+      "id": "the-gpu-report-switches-to-a-file-download-after",
+      "image": "05ccae2ada3473e5b6ac83a321d5dce781407e14605aa24c48c9fc422a37ba93",
+      "crop": [
+        0,
+        0,
+        347,
+        88
+      ]
+    },
+    {
+      "id": "network-internals-adds-shared-dictionaries-before",
+      "image": "6d16512e59c7f4441bab097c6d53738edd3876be2ca1caddc6c7937d0a27a070",
+      "crop": [
+        0,
+        0,
+        186,
+        145
+      ]
+    },
+    {
+      "id": "network-internals-adds-shared-dictionaries-after",
+      "image": "5be208f1d48b72ae426a067b4eb2f55d941d05cb98fc5fb8ef44297949003262",
+      "crop": [
+        0,
+        0,
+        186,
+        145
+      ]
+    },
+    {
+      "id": "the-gpu-report-lists-skia-graphite-before",
+      "image": "7262281272457116856fe18ee88b680aeac114466ecdc566fed9476c94ac9f63",
+      "crop": [
+        12,
+        61,
+        426,
+        343
+      ]
+    },
+    {
+      "id": "the-gpu-report-lists-skia-graphite-after",
+      "image": "cebe8d869da3734ed985fc646f38dbcc524d6c942f4bcb4ab75e3c50608e68e6",
+      "crop": [
+        12,
+        61,
+        426,
+        343
+      ],
+      "boxes": [
+        [
+          53,
+          230,
+          233,
+          248
+        ]
+      ]
+    },
+    {
+      "id": "chromium-redesigns-the-downloads-toolbar-before",
+      "image": "6fa62757a64379955294bc4e25a75c6dd965cbb9a8d2442b6f9e7984ec8a24ab",
+      "crop": [
+        0,
+        0,
+        960,
+        70
+      ]
+    },
+    {
+      "id": "chromium-redesigns-the-downloads-toolbar-after",
+      "image": "0c832f1574987d49a94707530885f762daff023202748d27637ef169bc0ab322",
+      "crop": [
+        0,
+        0,
+        960,
+        70
+      ]
+    },
+    {
+      "id": "network-internals-moves-event-viewing-to-a-separate-tool-before",
+      "image": "b342f2324c8777d694c940bb1c84e9dc069b38ebdb4aa44a5c695ecdd3278a3b",
+      "crop": [
+        0,
+        0,
+        917,
+        181
+      ]
+    },
+    {
+      "id": "network-internals-moves-event-viewing-to-a-separate-tool-after",
+      "image": "e8221b050660a9e5a1364817963d2a4e72e3c2c831ed42d7efc45483efd36025",
+      "crop": [
+        0,
+        0,
+        917,
+        181
+      ]
+    },
+    {
+      "id": "page-about",
+      "image": "b9f392868d9e193aa891d3934727ba287c354f285b3676a8b428fdfd76374e9f",
+      "crop": [
+        0,
+        0,
+        415,
+        441
+      ],
+      "caption": "Entering chrome://about opens the same Chrome URL index."
+    },
+    {
+      "id": "page-chrome-urls-debug-off",
+      "image": "c977f4f2b8a94efead01ca3ef854b36bb31c118548ba6c7c27f7d6f8c192b15a",
+      "crop": [
+        0,
+        0,
+        365,
+        412
+      ],
+      "caption": "With debugging off, the internal diagnostic addresses are listed as plain text."
+    },
+    {
+      "id": "page-chrome-urls-debug-on",
+      "image": "a6b9651b9eaa7b2580fd889071a3eeaccc8d53ca991d055c756832192bbb79c4",
+      "crop": [
+        0,
+        0,
+        365,
+        412
+      ],
+      "caption": "With debugging on, supported diagnostic addresses become clickable links."
+    },
+    {
+      "id": "page-gpu",
+      "image": "594d695bcaafb6d9d3d790bc9e4feabfd5853ef7148ac4332326ae610e561747",
+      "crop": [
+        0,
+        0,
+        450,
+        329
+      ],
+      "caption": "Graphics Feature Status reports graphics acceleration, and Download Report to File saves the diagnostic report."
+    },
+    {
+      "id": "page-net-export",
+      "image": "4f364f28178a2d81c1c1f5542712d5c8da068a508d40f949958f6f8ffed43212",
+      "crop": [
+        75,
+        6,
+        886,
+        516
+      ],
+      "caption": "The NetLog form offers a privacy mode, a file format, and a maximum log size before you start logging."
+    },
+    {
+      "id": "page-net-internals",
+      "image": "ab2592ca75438841b6c628c8e6cf9e04b3c8fc465ca0b84350b44249c62ad630",
+      "crop": [
+        0,
+        0,
+        960,
+        194
+      ],
+      "caption": "The Events panel points to NetLog export and the navigation retains DNS, Sockets, and other network tools."
+    },
+    {
+      "id": "page-discards",
+      "image": "311ff914ced11d67c786e44c6e47326cae31de735047e4bf119ae230a0409307",
+      "crop": [
+        0,
+        0,
+        960,
+        263
+      ],
+      "caption": "The Discards table shows tab lifecycle and discard eligibility, with a Memory tab in the top bar."
+    },
+    {
+      "id": "page-settings-content",
+      "image": "3222b5b780c751627c5bee85de0da2b87047e1230dde9f0a65ec1c3c0d5ed065",
+      "crop": [
+        122,
+        60,
+        835,
+        586
+      ],
+      "caption": "Site settings shows the default permissions for Location, Camera, Microphone, and Notifications in a fresh profile."
+    },
+    {
+      "id": "page-crashes",
+      "image": "373ab91447526ad6184ffc8f4f6957642748ea4ca76d26f94743a121ff5bed9a",
+      "crop": [
+        0,
+        0,
+        307,
+        148
+      ],
+      "caption": "The test build reports that crash reporting is disabled. Individual crash records are excluded."
+    }
+  ]
+}

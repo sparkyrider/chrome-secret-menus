@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": "3.0.195.21",
+  "sourceRef": "925d3cee0d69ca31eb476fbbb60e048aedb5da85",
+  "correspondence": "release",
+  "groups": {
+    "aboutHandlerRoutes": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 406,
+      "symbol": "StartDataRequest",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "about:dns",
+          "symbol": "kDnsPath"
+        },
+        {
+          "url": "about:histograms",
+          "symbol": "kHistogramsPath"
+        },
+        {
+          "url": "about:memory",
+          "symbol": "kMemoryPath"
+        },
+        {
+          "url": "about:memory-redirect",
+          "symbol": "kMemoryRedirectPath"
+        },
+        {
+          "url": "about:objects",
+          "symbol": "kObjectsPath"
+        },
+        {
+          "url": "about:plugins",
+          "symbol": "kPluginsPath"
+        },
+        {
+          "url": "about:stats",
+          "symbol": "kStatsPath"
+        },
+        {
+          "url": "about:version",
+          "symbol": "kVersionPath"
+        },
+        {
+          "url": "about:credits",
+          "symbol": "kCreditsPath"
+        },
+        {
+          "url": "about:terms",
+          "symbol": "kTermsPath"
+        },
+        {
+          "url": "about:linux-splash",
+          "symbol": "kLinuxSplash",
+          "condition": "defined(OS_LINUX)"
+        }
+      ]
+    }
+  }
+}

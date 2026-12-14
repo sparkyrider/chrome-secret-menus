@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "version": "11.0.696.57",
+  "sourceRef": "refs/tags/11.0.696.57",
+  "correspondence": "release",
+  "groups": {
+    "aboutPaths": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 141,
+      "symbol": "kAllAboutPaths",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "about:about",
+          "symbol": "kAboutPath"
+        },
+        {
+          "url": "about:appcache-internals",
+          "symbol": "kAppCacheInternalsPath"
+        },
+        {
+          "url": "about:blob-internals",
+          "symbol": "kBlobInternalsPath"
+        },
+        {
+          "url": "about:view-http-cache",
+          "symbol": "kCachePath"
+        },
+        {
+          "url": "about:credits",
+          "symbol": "kCreditsPath"
+        },
+        {
+          "url": "about:conflicts",
+          "symbol": "kConflictsPath",
+          "condition": "defined(OS_WIN)"
+        },
+        {
+          "url": "about:dns",
+          "symbol": "kDnsPath"
+        },
+        {
+          "url": "about:flags",
+          "symbol": "kFlagsPath"
+        },
+        {
+          "url": "about:gpu",
+          "symbol": "kGpuPath"
+        },
+        {
+          "url": "about:histograms",
+          "symbol": "kHistogramsPath"
+        },
+        {
+          "url": "about:memory",
+          "symbol": "kMemoryPath"
+        },
+        {
+          "url": "about:net-internals",
+          "symbol": "kNetInternalsPath"
+        },
+        {
+          "url": "about:plugins",
+          "symbol": "kPluginsPath"
+        },
+        {
+          "url": "about:stats",
+          "symbol": "kStatsPath"
+        },
+        {
+          "url": "about:sync-internals",
+          "symbol": "kSyncInternalsPath"
+        },
+        {
+          "url": "about:tasks",
+          "symbol": "kTasksPath"
+        },
+        {
+          "url": "about:tcmalloc",
+          "symbol": "kTcmallocPath"
+        },
+        {
+          "url": "about:terms",
+          "symbol": "kTermsPath"
+        },
+        {
+          "url": "about:version",
+          "symbol": "kVersionPath"
+        },
+        {
+          "url": "about:sandbox",
+          "symbol": "kSandboxPath",
+          "condition": "defined(OS_LINUX)"
+        },
+        {
+          "url": "about:network",
+          "symbol": "kNetworkPath",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "about:os-credits",
+          "symbol": "kOSCreditsPath",
+          "condition": "defined(OS_CHROMEOS)"
+        }
+      ]
+    }
+  }
+}

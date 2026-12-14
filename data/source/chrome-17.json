@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "version": "17.0.963.56",
+  "sourceRef": "refs/tags/17.0.963.56",
+  "correspondence": "release",
+  "groups": {
+    "commands": {
+      "file": "chrome/common/url_constants.cc",
+      "line": 352,
+      "symbol": "kChromeDebugURLs",
+      "definitionFiles": [],
+      "entries": [
+        {
+          "url": "chrome://crash",
+          "symbol": "kChromeUICrashURL"
+        },
+        {
+          "url": "chrome://kill",
+          "symbol": "kChromeUIKillURL"
+        },
+        {
+          "url": "chrome://hang",
+          "symbol": "kChromeUIHangURL"
+        },
+        {
+          "url": "chrome://shorthang",
+          "symbol": "kChromeUIShorthangURL"
+        },
+        {
+          "url": "chrome://gpuclean",
+          "symbol": "kChromeUIGpuCleanURL"
+        },
+        {
+          "url": "chrome://gpucrash",
+          "symbol": "kChromeUIGpuCrashURL"
+        },
+        {
+          "url": "chrome://gpuhang",
+          "symbol": "kChromeUIGpuHangURL"
+        }
+      ]
+    },
+    "hosts": {
+      "file": "chrome/browser/browser_about_handler.cc",
+      "line": 27,
+      "symbol": "kChromePaths",
+      "definitionFiles": [
+        "chrome/common/url_constants.cc"
+      ],
+      "entries": [
+        {
+          "url": "chrome://appcache-internals",
+          "symbol": "chrome::kChromeUIAppCacheInternalsHost"
+        },
+        {
+          "url": "chrome://blob-internals",
+          "symbol": "chrome::kChromeUIBlobInternalsHost"
+        },
+        {
+          "url": "chrome://bookmarks",
+          "symbol": "chrome::kChromeUIBookmarksHost"
+        },
+        {
+          "url": "chrome://cache",
+          "symbol": "chrome::kChromeUICacheHost"
+        },
+        {
+          "url": "chrome://chrome-urls",
+          "symbol": "chrome::kChromeUIChromeURLsHost"
+        },
+        {
+          "url": "chrome://crashes",
+          "symbol": "chrome::kChromeUICrashesHost"
+        },
+        {
+          "url": "chrome://credits",
+          "symbol": "chrome::kChromeUICreditsHost"
+        },
+        {
+          "url": "chrome://dns",
+          "symbol": "chrome::kChromeUIDNSHost"
+        },
+        {
+          "url": "chrome://downloads",
+          "symbol": "chrome::kChromeUIDownloadsHost"
+        },
+        {
+          "url": "chrome://extensions",
+          "symbol": "chrome::kChromeUIExtensionsHost"
+        },
+        {
+          "url": "chrome://flags",
+          "symbol": "chrome::kChromeUIFlagsHost"
+        },
+        {
+          "url": "chrome://flash",
+          "symbol": "chrome::kChromeUIFlashHost"
+        },
+        {
+          "url": "chrome://gpu-internals",
+          "symbol": "chrome::kChromeUIGpuInternalsHost"
+        },
+        {
+          "url": "chrome://histograms",
+          "symbol": "chrome::kChromeUIHistogramsHost"
+        },
+        {
+          "url": "chrome://history",
+          "symbol": "chrome::kChromeUIHistoryHost"
+        },
+        {
+          "url": "chrome://ipc",
+          "symbol": "chrome::kChromeUIIPCHost"
+        },
+        {
+          "url": "chrome://media-internals",
+          "symbol": "chrome::kChromeUIMediaInternalsHost"
+        },
+        {
+          "url": "chrome://memory",
+          "symbol": "chrome::kChromeUIMemoryHost"
+        },
+        {
+          "url": "chrome://net-internals",
+          "symbol": "chrome::kChromeUINetInternalsHost"
+        },
+        {
+          "url": "chrome://view-http-cache",
+          "symbol": "chrome::kChromeUINetworkViewCacheHost"
+        },
+        {
+          "url": "chrome://newtab",
+          "symbol": "chrome::kChromeUINewTabHost"
+        },
+        {
+          "url": "chrome://plugins",
+          "symbol": "chrome::kChromeUIPluginsHost"
+        },
+        {
+          "url": "chrome://print",
+          "symbol": "chrome::kChromeUIPrintHost"
+        },
+        {
+          "url": "chrome://profiler",
+          "symbol": "chrome::kChromeUIProfilerHost"
+        },
+        {
+          "url": "chrome://quota-internals",
+          "symbol": "chrome::kChromeUIQuotaInternalsHost"
+        },
+        {
+          "url": "chrome://sessions",
+          "symbol": "chrome::kChromeUISessionsHost"
+        },
+        {
+          "url": "chrome://settings",
+          "symbol": "chrome::kChromeUISettingsHost"
+        },
+        {
+          "url": "chrome://stats",
+          "symbol": "chrome::kChromeUIStatsHost"
+        },
+        {
+          "url": "chrome://sync-internals",
+          "symbol": "chrome::kChromeUISyncInternalsHost"
+        },
+        {
+          "url": "chrome://tasks",
+          "symbol": "chrome::kChromeUITaskManagerHost"
+        },
+        {
+          "url": "chrome://tcmalloc",
+          "symbol": "chrome::kChromeUITCMallocHost"
+        },
+        {
+          "url": "chrome://terms",
+          "symbol": "chrome::kChromeUITermsHost"
+        },
+        {
+          "url": "chrome://tracing",
+          "symbol": "chrome::kChromeUITracingHost"
+        },
+        {
+          "url": "chrome://version",
+          "symbol": "chrome::kChromeUIVersionHost"
+        },
+        {
+          "url": "chrome://workers",
+          "symbol": "chrome::kChromeUIWorkersHost"
+        },
+        {
+          "url": "chrome://conflicts",
+          "symbol": "chrome::kChromeUIConflictsHost",
+          "condition": "defined(OS_WIN)"
+        },
+        {
+          "url": "chrome://linux-proxy-config",
+          "symbol": "chrome::kChromeUILinuxProxyConfigHost",
+          "condition": "defined(OS_LINUX) || defined(OS_OPENBSD)"
+        },
+        {
+          "url": "chrome://sandbox",
+          "symbol": "chrome::kChromeUISandboxHost",
+          "condition": "defined(OS_LINUX) || defined(OS_OPENBSD)"
+        },
+        {
+          "url": "chrome://active-downloads",
+          "symbol": "chrome::kChromeUIActiveDownloadsHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://choose-mobile-network",
+          "symbol": "chrome::kChromeUIChooseMobileNetworkHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://cryptohome",
+          "symbol": "chrome::kChromeUICryptohomeHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://discards",
+          "symbol": "chrome::kChromeUIDiscardsHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://imageburner",
+          "symbol": "chrome::kChromeUIImageBurnerHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://keyboardoverlay",
+          "symbol": "chrome::kChromeUIKeyboardOverlayHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://login",
+          "symbol": "chrome::kChromeUILoginHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://network",
+          "symbol": "chrome::kChromeUINetworkHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://oobe",
+          "symbol": "chrome::kChromeUIOobeHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://os-credits",
+          "symbol": "chrome::kChromeUIOSCreditsHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://proxy-settings",
+          "symbol": "chrome::kChromeUIProxySettingsHost",
+          "condition": "defined(OS_CHROMEOS)"
+        },
+        {
+          "url": "chrome://system",
+          "symbol": "chrome::kChromeUISystemInfoHost",
+          "condition": "defined(OS_CHROMEOS)"
+        }
+      ]
+    }
+  }
+}
